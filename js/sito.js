@@ -258,13 +258,17 @@
             typeof x.titolo === 'string' && x.titolo.trim() &&
             /^\d{4}-\d{2}-\d{2}$/.test(String(x.data || '')) &&
             String(x.data).slice(0, 4) === String(x.anno));
-        const years = [...new Set(['2026', '2025', ...entries.map(x => String(x.anno))])].sort((a, b) => b.localeCompare(a));
+        const currentYear = new Intl.DateTimeFormat('it-IT',{timeZone:'Europe/Rome',year:'numeric'}).format(new Date());
+        const years = [...new Set([currentYear, ...entries.map(x => String(x.anno))])].sort((a,b)=>b.localeCompare(a));
+        const requested = new URLSearchParams(location.search).get('anno');
+        const selectedYear = years.includes(requested) ? requested : currentYear;
+        const yearFilter = '<div class="archive-filter"><label>Anno di consultazione <select id="archive-year">'+years.map(y=>'<option value="'+y+'"'+(y===selectedYear?' selected':'')+'>'+y+(y===currentYear?' · Anno in corso':' · Archivio storico')+'</option>').join('')+'</select></label><label>Mese <select id="archive-month"><option value="">Tutti i mesi</option>'+Array.from({length:12},(_,i)=>'<option value="'+String(i+1).padStart(2,'0')+'">'+new Intl.DateTimeFormat('it-IT',{month:'long',timeZone:'UTC'}).format(new Date(Date.UTC(2000,i,1)))+'</option>').join('')+'</select></label></div>';
         const folder = lettere ? 'lettere' : 'documenti';
-        return (lettere ? '<div class="archive-filter"><label>Direzione <select id="letter-filter"><option value="">Tutte</option><option value="uscita">Inviate</option><option value="entrata">Ricevute</option><option value="legacy">Da classificare</option></select></label> <label>Cerca <input id="letter-search" type="search" placeholder="Oggetto, ente, materia, fascicolo"></label></div>' : '') + `<div class="archive-years">${years.map(year => {
+        return yearFilter + (lettere ? '<div class="archive-filter"><label>Direzione <select id="letter-filter"><option value="">Tutte</option><option value="uscita">Inviate</option><option value="entrata">Ricevute</option><option value="legacy">Da classificare</option></select></label> <label>Cerca <input id="letter-search" type="search" placeholder="Oggetto, ente, materia, fascicolo"></label></div>' : '') + `<div class="archive-years">${years.map(year => {
             const ofYear = entries.filter(x => String(x.anno) === year).sort((a, b) => String(b.data).localeCompare(String(a.data)) || String(a.titolo).localeCompare(String(b.titolo), 'it'));
             const mesi = ['gennaio', 'febbraio', 'marzo', 'aprile', 'maggio', 'giugno', 'luglio', 'agosto', 'settembre', 'ottobre', 'novembre', 'dicembre'];
-            return `<section class="archive-year" aria-label="${label} ${escape(year)}"><h2>${label} ${escape(year)}</h2>${ofYear.length
-                ? `<div class="archive-list">${ofYear.map((x, i) => `${i === 0 || x.data.slice(0, 7) !== ofYear[i - 1].data.slice(0, 7) ? `<h3 class="archive-month">${mesi[Number(x.data.slice(5, 7)) - 1]} ${year}</h3>` : ''}<article class="archive-doc${lettere ? ' archive-letter' : ''}" data-direction="${lettere ? escape(x.direzione || 'legacy') : ''}"><div><div class="meta">${escape(prettyDate(x.data))} · ${lettere ? (x.direzione === 'entrata' ? 'Lettera ricevuta' : x.direzione === 'uscita' ? 'Lettera inviata' : 'Corrispondenza istituzionale') : escape(categories[x.categoria] || categories.comunicato)}${lettere ? (x.direzione === 'entrata' ? ' · Mittente: ' + escape(x.mittente) : ' · Destinatario: ' + escape(x.destinatario)) : ''}</div><h3>${escape(x.titolo)}</h3>${x.descrizione ? `<p>${escape(x.descrizione)}</p>` : ''}${lettere ? letterDetail(x) : ''}</div>${`<div class="archive-pdf-actions">${[...new Set([x.file,x.file_alternativo].filter(safeDocumentName))].map(name=>`<a class="text-link" href="${escape(folder + '/' + year + '/' + encodeURIComponent(name))}" download="${escape(name)}">Scarica ${/\.pdf$/i.test(name)?'PDF':'Word (DOCX)'} ↓</a>`).join('')}</div>`}</article>`).join('')}</div>`
+            return `<section class="archive-year" data-year="${year}"${year!==selectedYear?' hidden style="display:none"':''} aria-label="${label} ${escape(year)}"><h2>${label} ${escape(year)}</h2>${ofYear.length
+                ? `<div class="archive-list">${ofYear.map((x, i) => `${i === 0 || x.data.slice(0, 7) !== ofYear[i - 1].data.slice(0, 7) ? `<h3 class="archive-month">${mesi[Number(x.data.slice(5, 7)) - 1]} ${year}</h3>` : ''}<article class="archive-doc${lettere ? ' archive-letter' : ''}" data-month="${x.data.slice(5,7)}" data-direction="${lettere ? escape(x.direzione || 'legacy') : ''}"><div><div class="meta">${escape(prettyDate(x.data))} · ${lettere ? (x.direzione === 'entrata' ? 'Lettera ricevuta' : x.direzione === 'uscita' ? 'Lettera inviata' : 'Corrispondenza istituzionale') : escape(categories[x.categoria] || categories.comunicato)}${lettere ? (x.direzione === 'entrata' ? ' · Mittente: ' + escape(x.mittente) : ' · Destinatario: ' + escape(x.destinatario)) : ''}</div><h3>${escape(x.titolo)}</h3>${x.descrizione ? `<p>${escape(x.descrizione)}</p>` : ''}${lettere ? letterDetail(x) : ''}</div>${`<div class="archive-pdf-actions">${[...new Set([x.file,x.file_alternativo].filter(safeDocumentName))].map(name=>`<a class="text-link" href="${escape(folder + '/' + year + '/' + encodeURIComponent(name))}" download="${escape(name)}">Scarica ${/\.pdf$/i.test(name)?'PDF':'Word (DOCX)'} ↓</a>`).join('')}</div>`}</article>`).join('')}</div>`
                 : `<p class="note">Nessun${lettere ? 'a lettera istituzionale' : ' comunicato'} ${lettere ? 'pubblicata' : 'pubblicato'} per questo anno.</p>`}</section>`;
         }).join('')}</div>`;
     };
@@ -790,4 +794,26 @@
 })();
 
 // Filtri delegati: funzionano anche dopo il rendering asincrono.
-document.addEventListener('input', e => { if(!['letter-filter','letter-search'].includes(e.target.id)) return; const direction=document.getElementById('letter-filter').value, query=document.getElementById('letter-search').value.trim().toLocaleLowerCase('it'); for(const card of document.querySelectorAll('.archive-letter')) card.style.display=(!direction||card.dataset.direction===direction)&&card.textContent.toLocaleLowerCase('it').includes(query)?'':'none'; });
+const filterDocuments = () => {
+    const year=document.getElementById('archive-year')?.value;
+    if(!year)return;
+    const month=document.getElementById('archive-month').value;
+    const direction=document.getElementById('letter-filter')?.value||'';
+    const query=(document.getElementById('letter-search')?.value||'').trim().toLocaleLowerCase('it');
+    for(const section of document.querySelectorAll('.archive-year')){
+        section.hidden=section.dataset.year!==year;
+        section.style.display=section.hidden?'none':'';
+        let visible=0, heading=null;
+        for(const el of section.querySelectorAll('.archive-month,.archive-doc')){
+            if(el.matches('.archive-month')){heading=el;heading.style.display='none';continue;}
+            const match=(!month||el.dataset.month===month)&&(!direction||el.dataset.direction===direction)&&el.textContent.toLocaleLowerCase('it').includes(query);
+            el.style.display=match?'':'none';
+            if(match){visible++;if(heading)heading.style.display='';}
+        }
+        let empty=section.querySelector('.archive-filter-empty');
+        if(!empty){empty=document.createElement('p');empty.className='note archive-filter-empty';empty.textContent='Nessun documento corrisponde ai filtri.';section.append(empty);}
+        empty.hidden=visible>0||!section.querySelector('.archive-doc');
+    }
+};
+for(const id of ['archive-year','archive-month','letter-filter','letter-search'])document.getElementById(id)?.addEventListener('input',filterDocuments);
+filterDocuments();
