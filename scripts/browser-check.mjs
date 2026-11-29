@@ -31,6 +31,20 @@ try {
   assert.deepEqual(errors,[]);
   await page.close();
  }
+ const civic=await browser.newPage({viewport:{width:390,height:844}});
+ await civic.route('**/*',route=>new URL(route.request().url()).hostname==='127.0.0.1'?route.continue():route.abort());
+ await civic.goto('http://127.0.0.1:8000/fonti-istituzionali.html');
+ await civic.locator('#fonte-albo').waitFor();
+ assert.equal(await civic.locator('#fonte-albo a').getAttribute('href'),'https://dgegovpa.it/aprilia/albo/albo');
+ assert.equal(await civic.locator('#fonte-trasparenza a').getAttribute('target'),'_blank');
+ assert.equal(await civic.locator('article[id^="fonte-"]').count(),6);
+ await civic.locator('[data-global-search]').click();
+ await civic.locator('#global-query').fill('Albo Pretorio');
+ await civic.locator('#global-search-form button[type=submit]').click();
+ const alboResult=civic.locator('#global-results a[href="http://127.0.0.1:8000/fonti-istituzionali.html#fonte-albo"]');
+ await alboResult.waitFor({state:'visible'});
+ assert.match(await alboResult.textContent(),/Albo Pretorio/i);
+ await civic.close();
  const archive=await browser.newPage();
  await archive.route('**/*',route=>new URL(route.request().url()).hostname==='127.0.0.1'?route.continue():route.abort());
  for(const path of ['eventi.html','comunicati.html','foto.html']){
