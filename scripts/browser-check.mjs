@@ -31,6 +31,23 @@ try {
   assert.deepEqual(errors,[]);
   await page.close();
  }
+ const archive=await browser.newPage();
+ await archive.route('**/*',route=>new URL(route.request().url()).hostname==='127.0.0.1'?route.continue():route.abort());
+ for(const path of ['eventi.html','comunicati.html','foto.html']){
+  await archive.goto('http://127.0.0.1:8000/'+path);
+  const year=archive.locator('select[name="anno"]');
+  await year.waitFor({state:'visible'});
+  assert.equal(await year.inputValue(),await archive.evaluate(()=>new Intl.DateTimeFormat('it-IT',{timeZone:'Europe/Rome',year:'numeric'}).format(new Date())));
+  await archive.locator('select[name="mese"]').selectOption('09');
+  await archive.locator('form.archive-filter button[type=submit]').click();
+  await archive.waitForURL(/mese=09/);
+  assert.equal(await archive.locator('select[name="mese"]').inputValue(),'09');
+ }
+ await archive.goto('http://127.0.0.1:8000/foto.html?anno=senza-data');
+ await archive.locator('select[name="anno"]').waitFor();
+ assert.equal(await archive.locator('select[name="anno"]').inputValue(),'senza-data');
+ assert.ok(await archive.locator('.gallery figure').count()>0);
+ await archive.close();
  const admin=await browser.newPage();
  const errors=[];
  admin.on('pageerror',e=>errors.push(e.message));
