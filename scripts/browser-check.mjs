@@ -41,7 +41,9 @@ try {
  await civic.locator('[data-global-search]').click();
  await civic.locator('#global-query').fill('Albo Pretorio');
  await civic.locator('#global-search-form button[type=submit]').click();
- await civic.locator('#global-results a[href="fonti-istituzionali.html#fonte-albo"]').waitFor();
+ const alboResult=civic.locator('#global-results a[href="http://127.0.0.1:8000/fonti-istituzionali.html#fonte-albo"]');
+ await alboResult.waitFor({state:'visible'});
+ assert.match(await alboResult.textContent(),/Albo Pretorio/i);
  await civic.close();
  const archive=await browser.newPage();
  await archive.route('**/*',route=>new URL(route.request().url()).hostname==='127.0.0.1'?route.continue():route.abort());
