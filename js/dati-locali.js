@@ -526,16 +526,6 @@ window.UDCLocalData = {
       "link": "https://www.lavocediaprilia.it/ad-aprilia-assemblea-su-ambiente-e-salute-comunita-unita-per-la-bonifica-di-santapollonia/"
     },
     {
-      "id": "evento-2026-02-28",
-      "data": "2026-02-28",
-      "titolo": "Presentazione del Comitato Terzo Settore Rete di Aprilia",
-      "luogo": "Comunità Raggio di Sole, Aprilia",
-      "descrizione": "Partecipazione dell’UDC Aprilia alla conferenza stampa del Comitato, secondo Radio Studio 93. Non è un evento organizzato dall’UDC.",
-      "foto": "",
-      "link": "https://www.studio93.it/il-comitato-terzo-settore-rete-di-aprilia-si-presenta-alla-citta",
-      "tipo": "partecipazione"
-    },
-    {
       "id": "item-1795714959169-jsb8t6",
       "data": "2026-09-12",
       "titolo": "L'ITALIA HA BISOGNO DI TE",
@@ -554,6 +544,26 @@ window.UDCLocalData = {
       "descrizione": "Il rispetto, la dignità e la libertà non sono negoziabili.\nContrastare la violenza sulle donne è una responsabilità morale, civile e istituzionale.\nNon soltanto oggi, ma ogni giorno.\n𝐏𝐢𝐞𝐭𝐫𝐨 𝐅𝐚𝐳𝐢𝐨\n𝐶𝑜𝑜𝑟𝑑𝑖𝑛𝑎𝑡𝑜𝑟𝑒 𝑐𝑖𝑡𝑡𝑎𝑑𝑖𝑛𝑜 𝑈𝐷𝐶 𝐴𝑝𝑟𝑖𝑙𝑖𝑎\n#25Novembre #NoAllaViolenza #Rispetto #UDCAprilia",
       "foto": "evento-2026-11-25-47b6eb1f-8a4c-400a-8a1c-7d9d58eb358b.png",
       "link": "https://www.facebook.com/pietro.fazio.376"
+    },
+    {
+      "id": "item-1795884271904-6li0ew",
+      "data": "2026-12-02",
+      "titolo": "Conferenza stampa Terzo Settore - Rete di Aprilia",
+      "luogo": "ore 17.30 - Parco Europa, via Francia - Aprilia",
+      "tipo": "partecipazione",
+      "descrizione": "Presentazione della quarta edizione della manifestazione cittadina dedicata alla Giornata internazionale delle persone con disabilità, in programma sabato 5 dicembre, e del nuovo progetto attraverso il quale, a partire dal 2027, il Comitato farà confluire in un programma condiviso molte delle iniziative finora promosse dalle singole associazioni.",
+      "foto": "",
+      "link": ""
+    },
+    {
+      "id": "item-1795884722976-vbrjh5",
+      "data": "2026-02-28",
+      "titolo": "Il Comitato Terzo Settore Rete di Aprilia si presenta alla città, \"Responsabilità e Confronto per il Futuro di Aprilia\".",
+      "luogo": "Aprilia presso la Comunità “Raggio di Sole”",
+      "tipo": "partecipazione",
+      "descrizione": "Conferenza stampa di presentazione del Comitato Terzo Settore Rete di Aprilia, organismo nato per coordinare le realtà associative impegnate in ambito sociale, sanitario e civico del territorio.",
+      "foto": "",
+      "link": "https://www.studio93.it/il-comitato-terzo-settore-rete-di-aprilia-si-presenta-alla-citta"
     }
   ],
   "documenti": [
