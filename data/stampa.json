@@ -449,12 +449,56 @@
     "argomento": "UDC Aprilia / Pietro Fazio"
   },
   {
+    "id": "rassegna-auto-8757e321d7f9e593",
+    "data": "2025-11-22",
+    "titolo": "Bonifica di Sant’Apollonia: UDC: Un risultato storico per Aprilia",
+    "testo": "Segnalazione automatica da feed pubblico. Verificare il contenuto e la firma sulla testata.",
+    "fonte": "Aprilianews.it",
+    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQNzl1SHFCNWVjNFJORmJ3TVVRZjNpRTI1ejhwT0Z5ZkZTM3B0MWtpRGh1VnRUMzVnb2lFNmYzejFPekFLZFk1by00a25kOGNoWEdJd1phWFRQNkdtSEFjVkdpNHFMZ3VZT1BRNW1ZVXZVTnpjRzN0YkxtUndtSVhHQlpZNjZONHV3NjZtWnZWRUFHek1BWHlwdXdva1NGd3hr?oc=5",
+    "tipo_link": "aggregatore",
+    "origine": "ricerca_rss",
+    "argomento": "UDC Aprilia / Pietro Fazio",
+    "pdf_collegati": [
+      {
+        "file": "2025-11-23-2025-11-23-comunicato-stampa-23-11-2025-bonifica-della-discarica-di-santapollonia-un.pdf",
+        "titolo": "2025-11-23 Comunicato Stampa 23-11-2025 Bonifica della discarica di Sant’Apollonia  Un risultato storico",
+        "data": "2025-11-23",
+        "stato": "corrispondenza_da_verificare"
+      }
+    ]
+  },
+  {
     "id": "rassegna-2025-11-13",
     "data": "2025-11-13",
     "titolo": "Tutela dell’ambiente: proposta di un Comitato di monitoraggio",
     "testo": "La testata riferisce la proposta UDC di istituire un comitato permanente per il monitoraggio ambientale.",
     "fonte": "Radio Studio 93",
     "link": "https://www.studio93.it/tutela-dellambiente-ludc-di-aprilia-torna-a-proporre-il-comitato-di-monitoraggio"
+  },
+  {
+    "id": "rassegna-auto-328d725a627f2e64",
+    "data": "2025-10-18",
+    "titolo": "Udc Aprilia : un Comitato civico l’Ambiente, la Salute Pubblica e la Legalità",
+    "testo": "Segnalazione automatica da feed pubblico. Verificare il contenuto e la firma sulla testata.",
+    "fonte": "Aprilianews.it",
+    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE44eUVOdTNucHVaTWFJQkFtYy1ISVd0cTNjNE9TenRFWHlwMFljYkt0UjFUMnFnT3dHejhvUG1CdmdSekMxeFJHUlVaWmwyZFRFbUNENTNR?oc=5",
+    "tipo_link": "aggregatore",
+    "origine": "ricerca_rss",
+    "argomento": "UDC Aprilia / Pietro Fazio",
+    "pdf_collegati": [
+      {
+        "file": "comunicato--2025-09-25-427692a9-6c4e-420b-bcb4-ea157bec995e.pdf",
+        "titolo": "Assemblea Pubblica “Territorio, Ambiente e Salute Pubblica”",
+        "data": "2025-09-25",
+        "stato": "corrispondenza_da_verificare"
+      },
+      {
+        "file": "comunicato--2025-09-16-c91eee3a-1186-4576-9630-b45426b61b00.pdf",
+        "titolo": "ASSEMBLEA PUBBLICA “TERRITORIO, AMBIENTE E  SALUTE PUBBLICA”",
+        "data": "2025-09-16",
+        "stato": "corrispondenza_da_verificare"
+      }
+    ]
   },
   {
     "id": "rassegna-auto-4bcc0736f6137269",
