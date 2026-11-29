@@ -264,7 +264,7 @@
         const selectedYear = years.includes(requested) ? requested : currentYear;
         const yearFilter = '<div class="archive-filter"><label>Anno di consultazione <select id="archive-year">'+years.map(y=>'<option value="'+y+'"'+(y===selectedYear?' selected':'')+'>'+y+(y===currentYear?' · Anno in corso':' · Archivio storico')+'</option>').join('')+'</select></label><label>Mese <select id="archive-month"><option value="">Tutti i mesi</option>'+Array.from({length:12},(_,i)=>'<option value="'+String(i+1).padStart(2,'0')+'">'+new Intl.DateTimeFormat('it-IT',{month:'long',timeZone:'UTC'}).format(new Date(Date.UTC(2000,i,1)))+'</option>').join('')+'</select></label></div>';
         const folder = lettere ? 'lettere' : 'documenti';
-        return yearFilter + (lettere ? '<div class="archive-filter"><label>Direzione <select id="letter-filter"><option value="">Tutte</option><option value="uscita">Inviate</option><option value="entrata">Ricevute</option><option value="legacy">Da classificare</option></select></label> <label>Cerca <input id="letter-search" type="search" placeholder="Oggetto, ente, materia, fascicolo"></label></div>' : '') + `<div class="archive-years">${years.map(year => {
+        return yearFilter + (lettere ? '<div class="archive-filter"><label>Direzione <select id="letter-filter"><option value="">Tutte</option><option value="uscita">Inviate</option><option value="entrata">Ricevute</option><option value="legacy">Da classificare</option></select></label> <label>Cerca <input id="letter-search" type="search" placeholder="Oggetto, ente, materia, fascicolo"></label></div>' : '<div class="archive-filter"><label>Cerca <input id="letter-search" type="search" placeholder="Titolo, descrizione, categoria"></label></div>') + `<div class="archive-years">${years.map(year => {
             const ofYear = entries.filter(x => String(x.anno) === year).sort((a, b) => String(b.data).localeCompare(String(a.data)) || String(a.titolo).localeCompare(String(b.titolo), 'it'));
             const mesi = ['gennaio', 'febbraio', 'marzo', 'aprile', 'maggio', 'giugno', 'luglio', 'agosto', 'settembre', 'ottobre', 'novembre', 'dicembre'];
             return `<section class="archive-year" data-year="${year}"${year!==selectedYear?' hidden style="display:none"':''} aria-label="${label} ${escape(year)}"><h2>${label} ${escape(year)}</h2>${ofYear.length
@@ -381,7 +381,7 @@
         for(const x of d.eventi||[]) add('Eventi',x.titolo,x.descrizione,x.data,'eventi.html#'+encodeURIComponent(eventId(x)),x.luogo);
         for(const [items,folder,category] of [[d.documenti,'documenti','Documenti'],[d.lettere,'lettere','Lettere']]) for(const x of items||[]){
             if(x.pubblica!==true||x.verifica_privacy!==true||!/^20\d{2}$/.test(String(x.anno))||!safeDocumentName(x.file))continue;
-            add(category,x.titolo,x.descrizione,x.data,folder+'/'+x.anno+'/'+encodeURIComponent(x.file),[x.mittente,x.destinatario,x.materia,x.fascicolo,x.protocollo,x.esito_testo,x.categoria].join(' '));
+            add(category,x.titolo,x.descrizione,x.data,folder+'/'+x.anno+'/'+encodeURIComponent(x.file),[x.mittente,x.destinatario,x.materia,x.fascicolo,x.protocollo,x.esito_testo,x.categoria,x.data_trasmissione,x.stato_invio,x.modalita_invio].join(' '));
         }
         for(const x of books) add('Cultura',x.titolo,x.descrizione,x.anno,'cultura.html',[x.autori,x.editore,x.isbn,x.tema,x.sottotitolo].join(' '));
         for(const x of profiles) add('Organi',x.nome,x.incarico,x.data_nomina,x.consiglio&&!x.coordinamento&&!x.direttivo?'consiglio-generale.html':'organi.html',x.testo);
@@ -799,14 +799,15 @@ const filterDocuments = () => {
     if(!year)return;
     const month=document.getElementById('archive-month').value;
     const direction=document.getElementById('letter-filter')?.value||'';
-    const query=(document.getElementById('letter-search')?.value||'').trim().toLocaleLowerCase('it');
+    const normalize=v=>v.normalize('NFKD').replace(/[\u0300-\u036f]/g,'').toLocaleLowerCase('it');
+    const query=normalize((document.getElementById('letter-search')?.value||'').trim());
     for(const section of document.querySelectorAll('.archive-year')){
         section.hidden=section.dataset.year!==year;
         section.style.display=section.hidden?'none':'';
         let visible=0, heading=null;
         for(const el of section.querySelectorAll('.archive-month,.archive-doc')){
             if(el.matches('.archive-month')){heading=el;heading.style.display='none';continue;}
-            const match=(!month||el.dataset.month===month)&&(!direction||el.dataset.direction===direction)&&el.textContent.toLocaleLowerCase('it').includes(query);
+            const match=(!month||el.dataset.month===month)&&(!direction||el.dataset.direction===direction)&&normalize(el.textContent).includes(query);
             el.style.display=match?'':'none';
             if(match){visible++;if(heading)heading.style.display='';}
         }
