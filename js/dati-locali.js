@@ -55,6 +55,60 @@ window.UDCLocalData = {
       ]
     },
     {
+      "id": "item-1796045312223-f4rmfh",
+      "data": "2026-11-30",
+      "titolo": "Aprilia, dalle palestre al Carnevale. L'Udc: \"Convocare un tavolo tecnico\"",
+      "fonte": "studio93",
+      "link": "https://www.studio93.it/aprilia-dalle-palestre-al-carnevale-ludc-convocare-un-tavolo-tecnico",
+      "testo": "",
+      "pdf_collegati": [
+        {
+          "file": "comunicato--2026-11-30-b00b65a4-5196-424c-aa8d-f46e03956c20.pdf",
+          "titolo": "Aprilia, dalle palestre al Carnevale:  non disperdiamo il patrimonio sociale  della nostra città",
+          "data": "2026-11-30",
+          "stato": "corrispondenza_da_verificare"
+        }
+      ]
+    },
+    {
+      "id": "item-1796045528181-lglghs",
+      "data": "2026-11-30",
+      "titolo": "Palestre chiuse e carristi senza sede, l'Udc di Aprilia chiede soluzioni",
+      "fonte": "LatinaOggi",
+      "link": "https://www.latinaoggi.eu/news/aprilia/324626/palestre-chiuse-e-carristi-senza-sede-l-udc-di-aprilia-chiede-soluzioni.html",
+      "testo": ""
+    },
+    {
+      "id": "rassegna-auto-9ef5f528fef30dad",
+      "data": "2026-11-30",
+      "titolo": "Palestre chiuse e carristi senza sede, l'Udc di Aprilia chiede soluzioni",
+      "testo": "Segnalazione automatica da feed pubblico. Verificare il contenuto e la firma sulla testata.",
+      "fonte": "Latina Oggi",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOT1hsWU5xX3dOcFNuaWNtQ3BWREtwV3VBRXJXRnBON0JpZHpiRjRUQ0kwcnA3a01JZElWVEhVTlBOQlpSSDRGZFM1MlBKcXJ1UHEtMko3N29fOXJRbU83VFRTZ0tJYmdwUjBqUllpc0c4MzlzUHZoekd2VjhZTGJmV0ZkbEZ2V1FPMFBYM0hqQ2dvekJrc25GUTNEMHdRM1N4djNWeTFET24xeTJ4SE90XzJ2TlotNWpMc3lXb3hoYw?oc=5",
+      "tipo_link": "aggregatore",
+      "origine": "ricerca_rss",
+      "argomento": "UDC Aprilia / Pietro Fazio"
+    },
+    {
+      "id": "rassegna-auto-4081f0f58f03358e",
+      "data": "2026-11-30",
+      "titolo": "Aprilia, dalle palestre al Carnevale. L'Udc: \"Convocare un tavolo tecnico\"",
+      "testo": "Segnalazione automatica da feed pubblico. Verificare il contenuto e la firma sulla testata.",
+      "fonte": "Radio Studio 93",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOVF9lNk9JZXR1SXpnVjFhMVpUZk1kSl9vNWZtVGdhbjVHWUhmazNtREdGZzlYeXBPTTM1WW8zSGxhdlpYczc0ZEdRb2JvbnJiaDlrVFFjQlJ2Q1MwRXNTVWM3Z3NXQXBIVWhXMl9XeVRLeFdSb2lPazNMTnRxTFE2aERzd2xTUWhMMFpjdDBmQWJMUFpaXy1J?oc=5",
+      "tipo_link": "aggregatore",
+      "origine": "ricerca_rss",
+      "argomento": "UDC Aprilia / Pietro Fazio",
+      "pdf_collegati": [
+        {
+          "file": "comunicato--2026-11-30-b00b65a4-5196-424c-aa8d-f46e03956c20.pdf",
+          "titolo": "Aprilia, dalle palestre al Carnevale:  non disperdiamo il patrimonio sociale  della nostra città",
+          "data": "2026-11-30",
+          "stato": "corrispondenza_da_verificare"
+        }
+      ]
+    },
+    {
       "id": "rassegna-auto-d847f74e96dea8d0",
       "data": "2026-11-25",
       "titolo": "Aprilia, accordo transattivo con Geropa da 451mila euro: il commento dell'Udc",
@@ -491,6 +545,25 @@ window.UDCLocalData = {
           "file": "2026-02-16-riflessioni-per-aprilia-appunti-per-una-nuova-responsabilita-civica-ricostruire-fiduc.pdf",
           "titolo": "Riflessioni per Aprilia - Appunti per una nuova responsabilità civica Ricostruire fiducia ad Aprilia",
           "data": "2026-02-16",
+          "stato": "corrispondenza_da_verificare"
+        }
+      ]
+    },
+    {
+      "id": "rassegna-auto-ce5457251b26ea47",
+      "data": "2026-02-10",
+      "titolo": "Casa della Salute di Aprilia, l'UDC: I cittadini chiedono chiarezza, servizi e tempi certi",
+      "testo": "Segnalazione automatica da feed pubblico. Verificare il contenuto e la firma sulla testata.",
+      "fonte": "In Libera Uscita - InLiberaUscita",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxONzRwajhtRzk4M3VZUUstTjRpYXlHSzBVSlFHS180NkNBWWM0OWZCTXhnRGFleDIwaGtETVd4TFVPMW1nYXAxX0pzVng4ektjNk9veDBEVWFwMDdMMEZwcmtBdkJwcjBmdF9hUlRxWnBLOWpjVnJYenZyMXEwQUVELWJING1FNF9UTEp5bnRqaXhkQXlFaU5ibmZROEpkd1Z5MnN3Z2J1R3FKZ2Y3dWVMbEtKdkNybk1vdVo5Ylh5VGU3dDJObElXNUR30gHPAUFVX3lxTE1wNkpJNTlkalhVTUtBcm5sVWVIX3pjbVg2bHNDLV8wc0FYQlhKUTJuVFlHSmJRMmlIa1lzcTFCRi1aYWhsVDF0aEp0QW1kOEYyemdtZ0Exa1ViX3V6OG9zR2NSRlh1X1NTWDZaQy1WV3BES1BFdFl6ZUhHRDBPclU2dW45cHdTcHprZERYRm9EVmcxTFR4SUdkNVZNVlVyUGxXNzZGcnJJNm9VcTNkdDBudkpXOE1VZ09PNEVzcUlUbFAtaUNNYlNBNG5vNUhzVQ?oc=5",
+      "tipo_link": "aggregatore",
+      "origine": "ricerca_rss",
+      "argomento": "UDC Aprilia / Pietro Fazio",
+      "pdf_collegati": [
+        {
+          "file": "comunicato-2026-02-10-onsu2qv.pdf",
+          "titolo": "Casa della Salute di Aprilia  I cittadini chiedono chiarezza, servizi e tempi certi",
+          "data": "2026-02-10",
           "stato": "corrispondenza_da_verificare"
         }
       ]
