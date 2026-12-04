@@ -687,6 +687,14 @@ window.UDCLocalData = {
       "tipo_link": "aggregatore",
       "origine": "ricerca_rss",
       "argomento": "UDC Aprilia / Pietro Fazio"
+    },
+    {
+      "id": "item-1796378637591-6awygk",
+      "data": "2026-12-03",
+      "titolo": "Aprilia, caso Geropa: la Commissione dà l’ok alla transazione",
+      "fonte": "latina news",
+      "link": "https://www.latinanews.eu/aprilia-caso-geropa-la-commissione-da-lok-alla-transazione/",
+      "testo": ""
     }
   ],
   "attivita": [
@@ -749,6 +757,16 @@ window.UDCLocalData = {
       "descrizione": "Conferenza stampa di presentazione del Comitato Terzo Settore Rete di Aprilia, organismo nato per coordinare le realtà associative impegnate in ambito sociale, sanitario e civico del territorio.",
       "foto": "",
       "link": "https://www.studio93.it/il-comitato-terzo-settore-rete-di-aprilia-si-presenta-alla-citta"
+    },
+    {
+      "id": "item-1796379781145-cmof5m",
+      "data": "2026-12-05",
+      "titolo": "La Giornata della Disabilità-festa dell'inclusione.",
+      "luogo": "Parco Europa, via Francia - Aprilia",
+      "tipo": "partecipazione",
+      "descrizione": "### Aprilia, insieme per l’inclusione\n\nSabato 5 dicembre, dalle 10.00 alle 12.30, il Parco Europa ospiterà la quarta edizione dell’iniziativa dedicata alla Giornata Internazionale delle Persone con Disabilità, promossa da “Amici della Luce – Le Mamme di Aprilia”, con il patrocinio del Comune e il supporto del Comitato di Quartiere Toscanini.\n\nUna mattinata di sport, creatività e partecipazione, per valorizzare le diversità, promuovere i diritti e costruire una comunità senza barriere.\n**L’inclusione è un diritto. Renderla concreta è una responsabilità di tutti.**",
+      "foto": "",
+      "link": ""
     }
   ],
   "documenti": [
