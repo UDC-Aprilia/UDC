@@ -36,6 +36,25 @@ window.UDCLocalData = {
   ],
   "stampa": [
     {
+      "id": "rassegna-auto-536fb040c625cb11",
+      "data": "2026-12-04",
+      "titolo": "Aprilia, Istituto Orzini: l’UDC propone un confronto istituzionale per la sicurezza e la qualità degli ambienti scolastici.",
+      "testo": "Segnalazione automatica da feed pubblico. Verificare il contenuto e la firma sulla testata.",
+      "fonte": "Aprilianews.it",
+      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQSjBWUzR5TjVQQ28yZHhNMi1NSUNYQlEzMjhVaFRCLWZkLUVIMlZNRnU1OTE4LXFuSC1MX0s2VVdGVjNrQkk2SXRqYWI2SXZKTmhCbjgwS2RmdmJIR1VneV9wUjhCS1AzcWhEcU1MSi1jOWZ0T3FuMHMxMldzLW9OellfRWU1b1o1T00xbjhtN2NtSnNQdWpGYTkzQW9FNV9YaUs2MlRqR0t0ZzdCaVJPNmhqUEF6ZUt6MGFlNTA5d05YRU9BSTFUd1NnYXRQdVVMWGQ3VURtZTdNeHJyRUp6UG9PakloSDVWOTEyMw?oc=5",
+      "tipo_link": "aggregatore",
+      "origine": "ricerca_rss",
+      "argomento": "UDC Aprilia / Pietro Fazio",
+      "pdf_collegati": [
+        {
+          "file": "comunicato--2026-12-04-c2293837-cb97-487e-b5b1-cef209fc49c0.pdf",
+          "titolo": "Aprilia, Istituto Orzini: l’UDC propone un confronto istituzionale  per la sicurezza e la qualità degli ambienti scolastici",
+          "data": "2026-12-04",
+          "stato": "corrispondenza_da_verificare"
+        }
+      ]
+    },
+    {
       "id": "rassegna-auto-cfd9bb664396a976",
       "data": "2026-11-30",
       "titolo": "Aprilia -Dalle palestre al Carnevale: UDC:non disperdiamo il patrimonio sociale della nostra città",
@@ -1194,6 +1213,17 @@ window.UDCLocalData = {
       "verifica_privacy": true,
       "data_verifica_privacy": "2026-12-02T12:59:27.410Z",
       "file": "comunicato--2026-12-02-6ab45883-d718-4331-8c01-a31ec48aacfe.pdf"
+    },
+    {
+      "data": "2026-12-04",
+      "titolo": "Aprilia, Istituto Orzini: l’UDC propone un confronto istituzionale  per la sicurezza e la qualità degli ambienti scolastici",
+      "categoria": "comunicato",
+      "anno": "2026",
+      "descrizione": "Aprilia, Istituto Orzini: l’UDC propone un confronto istituzionale \nper la sicurezza e la qualità degli ambienti scolastici",
+      "pubblica": true,
+      "verifica_privacy": true,
+      "data_verifica_privacy": "2026-12-04T09:32:47.356Z",
+      "file": "comunicato--2026-12-04-c2293837-cb97-487e-b5b1-cef209fc49c0.pdf"
     }
   ],
   "webNews": {
