@@ -19,6 +19,14 @@
     ]
   },
   {
+    "id": "item-1796378637591-6awygk",
+    "data": "2026-12-03",
+    "titolo": "Aprilia, caso Geropa: la Commissione dà l’ok alla transazione",
+    "fonte": "latina news",
+    "link": "https://www.latinanews.eu/aprilia-caso-geropa-la-commissione-da-lok-alla-transazione/",
+    "testo": ""
+  },
+  {
     "id": "rassegna-auto-cfd9bb664396a976",
     "data": "2026-11-30",
     "titolo": "Aprilia -Dalle palestre al Carnevale: UDC:non disperdiamo il patrimonio sociale della nostra città",
@@ -427,6 +435,25 @@
     ]
   },
   {
+    "id": "rassegna-auto-cad9f4e70f109ae6",
+    "data": "2026-04-08",
+    "titolo": "ASAM, UDC Aprilia: “Serve un chiarimento pubblico”",
+    "testo": "Segnalazione automatica da feed pubblico. Verificare il contenuto e la firma sulla testata.",
+    "fonte": "Aprilianews.it",
+    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQSnk5VlR3OHg1bVQxVVVuclNwSTRJcnNPeGhkd0pFN1hkVURQc2dHdUMzd3ZINThmYVloTHNDdk55Q28wQUxBUmRqRnk3NWctMXhzSmExbkdBNXpIejVuUVFfVnB0YWhTekxaaWUwOWRKd1ZuNmJDeGFTbFNMZFZkRTBPTnZvOTlYdlpr?oc=5",
+    "tipo_link": "aggregatore",
+    "origine": "ricerca_rss",
+    "argomento": "UDC Aprilia / Pietro Fazio",
+    "pdf_collegati": [
+      {
+        "file": "comunicato-2026-04-08-7io2utf.pdf",
+        "titolo": "ASAM, UDC Aprilia: “Serve un chiarimento pubblico”",
+        "data": "2026-04-08",
+        "stato": "corrispondenza_da_verificare"
+      }
+    ]
+  },
+  {
     "id": "rassegna-2026-04-07",
     "data": "2026-04-07",
     "titolo": "Aprilia: Casa di Comunità, serve chiarezza",
@@ -651,13 +678,5 @@
     "tipo_link": "aggregatore",
     "origine": "ricerca_rss",
     "argomento": "UDC Aprilia / Pietro Fazio"
-  },
-  {
-    "id": "item-1796378637591-6awygk",
-    "data": "2026-12-03",
-    "titolo": "Aprilia, caso Geropa: la Commissione dà l’ok alla transazione",
-    "fonte": "latina news",
-    "link": "https://www.latinanews.eu/aprilia-caso-geropa-la-commissione-da-lok-alla-transazione/",
-    "testo": ""
   }
 ]
