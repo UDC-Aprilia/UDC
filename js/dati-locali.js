@@ -36,6 +36,17 @@ window.UDCLocalData = {
   ],
   "stampa": [
     {
+      "id": "rassegna-auto-4e6d05feb263b111",
+      "data": "2026-12-05",
+      "titolo": "Scuole ad Aprilia, l'Udc: \"Serve tavolo tecnico per l'Istituto Orzini e i plessi di periferia\"",
+      "testo": "Segnalazione automatica da feed pubblico. Verificare il contenuto e la firma sulla testata.",
+      "fonte": "Radio Studio 93",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZnNyRFZzb1BodmRsOXdQSE5yQ0MtcXhaUXRyUENsdVVQcXh5bnZhR1RXZTQ4SlFmbGFWYXJ6a3FISzl2V05sendNYjVscG1IZjVPOUNnVVUwYUtOMmtsQXBmSUtsWm5BWXNsMkhMS3RRWGtfUUVwOFNjMkdfWkVJR1ppTktZR0hTVjV6VkNHVF9MN2RUaHdCWmstS01ZcDZrYkV5Nl9jRldnWVZkTVZtNzhn?oc=5",
+      "tipo_link": "aggregatore",
+      "origine": "ricerca_rss",
+      "argomento": "UDC Aprilia / Pietro Fazio"
+    },
+    {
       "id": "rassegna-auto-536fb040c625cb11",
       "data": "2026-12-04",
       "titolo": "Aprilia, Istituto Orzini: l’UDC propone un confronto istituzionale per la sicurezza e la qualità degli ambienti scolastici.",
