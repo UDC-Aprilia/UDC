@@ -6,6 +6,8 @@ on:
       - '.github/workflows/premium-elite-verifica.yml'
       - 'scripts/ottimizza-pubblicazione.mjs'
       - 'scripts/audit-accessibilita.mjs'
+      - 'scripts/confronta-browser.mjs'
+      - 'css/**'
   workflow_dispatch:
 permissions:
   contents: write
@@ -35,7 +37,8 @@ jobs:
           npx playwright install --with-deps chromium
       - name: Formattazione dei nuovi strumenti e verifica qualità
         run: |
-          npx prettier --write scripts/ottimizza-pubblicazione.mjs scripts/audit-accessibilita.mjs
+          npx prettier --write scripts/ottimizza-pubblicazione.mjs scripts/audit-accessibilita.mjs scripts/confronta-browser.mjs
+          python scripts/versiona_risorse.py
           node scripts/verifica-qualita.mjs
           python scripts/verifica-foto.py --check
           python -m pytest -q
@@ -59,8 +62,8 @@ jobs:
           trap 'kill "$before" "$after"' EXIT
           for i in $(seq 1 20); do curl -fsS http://127.0.0.1:8001/index.html >/dev/null && curl -fsS http://127.0.0.1:8000/index.html >/dev/null && break; sleep 1; done
           node scripts/browser-check.mjs
-          node scripts/audit-accessibilita.mjs http://127.0.0.1:8000 docs/qualita/PREMIUM-AUDIT-WCAG.json
-          node scripts/confronta-browser.mjs http://127.0.0.1:8001 http://127.0.0.1:8000
+          node scripts/audit-accessibilita.mjs http://127.0.0.1:8000 docs/qualita/PREMIUM-AUDIT-WCAG.json --rigoroso
+          UDC_CORREZIONI_ACCESSIBILITA=1 node scripts/confronta-browser.mjs http://127.0.0.1:8001 http://127.0.0.1:8000
           mv docs/qualita/CONFRONTO-BROWSER.json docs/qualita/PREMIUM-CONFRONTO.json
           git restore -- docs/qualita/CONFRONTO-BROWSER.json
       - name: Verifica anche la modalità manutenzione
@@ -83,9 +86,9 @@ jobs:
         run: |
           test "$(git branch --show-current)" = "premium-elite-2026-12-14"
           test ! -e manutenzione.attiva
-          git add -- scripts/ottimizza-pubblicazione.mjs scripts/audit-accessibilita.mjs docs/qualita/PREMIUM-*.json
+          git add -- scripts/ottimizza-pubblicazione.mjs scripts/audit-accessibilita.mjs scripts/confronta-browser.mjs docs/qualita/PREMIUM-*.json '*.html' css
           git diff --cached --exit-code -- data assets documenti lettere pubblicazioni sorgenti_non_pubblicati CNAME robots.txt
           git config user.name "UDC quality"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -m "Verifica ottimizzazione dell'artefatto e audit WCAG dettagliato"
+          git commit -m "Verifica correzioni di accessibilita e ottimizzazione Premium Elite"
           git push origin HEAD:refs/heads/premium-elite-2026-12-14

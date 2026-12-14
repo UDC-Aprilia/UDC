@@ -457,7 +457,7 @@
     font-size: .73rem;
     line-height: 1.55;
     margin: 0 0 16px;
-    color: #708195;
+    color: var(--udc-testo-secondario-accessibile);
 }
 .udc-news-bottom {
     margin-top: 25px;
@@ -470,7 +470,7 @@
     font-size: .65rem;
     font-weight: 800;
     letter-spacing: .13em;
-    color: #7b899a;
+    color: var(--udc-testo-secondario-accessibile);
     margin-right: auto;
 }
 .udc-news-bottom .text-link {
@@ -613,7 +613,7 @@
     text-decoration: underline;
 }
 .udc-teaser-card p {
-    color: #6b798b;
+    color: var(--udc-testo-secondario-accessibile);
     font-size: .83rem;
     margin: 0 0 18px;
 }
@@ -629,7 +629,7 @@
 }
 .udc-teaser-card small {
     display: block;
-    color: #76879b;
+    color: var(--udc-testo-secondario-accessibile);
     font-size: .7rem;
     line-height: 1.6;
     margin-top: 10px;

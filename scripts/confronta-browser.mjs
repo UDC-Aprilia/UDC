@@ -129,6 +129,9 @@ try {
             const regressions = Object.entries(a.access).filter(
                 ([id, count]) => count > (b.access[id] || 0)
             );
+            // Soltanto Home e Notizie contengono correzioni cromatiche intenzionali.
+            const accessChanges = process.env.UDC_CORREZIONI_ACCESSIBILITA === '1' &&
+                ['index.html', 'notizie.html'].includes(name);
             const sameText = b.data.text === a.data.text;
             const normalizeLinks = (links, origin) =>
                 links.map((link) =>
@@ -146,6 +149,7 @@ try {
                 page: name,
                 width: viewport.width,
                 pixelDiffPercent: Number(percent.toFixed(4)),
+                intentionalAccessibilityChange: accessChanges,
                 sameText,
                 sameLinks,
                 sameImages,
@@ -169,7 +173,7 @@ try {
                 !sameLinks ||
                 !sameImages ||
                 b.data.title !== a.data.title ||
-                percent > 0.5 ||
+                percent > (accessChanges ? 5 : 0.5) ||
                 regressions.length ||
                 (a.data.horizontalOverflow && !b.data.horizontalOverflow) ||
                 a.errors.some((x) => !b.errors.includes(x)) ||

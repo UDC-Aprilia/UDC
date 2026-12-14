@@ -126,7 +126,7 @@ body {
     font-size: .73rem;
     text-transform: uppercase;
     letter-spacing: .1em;
-    color: #6d7b8d;
+    color: var(--udc-testo-secondario-accessibile);
 }
 .elite-caption-line span {
     color: var(--rosso);
@@ -457,23 +457,38 @@ body {
     align-items: center;
     gap: 13px;
 }
+/* Area interattiva WCAG 2.2: il punto visibile rimane piccolo,
+   ma ogni pulsante ha una superficie di almeno 24 × 24 CSS pixel. */
 .elite-dots {
     display: flex;
+    flex-wrap: wrap;
     align-items: center;
-    gap: 9px;
+    gap: 2px;
 }
 .elite-dots button {
     cursor: pointer;
+    display: grid;
+    place-items: center;
+    flex: 0 0 24px;
+    width: 24px;
+    height: 24px;
+    min-width: 24px;
+    min-height: 24px;
+    border-radius: 50%;
+    border: 0;
+    background: transparent;
+    padding: 0;
+}
+.elite-dots button::before {
+    content: "";
     width: 11px;
     height: 11px;
-    border-radius: 99px;
+    border-radius: 50%;
     border: 1px solid #fff;
     background: #fff8;
     box-shadow: 0 1px 4px #0019;
-    padding: 0;
-    transition: background .2s,transform .2s;
 }
-.elite-dots button.is-current {
+.elite-dots button.is-current::before {
     background: #fff;
     transform: scale(1.15);
 }
@@ -497,9 +512,11 @@ body {
     .elite-slide-ui {
         padding: 17px 14px;
         gap: 8px;
+        flex-direction: column;
+        align-items: flex-start;
     }
     .elite-slide-text {
-        max-width: 60%;
+        max-width: 100%;
     }
     .elite-slide-text strong {
         font-size: .97rem;
@@ -508,9 +525,9 @@ body {
         gap: 9px;
     }
     .elite-dots {
-        gap: 7px;
+        gap: 2px;
     }
-    .elite-dots button {
+    .elite-dots button::before {
         width: 9px;
         height: 9px;
     }
