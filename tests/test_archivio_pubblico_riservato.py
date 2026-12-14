@@ -4,8 +4,9 @@ ROOT = Path(__file__).resolve().parents[1]
 
 def test_approvazione_esplicita():
     code = (ROOT / 'js/sito.js').read_text(encoding='utf-8')
-    assert 'x.pubblica === true && x.verifica_privacy === true' in code
-    assert 'x.risposta_pubblicabile === true && x.verifica_privacy_risposta === true' in code
+    normalized = ' '.join(code.split())
+    assert 'x.pubblica === true && x.verifica_privacy === true' in normalized
+    assert 'x.risposta_pubblicabile === true && x.verifica_privacy_risposta === true' in normalized
     assert 'Sintesi del riscontro:' in code
 
 def test_catalogo_solo_lettere_approvate():

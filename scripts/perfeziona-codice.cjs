@@ -153,6 +153,7 @@ function consolidateCss(){
     for(const [v,k] of Object.entries({...tokens,...radii})){
         rule.append(postcss.decl({prop:k,value:v,raws:{before:'\n    ',between:': '}}));
     }
+    rule.raws.semicolon=true;
     write('css/stile.css',root.toString());
     for(const f of files){
         const p='css/'+f,r=postcss.parse(read(p));
@@ -201,6 +202,10 @@ function consolidateCss(){
 }
 (async()=>{
     await formatJs();
+    for (const name of fs.readdirSync('scripts').filter(n => n.endsWith('.mjs'))) {
+        const p = 'scripts/' + name;
+        write(p, await prettier.format(read(p), options));
+    }
     consolidateCss();
     fs.mkdirSync('docs/qualita',{recursive:true});
     write('docs/qualita/METRICHE-CODICE.json',JSON.stringify(report,null,2)+'\n');

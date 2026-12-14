@@ -13,6 +13,6 @@ def test_archivio_lettere():
     assert all((ROOT/'lettere'/y).is_dir() for y in ('2025','2026'))
     js = (ROOT/'js/sito.js').read_text()
     pages = (ROOT / "js/pagine.js").read_text(encoding="utf-8")
-    assert "documentCards(d.lettere || [], 'lettera')" in pages
-    assert "['lettere.json', 'lettere', 'lettere']" in js
+    assert "documentCards(d.lettere || [], 'lettera')" in " ".join(pages.split())
+    assert "['lettere.json', 'lettere', 'lettere']" in " ".join(js.split())
     assert 'Lettere istituzionali' in js
