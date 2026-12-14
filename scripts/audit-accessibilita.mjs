@@ -49,7 +49,9 @@ try {
                         ? route.continue()
                         : route.abort()
                 );
-                await page.addInitScript(() => { Math.random = () => 0.42; });
+                await page.addInitScript(() => {
+                    Math.random = () => 0.42;
+                });
                 await page.goto(origin + '/' + name, { waitUntil: 'networkidle' });
                 await page.locator('#contenuto').waitFor({ state: 'attached' });
                 await page.addScriptTag({ content: axeSource });

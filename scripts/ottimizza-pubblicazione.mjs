@@ -55,5 +55,8 @@ const totals = report.reduce(
 assert(totals.bytesAfter < totals.bytesBefore, 'Nessun risparmio di byte.');
 console.log(JSON.stringify({ totals, files: report }, null, 2));
 if (process.env.UDC_METRICHE_OUTPUT) {
-    writeFileSync(process.env.UDC_METRICHE_OUTPUT, JSON.stringify({ totals, files: report }, null, 2) + '\n');
+    writeFileSync(
+        process.env.UDC_METRICHE_OUTPUT,
+        JSON.stringify({ totals, files: report }, null, 2) + '\n'
+    );
 }

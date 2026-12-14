@@ -1,0 +1,115 @@
+{
+  "totals": {
+    "bytesBefore": 440344,
+    "bytesAfter": 309053,
+    "gzipBefore": 123676,
+    "gzipAfter": 113655
+  },
+  "files": [
+    {
+      "file": "anteprima-notizie.js",
+      "bytesBefore": 3510,
+      "bytesAfter": 2279,
+      "gzipBefore": 1402,
+      "gzipAfter": 1189
+    },
+    {
+      "file": "caroselli.js",
+      "bytesBefore": 4500,
+      "bytesAfter": 2777,
+      "gzipBefore": 1370,
+      "gzipAfter": 1066
+    },
+    {
+      "file": "configurazione.js",
+      "bytesBefore": 3356,
+      "bytesAfter": 2213,
+      "gzipBefore": 1042,
+      "gzipAfter": 897
+    },
+    {
+      "file": "contenuti.js",
+      "bytesBefore": 3477,
+      "bytesAfter": 2134,
+      "gzipBefore": 1302,
+      "gzipAfter": 936
+    },
+    {
+      "file": "dati-locali.js",
+      "bytesBefore": 183126,
+      "bytesAfter": 138488,
+      "gzipBefore": 56816,
+      "gzipAfter": 55478
+    },
+    {
+      "file": "filtri-archivio.js",
+      "bytesBefore": 2369,
+      "bytesAfter": 1436,
+      "gzipBefore": 800,
+      "gzipAfter": 633
+    },
+    {
+      "file": "gestione-foto.js",
+      "bytesBefore": 12843,
+      "bytesAfter": 7930,
+      "gzipBefore": 3692,
+      "gzipAfter": 3118
+    },
+    {
+      "file": "gestione-notizie.js",
+      "bytesBefore": 39385,
+      "bytesAfter": 25375,
+      "gzipBefore": 9343,
+      "gzipAfter": 8175
+    },
+    {
+      "file": "home-news.js",
+      "bytesBefore": 17734,
+      "bytesAfter": 12627,
+      "gzipBefore": 5438,
+      "gzipAfter": 4753
+    },
+    {
+      "file": "pagine.js",
+      "bytesBefore": 56113,
+      "bytesAfter": 43474,
+      "gzipBefore": 13885,
+      "gzipAfter": 13371
+    },
+    {
+      "file": "pubblicazioni.js",
+      "bytesBefore": 4948,
+      "bytesAfter": 3902,
+      "gzipBefore": 1755,
+      "gzipAfter": 1706
+    },
+    {
+      "file": "rete-udc.js",
+      "bytesBefore": 5577,
+      "bytesAfter": 3586,
+      "gzipBefore": 1771,
+      "gzipAfter": 1604
+    },
+    {
+      "file": "ricerca.js",
+      "bytesBefore": 13994,
+      "bytesAfter": 9017,
+      "gzipBefore": 4284,
+      "gzipAfter": 3795
+    },
+    {
+      "file": "sito.js",
+      "bytesBefore": 85892,
+      "bytesAfter": 51644,
+      "gzipBefore": 19399,
+      "gzipAfter": 15874
+    },
+    {
+      "file": "utilita.js",
+      "bytesBefore": 3520,
+      "bytesAfter": 2171,
+      "gzipBefore": 1377,
+      "gzipAfter": 1060
+    }
+  ]
+}
