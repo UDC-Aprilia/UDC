@@ -779,32 +779,26 @@
             )
             .join('')}` +
         '</div>';
-    // Manifesto pubblico unico: aggiornato dalla pagina di gestione tramite GitHub API.
-    // Il fallback conserva le fotografie preesistenti in caso di problemi di rete.
-    try {
-        const catalogo = await window.UDCUtils.loadJson('foto.json', 'foto');
-        if (!Array.isArray(catalogo)) throw new Error('Catalogo non valido');
-        d.foto = catalogo;
-    } catch (errore) {
-        console.warn('Galleria: utilizzo archivio di riserva.', errore);
-    }
-    // Cataloghi editoriali: le fonti esterne sono inserite e approvate dal redattore.
-    // L'acquisizione automatica non può verificare affidabilità, pertinenza o diritti.
-    for (const [file, key, localKey] of [
+    // Cataloghi pubblici indipendenti: caricamento parallelo, fallback invariati.
+    const catalogs = [
+        ['foto.json', 'foto', 'foto'],
         ['stampa.json', 'comunicati', 'stampa'],
         ['attivita.json', 'eventi', 'attivita'],
         ['documenti.json', 'documenti', 'documenti'],
         ['lettere.json', 'lettere', 'lettere']
-    ]) {
-        try {
-            const catalogo = await window.UDCUtils.loadJson(file, localKey);
-            if (!Array.isArray(catalogo)) throw new Error('Catalogo non valido');
-            d[key] = catalogo;
-        } catch (error) {
-            console.warn('Catalogo ' + file + ' non disponibile:', error);
-            if (key === 'documenti' || key === 'lettere') d[key] = [];
-        }
-    }
+    ];
+    await Promise.all(
+        catalogs.map(async ([file, key, localKey]) => {
+            try {
+                const catalogo = await window.UDCUtils.loadJson(file, localKey);
+                if (!Array.isArray(catalogo)) throw new Error('Catalogo non valido');
+                d[key] = catalogo;
+            } catch (error) {
+                console.warn('Catalogo ' + file + ' non disponibile:', error);
+                if (key === 'documenti' || key === 'lettere') d[key] = [];
+            }
+        })
+    );
     const uploads = window.UDCPubblicazioni || {};
     d.foto = [
         ...(d.foto || []),

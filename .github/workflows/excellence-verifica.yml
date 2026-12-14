@@ -34,7 +34,8 @@ jobs:
       - name: Dipendenze di collaudo
         run: |
           python -m pip install pytest==8.3.5 beautifulsoup4==4.13.4
-          npm install --no-save --ignore-scripts prettier@3.6.2 terser@5.44.1 playwright@1.56.1 axe-core@4.10.3 pngjs@7.0.0 pixelmatch@7.1.0 lighthouse@12.8.0
+          npm install --ignore-scripts --no-audit
+          test -s package-lock.json
           npx playwright install --with-deps chromium firefox webkit
       - name: Stabilizza formattazione e misura le eccezioni
         run: |
@@ -94,7 +95,8 @@ jobs:
           python scripts/riassumi-lighthouse.py "$RUNNER_TEMP" docs/qualita/EXCELLENCE-LIGHTHOUSE.json
       - name: Controllo dipendenze (rapporto diagnostico)
         run: |
-          npm audit --json > docs/qualita/EXCELLENCE-NPM-AUDIT.json || test -s docs/qualita/EXCELLENCE-NPM-AUDIT.json
+          npm audit --json > docs/qualita/EXCELLENCE-NPM-AUDIT.json || true
+          node -e "const r=require('./docs/qualita/EXCELLENCE-NPM-AUDIT.json'); if(r.error || !r.metadata) process.exit(1); console.log(r.metadata.vulnerabilities)"
       - name: Verifica manutenzione
         run: |
           printf 'Manutenzione di collaudo.\n' > manutenzione.attiva
@@ -116,6 +118,7 @@ jobs:
           test "$(git branch --show-current)" = "excellence-2026-12-14"
           test ! -e manutenzione.attiva
           git add -- js scripts css '*.html' sitemap.xml docs/qualita/ECCEZIONI-RIGHE.json docs/qualita/EXCELLENCE-*.json
+          git add -f -- package.json package-lock.json
           git diff --cached --exit-code -- data assets documenti lettere pubblicazioni sorgenti_non_pubblicati CNAME robots.txt
           git config user.name "UDC quality"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

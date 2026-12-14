@@ -18,6 +18,7 @@ for path in sorted(source.glob("lh-*.json")):
         "CLS": audits["cumulative-layout-shift"].get("numericValue"),
         "TBT_ms": audits["total-blocking-time"].get("numericValue"),
         "FCP_ms": audits["first-contentful-paint"].get("numericValue"),
+        "diagnostics": {k: {"value": v.get("displayValue"), "score": v.get("score"), "details": v.get("details")} for k, v in audits.items() if k in {"largest-contentful-paint-element", "lcp-breakdown-insight", "lcp-discovery-insight", "network-dependency-tree-insight", "image-delivery-insight", "render-blocking-insight", "uses-responsive-images", "unused-javascript", "uses-text-compression"}},
         "note": "Misure di laboratorio; TBT non è INP reale."
     })
 assert len(rows) == 6
