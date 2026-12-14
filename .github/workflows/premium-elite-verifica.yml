@@ -1,0 +1,91 @@
+name: Premium Elite - audit e ottimizzazione
+on:
+  push:
+    branches: [premium-elite-2026-12-14]
+    paths:
+      - '.github/workflows/premium-elite-verifica.yml'
+      - 'scripts/ottimizza-pubblicazione.mjs'
+      - 'scripts/audit-accessibilita.mjs'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: premium-elite-verifica
+  cancel-in-progress: false
+jobs:
+  verifica:
+    if: github.ref == 'refs/heads/premium-elite-2026-12-14'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: premium-elite-2026-12-14
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v5
+        with:
+          node-version: '22'
+      - name: Dipendenze di solo sviluppo
+        run: |
+          python -m pip install pytest==8.3.5 beautifulsoup4==4.13.4
+          npm install --no-save --no-package-lock --ignore-scripts prettier@3.6.2 terser@5.44.1 playwright@1.56.1 axe-core@4.10.3 pngjs@7.0.0 pixelmatch@7.1.0
+          npx playwright install --with-deps chromium
+      - name: Formattazione dei nuovi strumenti e verifica qualità
+        run: |
+          npx prettier --write scripts/ottimizza-pubblicazione.mjs scripts/audit-accessibilita.mjs
+          node scripts/verifica-qualita.mjs
+          python scripts/verifica-foto.py --check
+          python -m pytest -q
+          node scripts/test-utilita.mjs
+          node scripts/check-site.mjs
+      - name: Prepara la build precedente e quella ottimizzata
+        run: |
+          git worktree add --detach "$RUNNER_TEMP/udc-before" 9d8275d4839062c2bf368329690b0bfe5b548c75
+          (cd "$RUNNER_TEMP/udc-before" && python scripts/prepara_sito_pubblico.py)
+          python scripts/prepara_sito_pubblico.py
+          mkdir -p docs/qualita
+          UDC_METRICHE_OUTPUT=docs/qualita/PREMIUM-RISORSE.json node scripts/ottimizza-pubblicazione.mjs
+          PYTHONPATH=scripts python -c "from pathlib import Path; from versiona_risorse import version_assets; version_assets(Path('_site'))"
+          git diff --exit-code -- data assets documenti lettere pubblicazioni sorgenti_non_pubblicati
+      - name: Confronto grafico, funzionalità, audit WCAG dettagliato
+        run: |
+          python -m http.server 8001 --bind 127.0.0.1 --directory "$RUNNER_TEMP/udc-before/_site" &
+          before=$!
+          python -m http.server 8000 --bind 127.0.0.1 --directory _site &
+          after=$!
+          trap 'kill "$before" "$after"' EXIT
+          for i in $(seq 1 20); do curl -fsS http://127.0.0.1:8001/index.html >/dev/null && curl -fsS http://127.0.0.1:8000/index.html >/dev/null && break; sleep 1; done
+          node scripts/browser-check.mjs
+          node scripts/audit-accessibilita.mjs http://127.0.0.1:8000 docs/qualita/PREMIUM-AUDIT-WCAG.json
+          node scripts/confronta-browser.mjs http://127.0.0.1:8001 http://127.0.0.1:8000
+          mv docs/qualita/CONFRONTO-BROWSER.json docs/qualita/PREMIUM-CONFRONTO.json
+          git restore -- docs/qualita/CONFRONTO-BROWSER.json
+      - name: Verifica anche la modalità manutenzione
+        run: |
+          printf 'Manutenzione temporanea per test.\n' > manutenzione.attiva
+          trap 'rm -f manutenzione.attiva' EXIT
+          python scripts/prepara_sito_pubblico.py
+          node scripts/ottimizza-pubblicazione.mjs
+          test -f _site/index.html
+          test ! -d _site/data
+          test ! -d _site/js
+      - name: Conserva i rapporti
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: premium-elite-rapporti
+          path: docs/qualita/PREMIUM-*.json
+          if-no-files-found: warn
+      - name: Commit sul solo ramo di verifica
+        run: |
+          test "$(git branch --show-current)" = "premium-elite-2026-12-14"
+          test ! -e manutenzione.attiva
+          git add -- scripts/ottimizza-pubblicazione.mjs scripts/audit-accessibilita.mjs docs/qualita/PREMIUM-*.json
+          git diff --cached --exit-code -- data assets documenti lettere pubblicazioni sorgenti_non_pubblicati CNAME robots.txt
+          git config user.name "UDC quality"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Verifica ottimizzazione dell'artefatto e audit WCAG dettagliato"
+          git push origin HEAD:refs/heads/premium-elite-2026-12-14
