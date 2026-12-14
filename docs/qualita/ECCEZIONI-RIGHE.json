@@ -281,21 +281,21 @@
   },
   {
     "path": "js/sito.js",
-    "line": 827,
+    "line": 821,
     "length": 195,
     "hash": "b64681a810aeb636b7f1aa23a46c6316df06295a5d36221aff8fcb17f3c2c60d",
     "reason": "Eccezione residua del formatter: richiede scomposizione manuale e verifica del comportamento."
   },
   {
     "path": "js/sito.js",
-    "line": 1003,
+    "line": 997,
     "length": 128,
     "hash": "758eff6dc573109b2fa7aaaabd6f77f7a848bb109dd1ecc1807062dd2a35f2b1",
     "reason": "Eccezione residua del formatter: richiede scomposizione manuale e verifica del comportamento."
   },
   {
     "path": "js/sito.js",
-    "line": 1364,
+    "line": 1358,
     "length": 177,
     "hash": "afb1e9b1f489f617f3de79cf0bd1edaa471611546636cff3f6d1d3eb089c9e4e",
     "reason": "Eccezione residua del formatter: richiede scomposizione manuale e verifica del comportamento."

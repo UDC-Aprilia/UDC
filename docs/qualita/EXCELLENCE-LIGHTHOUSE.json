@@ -7,24 +7,1056 @@
       "best-practices": 1,
       "seo": 1
     },
-    "LCP_ms": 962.6699000000001,
-    "CLS": 0.0006811978691469514,
+    "LCP_ms": 843.4695,
+    "CLS": 0,
     "TBT_ms": 0,
-    "FCP_ms": 324.6699,
+    "FCP_ms": 325.4695,
+    "diagnostics": {
+      "largest-contentful-paint-element": {
+        "value": "840\u00a0ms",
+        "score": 1,
+        "details": {
+          "type": "list",
+          "items": [
+            {
+              "type": "table",
+              "headings": [
+                {
+                  "key": "node",
+                  "valueType": "node",
+                  "label": "Element"
+                }
+              ],
+              "items": [
+                {
+                  "node": {
+                    "type": "node",
+                    "lhId": "page-0-P",
+                    "path": "1,HTML,1,BODY,0,DIV,5,MAIN,2,SECTION,0,DIV,2,P",
+                    "selector": "main#contenuto > section.section > div.container > p.section-lead",
+                    "boundingRect": {
+                      "top": 655,
+                      "bottom": 712,
+                      "left": 68,
+                      "right": 838,
+                      "width": 770,
+                      "height": 57
+                    },
+                    "snippet": "<p class=\"section-lead\">",
+                    "nodeLabel": "Consulta le fotografie per anno e mese. Le immagini prive di data documentata s\u2026"
+                  }
+                }
+              ]
+            },
+            {
+              "type": "table",
+              "headings": [
+                {
+                  "key": "phase",
+                  "valueType": "text",
+                  "label": "Phase"
+                },
+                {
+                  "key": "percent",
+                  "valueType": "text",
+                  "label": "% of LCP"
+                },
+                {
+                  "key": "timing",
+                  "valueType": "ms",
+                  "label": "Timing"
+                }
+              ],
+              "items": [
+                {
+                  "phase": "TTFB",
+                  "timing": 121.73475,
+                  "percent": "14%"
+                },
+                {
+                  "phase": "Load Delay",
+                  "timing": 0,
+                  "percent": "0%"
+                },
+                {
+                  "phase": "Load Time",
+                  "timing": 0,
+                  "percent": "0%"
+                },
+                {
+                  "phase": "Render Delay",
+                  "timing": 721.7347500000001,
+                  "percent": "86%"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "unused-javascript": {
+        "value": "",
+        "score": 1,
+        "details": {
+          "type": "opportunity",
+          "headings": [],
+          "items": [],
+          "overallSavingsMs": 0,
+          "overallSavingsBytes": 0,
+          "sortedBy": [
+            "wastedBytes"
+          ],
+          "debugData": {
+            "type": "debugdata",
+            "metricSavings": {
+              "FCP": 0,
+              "LCP": 0
+            }
+          }
+        }
+      },
+      "uses-text-compression": {
+        "value": "Est savings of 271\u00a0KiB",
+        "score": 0,
+        "details": {
+          "type": "opportunity",
+          "headings": [
+            {
+              "key": "url",
+              "valueType": "url",
+              "label": "URL"
+            },
+            {
+              "key": "totalBytes",
+              "valueType": "bytes",
+              "label": "Transfer Size"
+            },
+            {
+              "key": "wastedBytes",
+              "valueType": "bytes",
+              "label": "Est Savings"
+            }
+          ],
+          "items": [
+            {
+              "url": "http://127.0.0.1:8000/js/dati-locali.js?v=feb2e2592702",
+              "totalBytes": 138488,
+              "wastedBytes": 83010
+            },
+            {
+              "url": "http://127.0.0.1:8000/js/sito.js?v=c3ac9efd8503",
+              "totalBytes": 47820,
+              "wastedBytes": 33144
+            },
+            {
+              "url": "http://127.0.0.1:8000/data/stampa.json",
+              "totalBytes": 44407,
+              "wastedBytes": 30270
+            },
+            {
+              "url": "http://127.0.0.1:8000/js/pagine.js?v=151403a3d165",
+              "totalBytes": 43429,
+              "wastedBytes": 30056
+            },
+            {
+              "url": "http://127.0.0.1:8000/css/navigazione-e-archivi.css?v=133b66521f34",
+              "totalBytes": 27649,
+              "wastedBytes": 21259
+            },
+            {
+              "url": "http://127.0.0.1:8000/css/home-e-componenti.css?v=e2dcd810cc79",
+              "totalBytes": 26761,
+              "wastedBytes": 20862
+            },
+            {
+              "url": "http://127.0.0.1:8000/data/documenti.json",
+              "totalBytes": 19378,
+              "wastedBytes": 15429
+            },
+            {
+              "url": "http://127.0.0.1:8000/css/pagine.css?v=6814eaec89c9",
+              "totalBytes": 19011,
+              "wastedBytes": 14491
+            },
+            {
+              "url": "http://127.0.0.1:8000/css/stile.css?v=5080233c1621",
+              "totalBytes": 11396,
+              "wastedBytes": 8472
+            },
+            {
+              "url": "http://127.0.0.1:8000/js/ricerca.js?v=956c025062f4",
+              "totalBytes": 9207,
+              "wastedBytes": 5342
+            },
+            {
+              "url": "http://127.0.0.1:8000/js/contenuti.js?v=25dae96168a1",
+              "totalBytes": 5790,
+              "wastedBytes": 3733
+            },
+            {
+              "url": "http://127.0.0.1:8000/data/attivita.json",
+              "totalBytes": 5367,
+              "wastedBytes": 2995
+            },
+            {
+              "url": "http://127.0.0.1:8000/foto.html",
+              "totalBytes": 3917,
+              "wastedBytes": 2616
+            },
+            {
+              "url": "http://127.0.0.1:8000/data/lettere.json",
+              "totalBytes": 3527,
+              "wastedBytes": 2382
+            },
+            {
+              "url": "http://127.0.0.1:8000/js/pubblicazioni.js?v=042d226f5557",
+              "totalBytes": 3902,
+              "wastedBytes": 2196
+            },
+            {
+              "url": "http://127.0.0.1:8000/js/caroselli.js?v=b8ea986a8d35",
+              "totalBytes": 2777,
+              "wastedBytes": 1711
+            }
+          ],
+          "overallSavingsMs": 160,
+          "overallSavingsBytes": 277968,
+          "sortedBy": [
+            "wastedBytes"
+          ],
+          "debugData": {
+            "type": "debugdata",
+            "metricSavings": {
+              "FCP": 80,
+              "LCP": 160
+            }
+          }
+        }
+      },
+      "uses-responsive-images": {
+        "value": "Est savings of 255\u00a0KiB",
+        "score": 0,
+        "details": {
+          "type": "opportunity",
+          "headings": [
+            {
+              "key": "node",
+              "valueType": "node",
+              "label": ""
+            },
+            {
+              "key": "url",
+              "valueType": "url",
+              "label": "URL"
+            },
+            {
+              "key": "totalBytes",
+              "valueType": "bytes",
+              "label": "Resource Size"
+            },
+            {
+              "key": "wastedBytes",
+              "valueType": "bytes",
+              "label": "Est Savings"
+            }
+          ],
+          "items": [
+            {
+              "node": {
+                "type": "node",
+                "lhId": "1-54-IMG",
+                "path": "1,HTML,1,BODY,0,DIV,6,FOOTER,0,DIV,0,DIV,0,DIV,0,DIV,0,SPAN,0,IMG",
+                "selector": "div > div.logo-foot > span.logo-foot-disc > img",
+                "boundingRect": {
+                  "top": 1061,
+                  "bottom": 1153,
+                  "left": 78,
+                  "right": 170,
+                  "width": 92,
+                  "height": 92
+                },
+                "snippet": "<img src=\"assets/logo.png\" alt=\"Logo UDC Aprilia\">",
+                "nodeLabel": "Logo UDC Aprilia"
+              },
+              "url": "http://127.0.0.1:8000/assets/logo.png",
+              "totalBytes": 269822,
+              "wastedBytes": 260687,
+              "wastedPercent": 96.6144
+            }
+          ],
+          "overallSavingsMs": 200,
+          "overallSavingsBytes": 260687,
+          "sortedBy": [
+            "wastedBytes"
+          ],
+          "debugData": {
+            "type": "debugdata",
+            "metricSavings": {
+              "FCP": 0,
+              "LCP": 200
+            }
+          }
+        }
+      },
+      "image-delivery-insight": {
+        "value": "Est savings of 262\u00a0KiB",
+        "score": 0,
+        "details": {
+          "type": "table",
+          "headings": [
+            {
+              "key": "url",
+              "valueType": "url",
+              "label": "URL",
+              "subItemsHeading": {
+                "key": "reason",
+                "valueType": "text"
+              }
+            },
+            {
+              "key": "totalBytes",
+              "valueType": "bytes",
+              "label": "Resource Size"
+            },
+            {
+              "key": "wastedBytes",
+              "valueType": "bytes",
+              "label": "Est Savings",
+              "subItemsHeading": {
+                "key": "wastedBytes",
+                "valueType": "bytes"
+              }
+            }
+          ],
+          "items": [
+            {
+              "url": "http://127.0.0.1:8000/assets/logo.png",
+              "totalBytes": 269822,
+              "wastedBytes": 268411,
+              "subItems": {
+                "type": "subitems",
+                "items": [
+                  {
+                    "reason": "Using a modern image format (WebP, AVIF) or increasing the image compression could improve this image's download size.",
+                    "wastedBytes": 228155
+                  },
+                  {
+                    "reason": "This image file is larger than it needs to be (500x500) for its displayed dimensions (92x92). Use responsive images to reduce the image download size.",
+                    "wastedBytes": 260687
+                  }
+                ]
+              }
+            }
+          ],
+          "debugData": {
+            "type": "debugdata",
+            "wastedBytes": 268411
+          }
+        }
+      },
+      "lcp-breakdown-insight": {
+        "value": null,
+        "score": 1,
+        "details": {
+          "type": "list",
+          "items": [
+            {
+              "type": "table",
+              "headings": [
+                {
+                  "key": "label",
+                  "valueType": "text",
+                  "label": "Subpart"
+                },
+                {
+                  "key": "duration",
+                  "valueType": "ms",
+                  "label": "Duration"
+                }
+              ],
+              "items": [
+                {
+                  "subpart": "timeToFirstByte",
+                  "label": "Time to first byte",
+                  "duration": 4.386
+                },
+                {
+                  "subpart": "elementRenderDelay",
+                  "label": "Element render delay",
+                  "duration": 48.714
+                }
+              ]
+            },
+            {
+              "type": "node",
+              "lhId": "page-0-P",
+              "path": "1,HTML,1,BODY,0,DIV,5,MAIN,2,SECTION,0,DIV,2,P",
+              "selector": "main#contenuto > section.section > div.container > p.section-lead",
+              "boundingRect": {
+                "top": 655,
+                "bottom": 712,
+                "left": 68,
+                "right": 838,
+                "width": 770,
+                "height": 57
+              },
+              "snippet": "<p class=\"section-lead\">",
+              "nodeLabel": "Consulta le fotografie per anno e mese. Le immagini prive di data documentata s\u2026"
+            }
+          ]
+        }
+      },
+      "lcp-discovery-insight": {
+        "value": null,
+        "score": null,
+        "details": null
+      },
+      "network-dependency-tree-insight": {
+        "value": null,
+        "score": 0,
+        "details": {
+          "type": "list",
+          "items": [
+            {
+              "type": "list-section",
+              "value": {
+                "type": "network-tree",
+                "chains": {
+                  "658069E02FE3EB4D5F3487C959E2879A": {
+                    "url": "http://127.0.0.1:8000/foto.html",
+                    "navStartToEndTime": 19,
+                    "transferSize": 4105,
+                    "isLongest": true,
+                    "children": {
+                      "19818.5": {
+                        "url": "http://127.0.0.1:8000/css/navigazione-e-archivi.css?v=133b66521f34",
+                        "navStartToEndTime": 17,
+                        "transferSize": 27837,
+                        "children": {}
+                      },
+                      "19818.4": {
+                        "url": "http://127.0.0.1:8000/css/pagine.css?v=6814eaec89c9",
+                        "navStartToEndTime": 16,
+                        "transferSize": 19199,
+                        "children": {}
+                      },
+                      "19818.3": {
+                        "url": "http://127.0.0.1:8000/css/home-e-componenti.css?v=e2dcd810cc79",
+                        "navStartToEndTime": 16,
+                        "transferSize": 26949,
+                        "children": {}
+                      },
+                      "19818.2": {
+                        "url": "http://127.0.0.1:8000/css/stile.css?v=5080233c1621",
+                        "navStartToEndTime": 16,
+                        "transferSize": 11584,
+                        "children": {}
+                      }
+                    }
+                  }
+                },
+                "longestChain": {
+                  "duration": 19
+                }
+              }
+            },
+            {
+              "type": "list-section",
+              "title": "Preconnected origins",
+              "description": "[preconnect](https://developer.chrome.com/docs/lighthouse/performance/uses-rel-preconnect/) hints help the browser establish a connection earlier in the page load, saving time when the first request for that origin is made. The following are the origins that the page preconnected to.",
+              "value": {
+                "type": "text",
+                "value": "no origins were preconnected"
+              }
+            },
+            {
+              "type": "list-section",
+              "title": "Preconnect candidates",
+              "description": "Add [preconnect](https://developer.chrome.com/docs/lighthouse/performance/uses-rel-preconnect/) hints to your most important origins, but try to use no more than 4.",
+              "value": {
+                "type": "text",
+                "value": "No additional origins are good candidates for preconnecting"
+              }
+            }
+          ]
+        }
+      },
+      "render-blocking-insight": {
+        "value": "Est savings of 160\u00a0ms",
+        "score": 0,
+        "details": {
+          "type": "table",
+          "headings": [
+            {
+              "key": "url",
+              "valueType": "url",
+              "label": "URL"
+            },
+            {
+              "key": "totalBytes",
+              "valueType": "bytes",
+              "label": "Transfer Size"
+            },
+            {
+              "key": "wastedMs",
+              "valueType": "timespanMs",
+              "label": "Duration"
+            }
+          ],
+          "items": [
+            {
+              "url": "http://127.0.0.1:8000/css/navigazione-e-archivi.css?v=133b66521f34",
+              "totalBytes": 27837,
+              "wastedMs": 162
+            },
+            {
+              "url": "http://127.0.0.1:8000/css/pagine.css?v=6814eaec89c9",
+              "totalBytes": 19199,
+              "wastedMs": 122
+            },
+            {
+              "url": "http://127.0.0.1:8000/css/stile.css?v=5080233c1621",
+              "totalBytes": 11584
+            },
+            {
+              "url": "http://127.0.0.1:8000/css/home-e-componenti.css?v=e2dcd810cc79",
+              "totalBytes": 26949,
+              "wastedMs": 122
+            }
+          ]
+        }
+      }
+    },
     "note": "Misure di laboratorio; TBT non \u00e8 INP reale."
   },
   {
     "scenario": "lh-foto-mobile",
     "scores": {
-      "performance": 0.82,
+      "performance": 0.86,
       "accessibility": 1,
       "best-practices": 1,
       "seo": 1
     },
-    "LCP_ms": 4952.9322,
+    "LCP_ms": 4202.0972,
     "CLS": 0,
-    "TBT_ms": 20,
-    "FCP_ms": 1352.9322,
+    "TBT_ms": 16,
+    "FCP_ms": 1352.0972,
+    "diagnostics": {
+      "largest-contentful-paint-element": {
+        "value": "4,200\u00a0ms",
+        "score": 0,
+        "details": {
+          "type": "list",
+          "items": [
+            {
+              "type": "table",
+              "headings": [
+                {
+                  "key": "node",
+                  "valueType": "node",
+                  "label": "Element"
+                }
+              ],
+              "items": [
+                {
+                  "node": {
+                    "type": "node",
+                    "lhId": "page-0-P",
+                    "path": "1,HTML,1,BODY,0,DIV,5,MAIN,2,SECTION,0,DIV,2,P",
+                    "selector": "main#contenuto > section.section > div.container > p.section-lead",
+                    "boundingRect": {
+                      "top": 566,
+                      "bottom": 652,
+                      "left": 14,
+                      "right": 398,
+                      "width": 384,
+                      "height": 86
+                    },
+                    "snippet": "<p class=\"section-lead\">",
+                    "nodeLabel": "Consulta le fotografie per anno e mese. Le immagini prive di data documentata s\u2026"
+                  }
+                }
+              ]
+            },
+            {
+              "type": "table",
+              "headings": [
+                {
+                  "key": "phase",
+                  "valueType": "text",
+                  "label": "Phase"
+                },
+                {
+                  "key": "percent",
+                  "valueType": "text",
+                  "label": "% of LCP"
+                },
+                {
+                  "key": "timing",
+                  "valueType": "ms",
+                  "label": "Timing"
+                }
+              ],
+              "items": [
+                {
+                  "phase": "TTFB",
+                  "timing": 451.0486,
+                  "percent": "11%"
+                },
+                {
+                  "phase": "Load Delay",
+                  "timing": 0,
+                  "percent": "0%"
+                },
+                {
+                  "phase": "Load Time",
+                  "timing": 0,
+                  "percent": "0%"
+                },
+                {
+                  "phase": "Render Delay",
+                  "timing": 3751.0486,
+                  "percent": "89%"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "unused-javascript": {
+        "value": "",
+        "score": 1,
+        "details": {
+          "type": "opportunity",
+          "headings": [],
+          "items": [],
+          "overallSavingsMs": 0,
+          "overallSavingsBytes": 0,
+          "sortedBy": [
+            "wastedBytes"
+          ],
+          "debugData": {
+            "type": "debugdata",
+            "metricSavings": {
+              "FCP": 0,
+              "LCP": 0
+            }
+          }
+        }
+      },
+      "uses-text-compression": {
+        "value": "Est savings of 271\u00a0KiB",
+        "score": 0,
+        "details": {
+          "type": "opportunity",
+          "headings": [
+            {
+              "key": "url",
+              "valueType": "url",
+              "label": "URL"
+            },
+            {
+              "key": "totalBytes",
+              "valueType": "bytes",
+              "label": "Transfer Size"
+            },
+            {
+              "key": "wastedBytes",
+              "valueType": "bytes",
+              "label": "Est Savings"
+            }
+          ],
+          "items": [
+            {
+              "url": "http://127.0.0.1:8000/js/dati-locali.js?v=feb2e2592702",
+              "totalBytes": 138488,
+              "wastedBytes": 83010
+            },
+            {
+              "url": "http://127.0.0.1:8000/js/sito.js?v=c3ac9efd8503",
+              "totalBytes": 47820,
+              "wastedBytes": 33144
+            },
+            {
+              "url": "http://127.0.0.1:8000/data/stampa.json",
+              "totalBytes": 44407,
+              "wastedBytes": 30270
+            },
+            {
+              "url": "http://127.0.0.1:8000/js/pagine.js?v=151403a3d165",
+              "totalBytes": 43429,
+              "wastedBytes": 30056
+            },
+            {
+              "url": "http://127.0.0.1:8000/css/navigazione-e-archivi.css?v=133b66521f34",
+              "totalBytes": 27649,
+              "wastedBytes": 21259
+            },
+            {
+              "url": "http://127.0.0.1:8000/css/home-e-componenti.css?v=e2dcd810cc79",
+              "totalBytes": 26761,
+              "wastedBytes": 20862
+            },
+            {
+              "url": "http://127.0.0.1:8000/data/documenti.json",
+              "totalBytes": 19378,
+              "wastedBytes": 15429
+            },
+            {
+              "url": "http://127.0.0.1:8000/css/pagine.css?v=6814eaec89c9",
+              "totalBytes": 19011,
+              "wastedBytes": 14491
+            },
+            {
+              "url": "http://127.0.0.1:8000/css/stile.css?v=5080233c1621",
+              "totalBytes": 11396,
+              "wastedBytes": 8472
+            },
+            {
+              "url": "http://127.0.0.1:8000/js/ricerca.js?v=956c025062f4",
+              "totalBytes": 9207,
+              "wastedBytes": 5342
+            },
+            {
+              "url": "http://127.0.0.1:8000/js/contenuti.js?v=25dae96168a1",
+              "totalBytes": 5790,
+              "wastedBytes": 3733
+            },
+            {
+              "url": "http://127.0.0.1:8000/data/attivita.json",
+              "totalBytes": 5367,
+              "wastedBytes": 2995
+            },
+            {
+              "url": "http://127.0.0.1:8000/foto.html",
+              "totalBytes": 3917,
+              "wastedBytes": 2616
+            },
+            {
+              "url": "http://127.0.0.1:8000/data/lettere.json",
+              "totalBytes": 3527,
+              "wastedBytes": 2382
+            },
+            {
+              "url": "http://127.0.0.1:8000/js/pubblicazioni.js?v=042d226f5557",
+              "totalBytes": 3902,
+              "wastedBytes": 2196
+            },
+            {
+              "url": "http://127.0.0.1:8000/js/caroselli.js?v=b8ea986a8d35",
+              "totalBytes": 2777,
+              "wastedBytes": 1711
+            }
+          ],
+          "overallSavingsMs": 1050,
+          "overallSavingsBytes": 277968,
+          "sortedBy": [
+            "wastedBytes"
+          ],
+          "debugData": {
+            "type": "debugdata",
+            "metricSavings": {
+              "FCP": 450,
+              "LCP": 1050
+            }
+          }
+        }
+      },
+      "uses-responsive-images": {
+        "value": "Est savings of 244\u00a0KiB",
+        "score": 0,
+        "details": {
+          "type": "opportunity",
+          "headings": [
+            {
+              "key": "node",
+              "valueType": "node",
+              "label": ""
+            },
+            {
+              "key": "url",
+              "valueType": "url",
+              "label": "URL"
+            },
+            {
+              "key": "totalBytes",
+              "valueType": "bytes",
+              "label": "Resource Size"
+            },
+            {
+              "key": "wastedBytes",
+              "valueType": "bytes",
+              "label": "Est Savings"
+            }
+          ],
+          "items": [
+            {
+              "node": {
+                "type": "node",
+                "lhId": "1-54-IMG",
+                "path": "1,HTML,1,BODY,0,DIV,6,FOOTER,0,DIV,0,DIV,0,DIV,0,DIV,0,SPAN,0,IMG",
+                "selector": "div > div.logo-foot > span.logo-foot-disc > img",
+                "boundingRect": {
+                  "top": 1138,
+                  "bottom": 1216,
+                  "left": 22,
+                  "right": 100,
+                  "width": 78,
+                  "height": 78
+                },
+                "snippet": "<img src=\"assets/logo.png\" alt=\"Logo UDC Aprilia\">",
+                "nodeLabel": "Logo UDC Aprilia"
+              },
+              "url": "http://127.0.0.1:8000/assets/logo.png",
+              "totalBytes": 269822,
+              "wastedBytes": 249712,
+              "wastedPercent": 92.5471
+            }
+          ],
+          "overallSavingsMs": 1350,
+          "overallSavingsBytes": 249712,
+          "sortedBy": [
+            "wastedBytes"
+          ],
+          "debugData": {
+            "type": "debugdata",
+            "metricSavings": {
+              "FCP": 0,
+              "LCP": 1350
+            }
+          }
+        }
+      },
+      "image-delivery-insight": {
+        "value": "Est savings of 263\u00a0KiB",
+        "score": 0,
+        "details": {
+          "type": "table",
+          "headings": [
+            {
+              "key": "url",
+              "valueType": "url",
+              "label": "URL",
+              "subItemsHeading": {
+                "key": "reason",
+                "valueType": "text"
+              }
+            },
+            {
+              "key": "totalBytes",
+              "valueType": "bytes",
+              "label": "Resource Size"
+            },
+            {
+              "key": "wastedBytes",
+              "valueType": "bytes",
+              "label": "Est Savings",
+              "subItemsHeading": {
+                "key": "wastedBytes",
+                "valueType": "bytes"
+              }
+            }
+          ],
+          "items": [
+            {
+              "url": "http://127.0.0.1:8000/assets/logo.png",
+              "totalBytes": 269822,
+              "wastedBytes": 268808,
+              "subItems": {
+                "type": "subitems",
+                "items": [
+                  {
+                    "reason": "Using a modern image format (WebP, AVIF) or increasing the image compression could improve this image's download size.",
+                    "wastedBytes": 228155
+                  },
+                  {
+                    "reason": "This image file is larger than it needs to be (500x500) for its displayed dimensions (78x78). Use responsive images to reduce the image download size.",
+                    "wastedBytes": 263256
+                  }
+                ]
+              }
+            }
+          ],
+          "debugData": {
+            "type": "debugdata",
+            "wastedBytes": 268808
+          }
+        }
+      },
+      "lcp-breakdown-insight": {
+        "value": null,
+        "score": 1,
+        "details": {
+          "type": "list",
+          "items": [
+            {
+              "type": "table",
+              "headings": [
+                {
+                  "key": "label",
+                  "valueType": "text",
+                  "label": "Subpart"
+                },
+                {
+                  "key": "duration",
+                  "valueType": "ms",
+                  "label": "Duration"
+                }
+              ],
+              "items": [
+                {
+                  "subpart": "timeToFirstByte",
+                  "label": "Time to first byte",
+                  "duration": 4.707999999940395
+                },
+                {
+                  "subpart": "elementRenderDelay",
+                  "label": "Element render delay",
+                  "duration": 37.05800000005961
+                }
+              ]
+            },
+            {
+              "type": "node",
+              "lhId": "page-0-P",
+              "path": "1,HTML,1,BODY,0,DIV,5,MAIN,2,SECTION,0,DIV,2,P",
+              "selector": "main#contenuto > section.section > div.container > p.section-lead",
+              "boundingRect": {
+                "top": 566,
+                "bottom": 652,
+                "left": 14,
+                "right": 398,
+                "width": 384,
+                "height": 86
+              },
+              "snippet": "<p class=\"section-lead\">",
+              "nodeLabel": "Consulta le fotografie per anno e mese. Le immagini prive di data documentata s\u2026"
+            }
+          ]
+        }
+      },
+      "lcp-discovery-insight": {
+        "value": null,
+        "score": null,
+        "details": null
+      },
+      "network-dependency-tree-insight": {
+        "value": null,
+        "score": 0,
+        "details": {
+          "type": "list",
+          "items": [
+            {
+              "type": "list-section",
+              "value": {
+                "type": "network-tree",
+                "chains": {
+                  "3C071698465DB81B1043E954D6D5EFEB": {
+                    "url": "http://127.0.0.1:8000/foto.html",
+                    "navStartToEndTime": 16,
+                    "transferSize": 4105,
+                    "isLongest": true,
+                    "children": {
+                      "19635.4": {
+                        "url": "http://127.0.0.1:8000/css/pagine.css?v=6814eaec89c9",
+                        "navStartToEndTime": 23,
+                        "transferSize": 19199,
+                        "isLongest": true,
+                        "children": {}
+                      },
+                      "19635.2": {
+                        "url": "http://127.0.0.1:8000/css/stile.css?v=5080233c1621",
+                        "navStartToEndTime": 22,
+                        "transferSize": 11584,
+                        "children": {}
+                      },
+                      "19635.5": {
+                        "url": "http://127.0.0.1:8000/css/navigazione-e-archivi.css?v=133b66521f34",
+                        "navStartToEndTime": 22,
+                        "transferSize": 27837,
+                        "children": {}
+                      },
+                      "19635.3": {
+                        "url": "http://127.0.0.1:8000/css/home-e-componenti.css?v=e2dcd810cc79",
+                        "navStartToEndTime": 19,
+                        "transferSize": 26949,
+                        "children": {}
+                      }
+                    }
+                  }
+                },
+                "longestChain": {
+                  "duration": 23
+                }
+              }
+            },
+            {
+              "type": "list-section",
+              "title": "Preconnected origins",
+              "description": "[preconnect](https://developer.chrome.com/docs/lighthouse/performance/uses-rel-preconnect/) hints help the browser establish a connection earlier in the page load, saving time when the first request for that origin is made. The following are the origins that the page preconnected to.",
+              "value": {
+                "type": "text",
+                "value": "no origins were preconnected"
+              }
+            },
+            {
+              "type": "list-section",
+              "title": "Preconnect candidates",
+              "description": "Add [preconnect](https://developer.chrome.com/docs/lighthouse/performance/uses-rel-preconnect/) hints to your most important origins, but try to use no more than 4.",
+              "value": {
+                "type": "text",
+                "value": "No additional origins are good candidates for preconnecting"
+              }
+            }
+          ]
+        }
+      },
+      "render-blocking-insight": {
+        "value": "Est savings of 730\u00a0ms",
+        "score": 0,
+        "details": {
+          "type": "table",
+          "headings": [
+            {
+              "key": "url",
+              "valueType": "url",
+              "label": "URL"
+            },
+            {
+              "key": "totalBytes",
+              "valueType": "bytes",
+              "label": "Transfer Size"
+            },
+            {
+              "key": "wastedMs",
+              "valueType": "timespanMs",
+              "label": "Duration"
+            }
+          ],
+          "items": [
+            {
+              "url": "http://127.0.0.1:8000/css/pagine.css?v=6814eaec89c9",
+              "totalBytes": 19199,
+              "wastedMs": 601
+            },
+            {
+              "url": "http://127.0.0.1:8000/css/stile.css?v=5080233c1621",
+              "totalBytes": 11584,
+              "wastedMs": 301
+            },
+            {
+              "url": "http://127.0.0.1:8000/css/navigazione-e-archivi.css?v=133b66521f34",
+              "totalBytes": 27837,
+              "wastedMs": 751
+            },
+            {
+              "url": "http://127.0.0.1:8000/css/home-e-componenti.css?v=e2dcd810cc79",
+              "totalBytes": 26949,
+              "wastedMs": 751
+            }
+          ]
+        }
+      }
+    },
     "note": "Misure di laboratorio; TBT non \u00e8 INP reale."
   },
   {
@@ -35,24 +1067,1276 @@
       "best-practices": 1,
       "seo": 1
     },
-    "LCP_ms": 1444.1057000000003,
-    "CLS": 0.0006811978691469514,
+    "LCP_ms": 1341.8187000000003,
+    "CLS": 0,
     "TBT_ms": 0,
-    "FCP_ms": 324.1057,
+    "FCP_ms": 321.8187,
+    "diagnostics": {
+      "largest-contentful-paint-element": {
+        "value": "1,340\u00a0ms",
+        "score": 0,
+        "details": {
+          "type": "list",
+          "items": [
+            {
+              "type": "table",
+              "headings": [
+                {
+                  "key": "node",
+                  "valueType": "node",
+                  "label": "Element"
+                }
+              ],
+              "items": [
+                {
+                  "node": {
+                    "type": "node",
+                    "lhId": "page-0-IMG",
+                    "path": "1,HTML,1,BODY,0,DIV,5,MAIN,0,SECTION,0,DIV,1,DIV,0,DIV,0,DIV,0,IMG",
+                    "selector": "div.elite-visual > div.elite-main-photo > div.elite-slide > img",
+                    "boundingRect": {
+                      "top": 192,
+                      "bottom": 717,
+                      "left": 643,
+                      "right": 1268,
+                      "width": 625,
+                      "height": 525
+                    },
+                    "snippet": "<img src=\"assets/festa.jpg\" fetchpriority=\"high\" alt=\"Festa nazionale \u00b7 momento conclusivo\" decoding=\"async\">",
+                    "nodeLabel": "Festa nazionale \u00b7 momento conclusivo"
+                  }
+                }
+              ]
+            },
+            {
+              "type": "table",
+              "headings": [
+                {
+                  "key": "phase",
+                  "valueType": "text",
+                  "label": "Phase"
+                },
+                {
+                  "key": "percent",
+                  "valueType": "text",
+                  "label": "% of LCP"
+                },
+                {
+                  "key": "timing",
+                  "valueType": "ms",
+                  "label": "Timing"
+                }
+              ],
+              "items": [
+                {
+                  "phase": "TTFB",
+                  "timing": 120.90935,
+                  "percent": "9%"
+                },
+                {
+                  "phase": "Load Delay",
+                  "timing": 650.4021004245718,
+                  "percent": "48%"
+                },
+                {
+                  "phase": "Load Time",
+                  "timing": 42.64114729893254,
+                  "percent": "3%"
+                },
+                {
+                  "phase": "Render Delay",
+                  "timing": 527.8661022764959,
+                  "percent": "39%"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "unused-javascript": {
+        "value": "",
+        "score": 1,
+        "details": {
+          "type": "opportunity",
+          "headings": [],
+          "items": [],
+          "overallSavingsMs": 0,
+          "overallSavingsBytes": 0,
+          "sortedBy": [
+            "wastedBytes"
+          ],
+          "debugData": {
+            "type": "debugdata",
+            "metricSavings": {
+              "FCP": 0,
+              "LCP": 0
+            }
+          }
+        }
+      },
+      "uses-text-compression": {
+        "value": "Est savings of 330\u00a0KiB",
+        "score": 0,
+        "details": {
+          "type": "opportunity",
+          "headings": [
+            {
+              "key": "url",
+              "valueType": "url",
+              "label": "URL"
+            },
+            {
+              "key": "totalBytes",
+              "valueType": "bytes",
+              "label": "Transfer Size"
+            },
+            {
+              "key": "wastedBytes",
+              "valueType": "bytes",
+              "label": "Est Savings"
+            }
+          ],
+          "items": [
+            {
+              "url": "http://127.0.0.1:8000/js/dati-locali.js?v=feb2e2592702",
+              "totalBytes": 138488,
+              "wastedBytes": 83010
+            },
+            {
+              "url": "http://127.0.0.1:8000/data/web-news.json",
+              "totalBytes": 86168,
+              "wastedBytes": 50728
+            },
+            {
+              "url": "http://127.0.0.1:8000/js/sito.js?v=c3ac9efd8503",
+              "totalBytes": 47820,
+              "wastedBytes": 33144
+            },
+            {
+              "url": "http://127.0.0.1:8000/data/stampa.json",
+              "totalBytes": 44407,
+              "wastedBytes": 30270
+            },
+            {
+              "url": "http://127.0.0.1:8000/js/pagine.js?v=151403a3d165",
+              "totalBytes": 43429,
+              "wastedBytes": 30056
+            },
+            {
+              "url": "http://127.0.0.1:8000/css/navigazione-e-archivi.css?v=133b66521f34",
+              "totalBytes": 27649,
+              "wastedBytes": 21259
+            },
+            {
+              "url": "http://127.0.0.1:8000/css/home-e-componenti.css?v=e2dcd810cc79",
+              "totalBytes": 26761,
+              "wastedBytes": 20862
+            },
+            {
+              "url": "http://127.0.0.1:8000/data/documenti.json",
+              "totalBytes": 19378,
+              "wastedBytes": 15429
+            },
+            {
+              "url": "http://127.0.0.1:8000/css/pagine.css?v=6814eaec89c9",
+              "totalBytes": 19011,
+              "wastedBytes": 14491
+            },
+            {
+              "url": "http://127.0.0.1:8000/css/stile.css?v=5080233c1621",
+              "totalBytes": 11396,
+              "wastedBytes": 8472
+            },
+            {
+              "url": "http://127.0.0.1:8000/js/home-news.js?v=5d76171e7786",
+              "totalBytes": 12788,
+              "wastedBytes": 7979
+            },
+            {
+              "url": "http://127.0.0.1:8000/js/ricerca.js?v=956c025062f4",
+              "totalBytes": 9207,
+              "wastedBytes": 5342
+            },
+            {
+              "url": "http://127.0.0.1:8000/js/contenuti.js?v=25dae96168a1",
+              "totalBytes": 5790,
+              "wastedBytes": 3733
+            },
+            {
+              "url": "http://127.0.0.1:8000/index.html",
+              "totalBytes": 5160,
+              "wastedBytes": 3501
+            },
+            {
+              "url": "http://127.0.0.1:8000/data/attivita.json",
+              "totalBytes": 5367,
+              "wastedBytes": 2995
+            },
+            {
+              "url": "http://127.0.0.1:8000/data/lettere.json",
+              "totalBytes": 3527,
+              "wastedBytes": 2382
+            },
+            {
+              "url": "http://127.0.0.1:8000/js/pubblicazioni.js?v=042d226f5557",
+              "totalBytes": 3902,
+              "wastedBytes": 2196
+            },
+            {
+              "url": "http://127.0.0.1:8000/js/caroselli.js?v=b8ea986a8d35",
+              "totalBytes": 2777,
+              "wastedBytes": 1711
+            }
+          ],
+          "overallSavingsMs": 280,
+          "overallSavingsBytes": 337560,
+          "sortedBy": [
+            "wastedBytes"
+          ],
+          "debugData": {
+            "type": "debugdata",
+            "metricSavings": {
+              "FCP": 80,
+              "LCP": 280
+            }
+          }
+        }
+      },
+      "uses-responsive-images": {
+        "value": "Est savings of 654\u00a0KiB",
+        "score": 0,
+        "details": {
+          "type": "opportunity",
+          "headings": [
+            {
+              "key": "node",
+              "valueType": "node",
+              "label": ""
+            },
+            {
+              "key": "url",
+              "valueType": "url",
+              "label": "URL"
+            },
+            {
+              "key": "totalBytes",
+              "valueType": "bytes",
+              "label": "Resource Size"
+            },
+            {
+              "key": "wastedBytes",
+              "valueType": "bytes",
+              "label": "Est Savings"
+            }
+          ],
+          "items": [
+            {
+              "node": {
+                "type": "node",
+                "lhId": "1-76-IMG",
+                "path": "1,HTML,1,BODY,0,DIV,6,FOOTER,0,DIV,0,DIV,0,DIV,0,DIV,0,SPAN,0,IMG",
+                "selector": "div > div.logo-foot > span.logo-foot-disc > img",
+                "boundingRect": {
+                  "top": 3100,
+                  "bottom": 3192,
+                  "left": 78,
+                  "right": 170,
+                  "width": 92,
+                  "height": 92
+                },
+                "snippet": "<img src=\"assets/logo.png\" alt=\"Logo UDC Aprilia\">",
+                "nodeLabel": "Logo UDC Aprilia"
+              },
+              "url": "http://127.0.0.1:8000/assets/logo.png",
+              "totalBytes": 269822,
+              "wastedBytes": 260687,
+              "wastedPercent": 96.6144
+            },
+            {
+              "node": {
+                "type": "node",
+                "lhId": "1-69-IMG",
+                "path": "1,HTML,1,BODY,0,DIV,5,MAIN,0,SECTION,0,DIV,1,DIV,0,DIV,1,DIV,0,IMG",
+                "selector": "div.elite-visual > div.elite-main-photo > div.elite-slide > img",
+                "boundingRect": {
+                  "top": 192,
+                  "bottom": 717,
+                  "left": 643,
+                  "right": 1268,
+                  "width": 625,
+                  "height": 525
+                },
+                "snippet": "<img alt=\"Partecipazione e confronto sul territorio.\" decoding=\"async\" src=\"assets/foto-20261118233445-yhqgue7.jpg\">",
+                "nodeLabel": "Partecipazione e confronto sul territorio."
+              },
+              "url": "http://127.0.0.1:8000/assets/foto-20261118233445-yhqgue7.jpg",
+              "totalBytes": 268828,
+              "wastedBytes": 212734,
+              "wastedPercent": 79.13391685235493
+            },
+            {
+              "node": {
+                "type": "node",
+                "lhId": "1-68-IMG",
+                "path": "1,HTML,1,BODY,0,DIV,5,MAIN,0,SECTION,0,DIV,1,DIV,0,DIV,0,DIV,0,IMG",
+                "selector": "div.elite-visual > div.elite-main-photo > div.elite-slide > img",
+                "boundingRect": {
+                  "top": 192,
+                  "bottom": 717,
+                  "left": 643,
+                  "right": 1268,
+                  "width": 625,
+                  "height": 525
+                },
+                "snippet": "<img src=\"assets/festa.jpg\" fetchpriority=\"high\" alt=\"Festa nazionale \u00b7 momento conclusivo\" decoding=\"async\">",
+                "nodeLabel": "Festa nazionale \u00b7 momento conclusivo"
+              },
+              "url": "http://127.0.0.1:8000/assets/festa.jpg",
+              "totalBytes": 243812,
+              "wastedBytes": 196404,
+              "wastedPercent": 80.55555555555556
+            }
+          ],
+          "overallSavingsMs": 390,
+          "overallSavingsBytes": 669825,
+          "sortedBy": [
+            "wastedBytes"
+          ],
+          "debugData": {
+            "type": "debugdata",
+            "metricSavings": {
+              "FCP": 0,
+              "LCP": 390
+            }
+          }
+        }
+      },
+      "image-delivery-insight": {
+        "value": "Est savings of 645\u00a0KiB",
+        "score": 0,
+        "details": {
+          "type": "table",
+          "headings": [
+            {
+              "key": "url",
+              "valueType": "url",
+              "label": "URL",
+              "subItemsHeading": {
+                "key": "reason",
+                "valueType": "text"
+              }
+            },
+            {
+              "key": "totalBytes",
+              "valueType": "bytes",
+              "label": "Resource Size"
+            },
+            {
+              "key": "wastedBytes",
+              "valueType": "bytes",
+              "label": "Est Savings",
+              "subItemsHeading": {
+                "key": "wastedBytes",
+                "valueType": "bytes"
+              }
+            }
+          ],
+          "items": [
+            {
+              "url": "http://127.0.0.1:8000/assets/logo.png",
+              "totalBytes": 269822,
+              "wastedBytes": 268411,
+              "subItems": {
+                "type": "subitems",
+                "items": [
+                  {
+                    "reason": "Using a modern image format (WebP, AVIF) or increasing the image compression could improve this image's download size.",
+                    "wastedBytes": 228155
+                  },
+                  {
+                    "reason": "This image file is larger than it needs to be (500x500) for its displayed dimensions (92x92). Use responsive images to reduce the image download size.",
+                    "wastedBytes": 260687
+                  }
+                ]
+              }
+            },
+            {
+              "url": "http://127.0.0.1:8000/assets/foto-20261118233445-yhqgue7.jpg",
+              "totalBytes": 268828,
+              "wastedBytes": 207615,
+              "subItems": {
+                "type": "subitems",
+                "items": [
+                  {
+                    "reason": "Using a modern image format (WebP, AVIF) or increasing the image compression could improve this image's download size.",
+                    "wastedBytes": 34821
+                  },
+                  {
+                    "reason": "This image file is larger than it needs to be (1293x1086) for its displayed dimensions (700x525). Use responsive images to reduce the image download size.",
+                    "wastedBytes": 198507
+                  }
+                ]
+              }
+            },
+            {
+              "url": "http://127.0.0.1:8000/assets/festa.jpg",
+              "totalBytes": 243812,
+              "wastedBytes": 184380,
+              "subItems": {
+                "type": "subitems",
+                "items": [
+                  {
+                    "reason": "This image file is larger than it needs to be (1339x1125) for its displayed dimensions (700x525). Use responsive images to reduce the image download size.",
+                    "wastedBytes": 184380
+                  }
+                ]
+              }
+            }
+          ],
+          "debugData": {
+            "type": "debugdata",
+            "wastedBytes": 660406
+          }
+        }
+      },
+      "lcp-breakdown-insight": {
+        "value": null,
+        "score": 1,
+        "details": {
+          "type": "list",
+          "items": [
+            {
+              "type": "table",
+              "headings": [
+                {
+                  "key": "label",
+                  "valueType": "text",
+                  "label": "Subpart"
+                },
+                {
+                  "key": "duration",
+                  "valueType": "ms",
+                  "label": "Duration"
+                }
+              ],
+              "items": [
+                {
+                  "subpart": "timeToFirstByte",
+                  "label": "Time to first byte",
+                  "duration": 4.07
+                },
+                {
+                  "subpart": "resourceLoadDelay",
+                  "label": "Resource load delay",
+                  "duration": 78.907
+                },
+                {
+                  "subpart": "resourceLoadDuration",
+                  "label": "Resource load duration",
+                  "duration": 5.956
+                },
+                {
+                  "subpart": "elementRenderDelay",
+                  "label": "Element render delay",
+                  "duration": 57.675
+                }
+              ]
+            },
+            {
+              "type": "node",
+              "lhId": "page-0-IMG",
+              "path": "1,HTML,1,BODY,0,DIV,5,MAIN,0,SECTION,0,DIV,1,DIV,0,DIV,0,DIV,0,IMG",
+              "selector": "div.elite-visual > div.elite-main-photo > div.elite-slide > img",
+              "boundingRect": {
+                "top": 192,
+                "bottom": 717,
+                "left": 643,
+                "right": 1268,
+                "width": 625,
+                "height": 525
+              },
+              "snippet": "<img src=\"assets/festa.jpg\" fetchpriority=\"high\" alt=\"Festa nazionale \u00b7 momento conclusivo\" decoding=\"async\">",
+              "nodeLabel": "Festa nazionale \u00b7 momento conclusivo"
+            }
+          ]
+        }
+      },
+      "lcp-discovery-insight": {
+        "value": null,
+        "score": 0,
+        "details": {
+          "type": "list",
+          "items": [
+            {
+              "type": "checklist",
+              "items": {
+                "priorityHinted": {
+                  "label": "fetchpriority=high applied",
+                  "value": true
+                },
+                "requestDiscoverable": {
+                  "label": "Request is discoverable in initial document",
+                  "value": false
+                },
+                "eagerlyLoaded": {
+                  "label": "lazy load not applied",
+                  "value": true
+                }
+              }
+            },
+            {
+              "type": "node",
+              "lhId": "page-0-IMG",
+              "path": "1,HTML,1,BODY,0,DIV,5,MAIN,0,SECTION,0,DIV,1,DIV,0,DIV,0,DIV,0,IMG",
+              "selector": "div.elite-visual > div.elite-main-photo > div.elite-slide > img",
+              "boundingRect": {
+                "top": 192,
+                "bottom": 717,
+                "left": 643,
+                "right": 1268,
+                "width": 625,
+                "height": 525
+              },
+              "snippet": "<img src=\"assets/festa.jpg\" fetchpriority=\"high\" alt=\"Festa nazionale \u00b7 momento conclusivo\" decoding=\"async\">",
+              "nodeLabel": "Festa nazionale \u00b7 momento conclusivo"
+            }
+          ]
+        }
+      },
+      "network-dependency-tree-insight": {
+        "value": null,
+        "score": 0,
+        "details": {
+          "type": "list",
+          "items": [
+            {
+              "type": "list-section",
+              "value": {
+                "type": "network-tree",
+                "chains": {
+                  "24E3E34BAC1046DBB3C8ED69C00717C0": {
+                    "url": "http://127.0.0.1:8000/index.html",
+                    "navStartToEndTime": 17,
+                    "transferSize": 5348,
+                    "isLongest": true,
+                    "children": {
+                      "19071.5": {
+                        "url": "http://127.0.0.1:8000/css/navigazione-e-archivi.css?v=133b66521f34",
+                        "navStartToEndTime": 19,
+                        "transferSize": 27837,
+                        "isLongest": true,
+                        "children": {}
+                      },
+                      "19071.3": {
+                        "url": "http://127.0.0.1:8000/css/home-e-componenti.css?v=e2dcd810cc79",
+                        "navStartToEndTime": 19,
+                        "transferSize": 26949,
+                        "children": {}
+                      },
+                      "19071.4": {
+                        "url": "http://127.0.0.1:8000/css/pagine.css?v=6814eaec89c9",
+                        "navStartToEndTime": 18,
+                        "transferSize": 19199,
+                        "children": {}
+                      },
+                      "19071.2": {
+                        "url": "http://127.0.0.1:8000/css/stile.css?v=5080233c1621",
+                        "navStartToEndTime": 16,
+                        "transferSize": 11584,
+                        "children": {}
+                      }
+                    }
+                  }
+                },
+                "longestChain": {
+                  "duration": 19
+                }
+              }
+            },
+            {
+              "type": "list-section",
+              "title": "Preconnected origins",
+              "description": "[preconnect](https://developer.chrome.com/docs/lighthouse/performance/uses-rel-preconnect/) hints help the browser establish a connection earlier in the page load, saving time when the first request for that origin is made. The following are the origins that the page preconnected to.",
+              "value": {
+                "type": "text",
+                "value": "no origins were preconnected"
+              }
+            },
+            {
+              "type": "list-section",
+              "title": "Preconnect candidates",
+              "description": "Add [preconnect](https://developer.chrome.com/docs/lighthouse/performance/uses-rel-preconnect/) hints to your most important origins, but try to use no more than 4.",
+              "value": {
+                "type": "text",
+                "value": "No additional origins are good candidates for preconnecting"
+              }
+            }
+          ]
+        }
+      },
+      "render-blocking-insight": {
+        "value": "Est savings of 150\u00a0ms",
+        "score": 0,
+        "details": {
+          "type": "table",
+          "headings": [
+            {
+              "key": "url",
+              "valueType": "url",
+              "label": "URL"
+            },
+            {
+              "key": "totalBytes",
+              "valueType": "bytes",
+              "label": "Transfer Size"
+            },
+            {
+              "key": "wastedMs",
+              "valueType": "timespanMs",
+              "label": "Duration"
+            }
+          ],
+          "items": [
+            {
+              "url": "http://127.0.0.1:8000/css/navigazione-e-archivi.css?v=133b66521f34",
+              "totalBytes": 27837,
+              "wastedMs": 161
+            },
+            {
+              "url": "http://127.0.0.1:8000/css/home-e-componenti.css?v=e2dcd810cc79",
+              "totalBytes": 26949,
+              "wastedMs": 121
+            },
+            {
+              "url": "http://127.0.0.1:8000/css/pagine.css?v=6814eaec89c9",
+              "totalBytes": 19199,
+              "wastedMs": 121
+            },
+            {
+              "url": "http://127.0.0.1:8000/css/stile.css?v=5080233c1621",
+              "totalBytes": 11584
+            }
+          ]
+        }
+      }
+    },
     "note": "Misure di laboratorio; TBT non \u00e8 INP reale."
   },
   {
     "scenario": "lh-index-mobile",
     "scores": {
-      "performance": 0.76,
+      "performance": 0.75,
       "accessibility": 1,
       "best-practices": 1,
       "seo": 1
     },
-    "LCP_ms": 7502.310100000001,
+    "LCP_ms": 8251.6458,
     "CLS": 0,
-    "TBT_ms": 23,
-    "FCP_ms": 1352.3101,
+    "TBT_ms": 24,
+    "FCP_ms": 1351.6458,
+    "diagnostics": {
+      "largest-contentful-paint-element": {
+        "value": "8,250\u00a0ms",
+        "score": 0,
+        "details": {
+          "type": "list",
+          "items": [
+            {
+              "type": "table",
+              "headings": [
+                {
+                  "key": "node",
+                  "valueType": "node",
+                  "label": "Element"
+                }
+              ],
+              "items": [
+                {
+                  "node": {
+                    "type": "node",
+                    "lhId": "page-0-P",
+                    "path": "1,HTML,1,BODY,0,DIV,5,MAIN,0,SECTION,0,DIV,0,DIV,2,P",
+                    "selector": "section.elite-hero > div.container > div.elite-copy > p",
+                    "boundingRect": {
+                      "top": 334,
+                      "bottom": 451,
+                      "left": 14,
+                      "right": 398,
+                      "width": 384,
+                      "height": 117
+                    },
+                    "snippet": "<p>",
+                    "nodeLabel": "Informazioni, iniziative e documenti del coordinamento comunale. Un punto di ri\u2026"
+                  }
+                }
+              ]
+            },
+            {
+              "type": "table",
+              "headings": [
+                {
+                  "key": "phase",
+                  "valueType": "text",
+                  "label": "Phase"
+                },
+                {
+                  "key": "percent",
+                  "valueType": "text",
+                  "label": "% of LCP"
+                },
+                {
+                  "key": "timing",
+                  "valueType": "ms",
+                  "label": "Timing"
+                }
+              ],
+              "items": [
+                {
+                  "phase": "TTFB",
+                  "timing": 450.8229,
+                  "percent": "5%"
+                },
+                {
+                  "phase": "Load Delay",
+                  "timing": 0,
+                  "percent": "0%"
+                },
+                {
+                  "phase": "Load Time",
+                  "timing": 0,
+                  "percent": "0%"
+                },
+                {
+                  "phase": "Render Delay",
+                  "timing": 7800.8229,
+                  "percent": "95%"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "unused-javascript": {
+        "value": "",
+        "score": 1,
+        "details": {
+          "type": "opportunity",
+          "headings": [],
+          "items": [],
+          "overallSavingsMs": 0,
+          "overallSavingsBytes": 0,
+          "sortedBy": [
+            "wastedBytes"
+          ],
+          "debugData": {
+            "type": "debugdata",
+            "metricSavings": {
+              "FCP": 0,
+              "LCP": 0
+            }
+          }
+        }
+      },
+      "uses-text-compression": {
+        "value": "Est savings of 330\u00a0KiB",
+        "score": 0,
+        "details": {
+          "type": "opportunity",
+          "headings": [
+            {
+              "key": "url",
+              "valueType": "url",
+              "label": "URL"
+            },
+            {
+              "key": "totalBytes",
+              "valueType": "bytes",
+              "label": "Transfer Size"
+            },
+            {
+              "key": "wastedBytes",
+              "valueType": "bytes",
+              "label": "Est Savings"
+            }
+          ],
+          "items": [
+            {
+              "url": "http://127.0.0.1:8000/js/dati-locali.js?v=feb2e2592702",
+              "totalBytes": 138488,
+              "wastedBytes": 83010
+            },
+            {
+              "url": "http://127.0.0.1:8000/data/web-news.json",
+              "totalBytes": 86168,
+              "wastedBytes": 50728
+            },
+            {
+              "url": "http://127.0.0.1:8000/js/sito.js?v=c3ac9efd8503",
+              "totalBytes": 47820,
+              "wastedBytes": 33144
+            },
+            {
+              "url": "http://127.0.0.1:8000/data/stampa.json",
+              "totalBytes": 44407,
+              "wastedBytes": 30270
+            },
+            {
+              "url": "http://127.0.0.1:8000/js/pagine.js?v=151403a3d165",
+              "totalBytes": 43429,
+              "wastedBytes": 30056
+            },
+            {
+              "url": "http://127.0.0.1:8000/css/navigazione-e-archivi.css?v=133b66521f34",
+              "totalBytes": 27649,
+              "wastedBytes": 21259
+            },
+            {
+              "url": "http://127.0.0.1:8000/css/home-e-componenti.css?v=e2dcd810cc79",
+              "totalBytes": 26761,
+              "wastedBytes": 20862
+            },
+            {
+              "url": "http://127.0.0.1:8000/data/documenti.json",
+              "totalBytes": 19378,
+              "wastedBytes": 15429
+            },
+            {
+              "url": "http://127.0.0.1:8000/css/pagine.css?v=6814eaec89c9",
+              "totalBytes": 19011,
+              "wastedBytes": 14491
+            },
+            {
+              "url": "http://127.0.0.1:8000/css/stile.css?v=5080233c1621",
+              "totalBytes": 11396,
+              "wastedBytes": 8472
+            },
+            {
+              "url": "http://127.0.0.1:8000/js/home-news.js?v=5d76171e7786",
+              "totalBytes": 12788,
+              "wastedBytes": 7979
+            },
+            {
+              "url": "http://127.0.0.1:8000/js/ricerca.js?v=956c025062f4",
+              "totalBytes": 9207,
+              "wastedBytes": 5342
+            },
+            {
+              "url": "http://127.0.0.1:8000/js/contenuti.js?v=25dae96168a1",
+              "totalBytes": 5790,
+              "wastedBytes": 3733
+            },
+            {
+              "url": "http://127.0.0.1:8000/index.html",
+              "totalBytes": 5160,
+              "wastedBytes": 3501
+            },
+            {
+              "url": "http://127.0.0.1:8000/data/attivita.json",
+              "totalBytes": 5367,
+              "wastedBytes": 2995
+            },
+            {
+              "url": "http://127.0.0.1:8000/data/lettere.json",
+              "totalBytes": 3527,
+              "wastedBytes": 2382
+            },
+            {
+              "url": "http://127.0.0.1:8000/js/pubblicazioni.js?v=042d226f5557",
+              "totalBytes": 3902,
+              "wastedBytes": 2196
+            },
+            {
+              "url": "http://127.0.0.1:8000/js/caroselli.js?v=b8ea986a8d35",
+              "totalBytes": 2777,
+              "wastedBytes": 1711
+            }
+          ],
+          "overallSavingsMs": 2100,
+          "overallSavingsBytes": 337560,
+          "sortedBy": [
+            "wastedBytes"
+          ],
+          "debugData": {
+            "type": "debugdata",
+            "metricSavings": {
+              "FCP": 450,
+              "LCP": 2100
+            }
+          }
+        }
+      },
+      "uses-responsive-images": {
+        "value": "Est savings of 601\u00a0KiB",
+        "score": 0,
+        "details": {
+          "type": "opportunity",
+          "headings": [
+            {
+              "key": "node",
+              "valueType": "node",
+              "label": ""
+            },
+            {
+              "key": "url",
+              "valueType": "url",
+              "label": "URL"
+            },
+            {
+              "key": "totalBytes",
+              "valueType": "bytes",
+              "label": "Resource Size"
+            },
+            {
+              "key": "wastedBytes",
+              "valueType": "bytes",
+              "label": "Est Savings"
+            }
+          ],
+          "items": [
+            {
+              "node": {
+                "type": "node",
+                "lhId": "1-75-IMG",
+                "path": "1,HTML,1,BODY,0,DIV,6,FOOTER,0,DIV,0,DIV,0,DIV,0,DIV,0,SPAN,0,IMG",
+                "selector": "div > div.logo-foot > span.logo-foot-disc > img",
+                "boundingRect": {
+                  "top": 5059,
+                  "bottom": 5137,
+                  "left": 22,
+                  "right": 100,
+                  "width": 78,
+                  "height": 78
+                },
+                "snippet": "<img src=\"assets/logo.png\" alt=\"Logo UDC Aprilia\">",
+                "nodeLabel": "Logo UDC Aprilia"
+              },
+              "url": "http://127.0.0.1:8000/assets/logo.png",
+              "totalBytes": 269822,
+              "wastedBytes": 249712,
+              "wastedPercent": 92.5471
+            },
+            {
+              "node": {
+                "type": "node",
+                "lhId": "1-67-IMG",
+                "path": "1,HTML,1,BODY,0,DIV,5,MAIN,0,SECTION,0,DIV,1,DIV,0,DIV,0,DIV,0,IMG",
+                "selector": "div.elite-visual > div.elite-main-photo > div.elite-slide > img",
+                "boundingRect": {
+                  "top": 754,
+                  "bottom": 1077,
+                  "left": 14,
+                  "right": 398,
+                  "width": 384,
+                  "height": 323
+                },
+                "snippet": "<img src=\"assets/nomina.jpg\" fetchpriority=\"high\" alt=\"Incontro e attivit\u00e0 istituzionale\" decoding=\"async\">",
+                "nodeLabel": "Incontro e attivit\u00e0 istituzionale"
+              },
+              "url": "http://127.0.0.1:8000/assets/nomina.jpg",
+              "totalBytes": 228714,
+              "wastedBytes": 183466,
+              "wastedPercent": 80.21625
+            },
+            {
+              "node": {
+                "type": "node",
+                "lhId": "1-68-IMG",
+                "path": "1,HTML,1,BODY,0,DIV,5,MAIN,0,SECTION,0,DIV,1,DIV,0,DIV,1,DIV,0,IMG",
+                "selector": "div.elite-visual > div.elite-main-photo > div.elite-slide > img",
+                "boundingRect": {
+                  "top": 754,
+                  "bottom": 1077,
+                  "left": 14,
+                  "right": 398,
+                  "width": 384,
+                  "height": 323
+                },
+                "snippet": "<img alt=\"Partecipazione e confronto sul territorio.\" decoding=\"async\" src=\"assets/foto-20261118233441-x7ivuy8.jpg\">",
+                "nodeLabel": "Partecipazione e confronto sul territorio."
+              },
+              "url": "http://127.0.0.1:8000/assets/foto-20261118233441-x7ivuy8.jpg",
+              "totalBytes": 240768,
+              "wastedBytes": 182610,
+              "wastedPercent": 75.84475443362535
+            }
+          ],
+          "overallSavingsMs": 3440,
+          "overallSavingsBytes": 615788,
+          "sortedBy": [
+            "wastedBytes"
+          ],
+          "debugData": {
+            "type": "debugdata",
+            "metricSavings": {
+              "FCP": 0,
+              "LCP": 3440
+            }
+          }
+        }
+      },
+      "image-delivery-insight": {
+        "value": "Est savings of 680\u00a0KiB",
+        "score": 0,
+        "details": {
+          "type": "table",
+          "headings": [
+            {
+              "key": "url",
+              "valueType": "url",
+              "label": "URL",
+              "subItemsHeading": {
+                "key": "reason",
+                "valueType": "text"
+              }
+            },
+            {
+              "key": "totalBytes",
+              "valueType": "bytes",
+              "label": "Resource Size"
+            },
+            {
+              "key": "wastedBytes",
+              "valueType": "bytes",
+              "label": "Est Savings",
+              "subItemsHeading": {
+                "key": "wastedBytes",
+                "valueType": "bytes"
+              }
+            }
+          ],
+          "items": [
+            {
+              "url": "http://127.0.0.1:8000/assets/logo.png",
+              "totalBytes": 269822,
+              "wastedBytes": 268808,
+              "subItems": {
+                "type": "subitems",
+                "items": [
+                  {
+                    "reason": "Using a modern image format (WebP, AVIF) or increasing the image compression could improve this image's download size.",
+                    "wastedBytes": 228155
+                  },
+                  {
+                    "reason": "This image file is larger than it needs to be (500x500) for its displayed dimensions (78x78). Use responsive images to reduce the image download size.",
+                    "wastedBytes": 263256
+                  }
+                ]
+              }
+            },
+            {
+              "url": "http://127.0.0.1:8000/assets/foto-20261118233441-x7ivuy8.jpg",
+              "totalBytes": 240768,
+              "wastedBytes": 217629,
+              "subItems": {
+                "type": "subitems",
+                "items": [
+                  {
+                    "reason": "Using a modern image format (WebP, AVIF) or increasing the image compression could improve this image's download size.",
+                    "wastedBytes": 6717
+                  },
+                  {
+                    "reason": "This image file is larger than it needs to be (1293x1086) for its displayed dimensions (430x323). Use responsive images to reduce the image download size.",
+                    "wastedBytes": 216965
+                  }
+                ]
+              }
+            },
+            {
+              "url": "http://127.0.0.1:8000/assets/nomina.jpg",
+              "totalBytes": 228714,
+              "wastedBytes": 210194,
+              "subItems": {
+                "type": "subitems",
+                "items": [
+                  {
+                    "reason": "This image file is larger than it needs to be (1429x1200) for its displayed dimensions (430x323). Use responsive images to reduce the image download size.",
+                    "wastedBytes": 210194
+                  }
+                ]
+              }
+            }
+          ],
+          "debugData": {
+            "type": "debugdata",
+            "wastedBytes": 696631
+          }
+        }
+      },
+      "lcp-breakdown-insight": {
+        "value": null,
+        "score": 1,
+        "details": {
+          "type": "list",
+          "items": [
+            {
+              "type": "table",
+              "headings": [
+                {
+                  "key": "label",
+                  "valueType": "text",
+                  "label": "Subpart"
+                },
+                {
+                  "key": "duration",
+                  "valueType": "ms",
+                  "label": "Duration"
+                }
+              ],
+              "items": [
+                {
+                  "subpart": "timeToFirstByte",
+                  "label": "Time to first byte",
+                  "duration": 3.936
+                },
+                {
+                  "subpart": "elementRenderDelay",
+                  "label": "Element render delay",
+                  "duration": 104.029
+                }
+              ]
+            },
+            {
+              "type": "node",
+              "lhId": "page-0-P",
+              "path": "1,HTML,1,BODY,0,DIV,5,MAIN,0,SECTION,0,DIV,0,DIV,2,P",
+              "selector": "section.elite-hero > div.container > div.elite-copy > p",
+              "boundingRect": {
+                "top": 334,
+                "bottom": 451,
+                "left": 14,
+                "right": 398,
+                "width": 384,
+                "height": 117
+              },
+              "snippet": "<p>",
+              "nodeLabel": "Informazioni, iniziative e documenti del coordinamento comunale. Un punto di ri\u2026"
+            }
+          ]
+        }
+      },
+      "lcp-discovery-insight": {
+        "value": null,
+        "score": null,
+        "details": null
+      },
+      "network-dependency-tree-insight": {
+        "value": null,
+        "score": 0,
+        "details": {
+          "type": "list",
+          "items": [
+            {
+              "type": "list-section",
+              "value": {
+                "type": "network-tree",
+                "chains": {
+                  "82F3BDAE3F08EA8E6FA6564733B63273": {
+                    "url": "http://127.0.0.1:8000/index.html",
+                    "navStartToEndTime": 17,
+                    "transferSize": 5348,
+                    "isLongest": true,
+                    "children": {
+                      "18882.5": {
+                        "url": "http://127.0.0.1:8000/css/navigazione-e-archivi.css?v=133b66521f34",
+                        "navStartToEndTime": 23,
+                        "transferSize": 27837,
+                        "isLongest": true,
+                        "children": {}
+                      },
+                      "18882.4": {
+                        "url": "http://127.0.0.1:8000/css/pagine.css?v=6814eaec89c9",
+                        "navStartToEndTime": 23,
+                        "transferSize": 19199,
+                        "children": {}
+                      },
+                      "18882.3": {
+                        "url": "http://127.0.0.1:8000/css/home-e-componenti.css?v=e2dcd810cc79",
+                        "navStartToEndTime": 22,
+                        "transferSize": 26949,
+                        "children": {}
+                      },
+                      "18882.2": {
+                        "url": "http://127.0.0.1:8000/css/stile.css?v=5080233c1621",
+                        "navStartToEndTime": 20,
+                        "transferSize": 11584,
+                        "children": {}
+                      }
+                    }
+                  }
+                },
+                "longestChain": {
+                  "duration": 23
+                }
+              }
+            },
+            {
+              "type": "list-section",
+              "title": "Preconnected origins",
+              "description": "[preconnect](https://developer.chrome.com/docs/lighthouse/performance/uses-rel-preconnect/) hints help the browser establish a connection earlier in the page load, saving time when the first request for that origin is made. The following are the origins that the page preconnected to.",
+              "value": {
+                "type": "text",
+                "value": "no origins were preconnected"
+              }
+            },
+            {
+              "type": "list-section",
+              "title": "Preconnect candidates",
+              "description": "Add [preconnect](https://developer.chrome.com/docs/lighthouse/performance/uses-rel-preconnect/) hints to your most important origins, but try to use no more than 4.",
+              "value": {
+                "type": "text",
+                "value": "No additional origins are good candidates for preconnecting"
+              }
+            }
+          ]
+        }
+      },
+      "render-blocking-insight": {
+        "value": "Est savings of 720\u00a0ms",
+        "score": 0,
+        "details": {
+          "type": "table",
+          "headings": [
+            {
+              "key": "url",
+              "valueType": "url",
+              "label": "URL"
+            },
+            {
+              "key": "totalBytes",
+              "valueType": "bytes",
+              "label": "Transfer Size"
+            },
+            {
+              "key": "wastedMs",
+              "valueType": "timespanMs",
+              "label": "Duration"
+            }
+          ],
+          "items": [
+            {
+              "url": "http://127.0.0.1:8000/css/navigazione-e-archivi.css?v=133b66521f34",
+              "totalBytes": 27837,
+              "wastedMs": 751
+            },
+            {
+              "url": "http://127.0.0.1:8000/css/pagine.css?v=6814eaec89c9",
+              "totalBytes": 19199,
+              "wastedMs": 601
+            },
+            {
+              "url": "http://127.0.0.1:8000/css/home-e-componenti.css?v=e2dcd810cc79",
+              "totalBytes": 26949,
+              "wastedMs": 751
+            },
+            {
+              "url": "http://127.0.0.1:8000/css/stile.css?v=5080233c1621",
+              "totalBytes": 11584,
+              "wastedMs": 301
+            }
+          ]
+        }
+      }
+    },
     "note": "Misure di laboratorio; TBT non \u00e8 INP reale."
   },
   {
@@ -63,10 +2347,535 @@
       "best-practices": 1,
       "seo": 1
     },
-    "LCP_ms": 923.0914,
+    "LCP_ms": 962.0182999999998,
     "CLS": 0.0006811978691469514,
     "TBT_ms": 0,
-    "FCP_ms": 323.0914,
+    "FCP_ms": 324.0183,
+    "diagnostics": {
+      "largest-contentful-paint-element": {
+        "value": "960\u00a0ms",
+        "score": 1,
+        "details": {
+          "type": "list",
+          "items": [
+            {
+              "type": "table",
+              "headings": [
+                {
+                  "key": "node",
+                  "valueType": "node",
+                  "label": "Element"
+                }
+              ],
+              "items": [
+                {
+                  "node": {
+                    "type": "node",
+                    "lhId": "page-0-P",
+                    "path": "1,HTML,1,BODY,0,DIV,5,MAIN,2,SECTION,0,DIV,0,DIV,2,P",
+                    "selector": "section.section > div.container > div.archive-intro > p",
+                    "boundingRect": {
+                      "top": 653,
+                      "bottom": 737,
+                      "left": 68,
+                      "right": 780,
+                      "width": 713,
+                      "height": 84
+                    },
+                    "snippet": "<p>",
+                    "nodeLabel": "Seleziona una categoria per leggere soltanto gli articoli disponibili di quell'\u2026"
+                  }
+                }
+              ]
+            },
+            {
+              "type": "table",
+              "headings": [
+                {
+                  "key": "phase",
+                  "valueType": "text",
+                  "label": "Phase"
+                },
+                {
+                  "key": "percent",
+                  "valueType": "text",
+                  "label": "% of LCP"
+                },
+                {
+                  "key": "timing",
+                  "valueType": "ms",
+                  "label": "Timing"
+                }
+              ],
+              "items": [
+                {
+                  "phase": "TTFB",
+                  "timing": 121.00915,
+                  "percent": "13%"
+                },
+                {
+                  "phase": "Load Delay",
+                  "timing": 0,
+                  "percent": "0%"
+                },
+                {
+                  "phase": "Load Time",
+                  "timing": 0,
+                  "percent": "0%"
+                },
+                {
+                  "phase": "Render Delay",
+                  "timing": 841.0091499999999,
+                  "percent": "87%"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "unused-javascript": {
+        "value": "",
+        "score": 1,
+        "details": {
+          "type": "opportunity",
+          "headings": [],
+          "items": [],
+          "overallSavingsMs": 0,
+          "overallSavingsBytes": 0,
+          "sortedBy": [
+            "wastedBytes"
+          ],
+          "debugData": {
+            "type": "debugdata",
+            "metricSavings": {
+              "FCP": 0,
+              "LCP": 0
+            }
+          }
+        }
+      },
+      "uses-text-compression": {
+        "value": "Est savings of 329\u00a0KiB",
+        "score": 0,
+        "details": {
+          "type": "opportunity",
+          "headings": [
+            {
+              "key": "url",
+              "valueType": "url",
+              "label": "URL"
+            },
+            {
+              "key": "totalBytes",
+              "valueType": "bytes",
+              "label": "Transfer Size"
+            },
+            {
+              "key": "wastedBytes",
+              "valueType": "bytes",
+              "label": "Est Savings"
+            }
+          ],
+          "items": [
+            {
+              "url": "http://127.0.0.1:8000/js/dati-locali.js?v=feb2e2592702",
+              "totalBytes": 138488,
+              "wastedBytes": 83010
+            },
+            {
+              "url": "http://127.0.0.1:8000/data/web-news.json",
+              "totalBytes": 86168,
+              "wastedBytes": 50728
+            },
+            {
+              "url": "http://127.0.0.1:8000/js/sito.js?v=c3ac9efd8503",
+              "totalBytes": 47820,
+              "wastedBytes": 33144
+            },
+            {
+              "url": "http://127.0.0.1:8000/data/stampa.json",
+              "totalBytes": 44407,
+              "wastedBytes": 30270
+            },
+            {
+              "url": "http://127.0.0.1:8000/js/pagine.js?v=151403a3d165",
+              "totalBytes": 43429,
+              "wastedBytes": 30056
+            },
+            {
+              "url": "http://127.0.0.1:8000/css/navigazione-e-archivi.css?v=133b66521f34",
+              "totalBytes": 27649,
+              "wastedBytes": 21259
+            },
+            {
+              "url": "http://127.0.0.1:8000/css/home-e-componenti.css?v=e2dcd810cc79",
+              "totalBytes": 26761,
+              "wastedBytes": 20862
+            },
+            {
+              "url": "http://127.0.0.1:8000/data/documenti.json",
+              "totalBytes": 19378,
+              "wastedBytes": 15429
+            },
+            {
+              "url": "http://127.0.0.1:8000/css/pagine.css?v=6814eaec89c9",
+              "totalBytes": 19011,
+              "wastedBytes": 14491
+            },
+            {
+              "url": "http://127.0.0.1:8000/css/stile.css?v=5080233c1621",
+              "totalBytes": 11396,
+              "wastedBytes": 8472
+            },
+            {
+              "url": "http://127.0.0.1:8000/js/home-news.js?v=5d76171e7786",
+              "totalBytes": 12788,
+              "wastedBytes": 7979
+            },
+            {
+              "url": "http://127.0.0.1:8000/js/ricerca.js?v=956c025062f4",
+              "totalBytes": 9207,
+              "wastedBytes": 5342
+            },
+            {
+              "url": "http://127.0.0.1:8000/js/contenuti.js?v=25dae96168a1",
+              "totalBytes": 5790,
+              "wastedBytes": 3733
+            },
+            {
+              "url": "http://127.0.0.1:8000/data/attivita.json",
+              "totalBytes": 5367,
+              "wastedBytes": 2995
+            },
+            {
+              "url": "http://127.0.0.1:8000/notizie.html",
+              "totalBytes": 4473,
+              "wastedBytes": 2988
+            },
+            {
+              "url": "http://127.0.0.1:8000/data/lettere.json",
+              "totalBytes": 3527,
+              "wastedBytes": 2382
+            },
+            {
+              "url": "http://127.0.0.1:8000/js/pubblicazioni.js?v=042d226f5557",
+              "totalBytes": 3902,
+              "wastedBytes": 2196
+            },
+            {
+              "url": "http://127.0.0.1:8000/js/caroselli.js?v=b8ea986a8d35",
+              "totalBytes": 2777,
+              "wastedBytes": 1711
+            }
+          ],
+          "overallSavingsMs": 240,
+          "overallSavingsBytes": 337047,
+          "sortedBy": [
+            "wastedBytes"
+          ],
+          "debugData": {
+            "type": "debugdata",
+            "metricSavings": {
+              "FCP": 80,
+              "LCP": 240
+            }
+          }
+        }
+      },
+      "uses-responsive-images": {
+        "value": "Est savings of 255\u00a0KiB",
+        "score": 0,
+        "details": {
+          "type": "opportunity",
+          "headings": [
+            {
+              "key": "node",
+              "valueType": "node",
+              "label": ""
+            },
+            {
+              "key": "url",
+              "valueType": "url",
+              "label": "URL"
+            },
+            {
+              "key": "totalBytes",
+              "valueType": "bytes",
+              "label": "Resource Size"
+            },
+            {
+              "key": "wastedBytes",
+              "valueType": "bytes",
+              "label": "Est Savings"
+            }
+          ],
+          "items": [
+            {
+              "node": {
+                "type": "node",
+                "lhId": "1-278-IMG",
+                "path": "1,HTML,1,BODY,0,DIV,6,FOOTER,0,DIV,0,DIV,0,DIV,0,DIV,0,SPAN,0,IMG",
+                "selector": "div > div.logo-foot > span.logo-foot-disc > img",
+                "boundingRect": {
+                  "top": 1697,
+                  "bottom": 1789,
+                  "left": 78,
+                  "right": 170,
+                  "width": 92,
+                  "height": 92
+                },
+                "snippet": "<img src=\"assets/logo.png\" alt=\"Logo UDC Aprilia\">",
+                "nodeLabel": "Logo UDC Aprilia"
+              },
+              "url": "http://127.0.0.1:8000/assets/logo.png",
+              "totalBytes": 269822,
+              "wastedBytes": 260687,
+              "wastedPercent": 96.6144
+            }
+          ],
+          "overallSavingsMs": 240,
+          "overallSavingsBytes": 260687,
+          "sortedBy": [
+            "wastedBytes"
+          ],
+          "debugData": {
+            "type": "debugdata",
+            "metricSavings": {
+              "FCP": 0,
+              "LCP": 240
+            }
+          }
+        }
+      },
+      "image-delivery-insight": {
+        "value": "Est savings of 262\u00a0KiB",
+        "score": 0,
+        "details": {
+          "type": "table",
+          "headings": [
+            {
+              "key": "url",
+              "valueType": "url",
+              "label": "URL",
+              "subItemsHeading": {
+                "key": "reason",
+                "valueType": "text"
+              }
+            },
+            {
+              "key": "totalBytes",
+              "valueType": "bytes",
+              "label": "Resource Size"
+            },
+            {
+              "key": "wastedBytes",
+              "valueType": "bytes",
+              "label": "Est Savings",
+              "subItemsHeading": {
+                "key": "wastedBytes",
+                "valueType": "bytes"
+              }
+            }
+          ],
+          "items": [
+            {
+              "url": "http://127.0.0.1:8000/assets/logo.png",
+              "totalBytes": 269822,
+              "wastedBytes": 268411,
+              "subItems": {
+                "type": "subitems",
+                "items": [
+                  {
+                    "reason": "Using a modern image format (WebP, AVIF) or increasing the image compression could improve this image's download size.",
+                    "wastedBytes": 228155
+                  },
+                  {
+                    "reason": "This image file is larger than it needs to be (500x500) for its displayed dimensions (92x92). Use responsive images to reduce the image download size.",
+                    "wastedBytes": 260687
+                  }
+                ]
+              }
+            }
+          ],
+          "debugData": {
+            "type": "debugdata",
+            "wastedBytes": 268411
+          }
+        }
+      },
+      "lcp-breakdown-insight": {
+        "value": null,
+        "score": 1,
+        "details": {
+          "type": "list",
+          "items": [
+            {
+              "type": "table",
+              "headings": [
+                {
+                  "key": "label",
+                  "valueType": "text",
+                  "label": "Subpart"
+                },
+                {
+                  "key": "duration",
+                  "valueType": "ms",
+                  "label": "Duration"
+                }
+              ],
+              "items": [
+                {
+                  "subpart": "timeToFirstByte",
+                  "label": "Time to first byte",
+                  "duration": 3.607
+                },
+                {
+                  "subpart": "elementRenderDelay",
+                  "label": "Element render delay",
+                  "duration": 49.647
+                }
+              ]
+            },
+            {
+              "type": "node",
+              "lhId": "page-0-P",
+              "path": "1,HTML,1,BODY,0,DIV,5,MAIN,2,SECTION,0,DIV,0,DIV,2,P",
+              "selector": "section.section > div.container > div.archive-intro > p",
+              "boundingRect": {
+                "top": 653,
+                "bottom": 737,
+                "left": 68,
+                "right": 780,
+                "width": 713,
+                "height": 84
+              },
+              "snippet": "<p>",
+              "nodeLabel": "Seleziona una categoria per leggere soltanto gli articoli disponibili di quell'\u2026"
+            }
+          ]
+        }
+      },
+      "lcp-discovery-insight": {
+        "value": null,
+        "score": null,
+        "details": null
+      },
+      "network-dependency-tree-insight": {
+        "value": null,
+        "score": 0,
+        "details": {
+          "type": "list",
+          "items": [
+            {
+              "type": "list-section",
+              "value": {
+                "type": "network-tree",
+                "chains": {
+                  "2459981ACBD7B58F634DD6C44685AC7F": {
+                    "url": "http://127.0.0.1:8000/notizie.html",
+                    "navStartToEndTime": 19,
+                    "transferSize": 4661,
+                    "isLongest": true,
+                    "children": {
+                      "19451.3": {
+                        "url": "http://127.0.0.1:8000/css/home-e-componenti.css?v=e2dcd810cc79",
+                        "navStartToEndTime": 17,
+                        "transferSize": 26949,
+                        "children": {}
+                      },
+                      "19451.5": {
+                        "url": "http://127.0.0.1:8000/css/navigazione-e-archivi.css?v=133b66521f34",
+                        "navStartToEndTime": 17,
+                        "transferSize": 27837,
+                        "children": {}
+                      },
+                      "19451.4": {
+                        "url": "http://127.0.0.1:8000/css/pagine.css?v=6814eaec89c9",
+                        "navStartToEndTime": 16,
+                        "transferSize": 19199,
+                        "children": {}
+                      },
+                      "19451.2": {
+                        "url": "http://127.0.0.1:8000/css/stile.css?v=5080233c1621",
+                        "navStartToEndTime": 15,
+                        "transferSize": 11584,
+                        "children": {}
+                      }
+                    }
+                  }
+                },
+                "longestChain": {
+                  "duration": 19
+                }
+              }
+            },
+            {
+              "type": "list-section",
+              "title": "Preconnected origins",
+              "description": "[preconnect](https://developer.chrome.com/docs/lighthouse/performance/uses-rel-preconnect/) hints help the browser establish a connection earlier in the page load, saving time when the first request for that origin is made. The following are the origins that the page preconnected to.",
+              "value": {
+                "type": "text",
+                "value": "no origins were preconnected"
+              }
+            },
+            {
+              "type": "list-section",
+              "title": "Preconnect candidates",
+              "description": "Add [preconnect](https://developer.chrome.com/docs/lighthouse/performance/uses-rel-preconnect/) hints to your most important origins, but try to use no more than 4.",
+              "value": {
+                "type": "text",
+                "value": "No additional origins are good candidates for preconnecting"
+              }
+            }
+          ]
+        }
+      },
+      "render-blocking-insight": {
+        "value": "Est savings of 160\u00a0ms",
+        "score": 0,
+        "details": {
+          "type": "table",
+          "headings": [
+            {
+              "key": "url",
+              "valueType": "url",
+              "label": "URL"
+            },
+            {
+              "key": "totalBytes",
+              "valueType": "bytes",
+              "label": "Transfer Size"
+            },
+            {
+              "key": "wastedMs",
+              "valueType": "timespanMs",
+              "label": "Duration"
+            }
+          ],
+          "items": [
+            {
+              "url": "http://127.0.0.1:8000/css/home-e-componenti.css?v=e2dcd810cc79",
+              "totalBytes": 26949,
+              "wastedMs": 121
+            },
+            {
+              "url": "http://127.0.0.1:8000/css/navigazione-e-archivi.css?v=133b66521f34",
+              "totalBytes": 27837,
+              "wastedMs": 161
+            },
+            {
+              "url": "http://127.0.0.1:8000/css/pagine.css?v=6814eaec89c9",
+              "totalBytes": 19199,
+              "wastedMs": 121
+            },
+            {
+              "url": "http://127.0.0.1:8000/css/stile.css?v=5080233c1621",
+              "totalBytes": 11584
+            }
+          ]
+        }
+      }
+    },
     "note": "Misure di laboratorio; TBT non \u00e8 INP reale."
   },
   {
@@ -77,10 +2886,537 @@
       "best-practices": 1,
       "seo": 1
     },
-    "LCP_ms": 5852.698799999999,
+    "LCP_ms": 5853.4573,
     "CLS": 0,
-    "TBT_ms": 26,
-    "FCP_ms": 1352.6988,
+    "TBT_ms": 20,
+    "FCP_ms": 1353.4573,
+    "diagnostics": {
+      "largest-contentful-paint-element": {
+        "value": "5,850\u00a0ms",
+        "score": 0,
+        "details": {
+          "type": "list",
+          "items": [
+            {
+              "type": "table",
+              "headings": [
+                {
+                  "key": "node",
+                  "valueType": "node",
+                  "label": "Element"
+                }
+              ],
+              "items": [
+                {
+                  "node": {
+                    "type": "node",
+                    "lhId": "page-0-P",
+                    "path": "1,HTML,1,BODY,0,DIV,5,MAIN,2,SECTION,0,DIV,0,DIV,2,P",
+                    "selector": "section.section > div.container > div.archive-intro > p",
+                    "boundingRect": {
+                      "top": 590,
+                      "bottom": 758,
+                      "left": 14,
+                      "right": 398,
+                      "width": 384,
+                      "height": 168
+                    },
+                    "snippet": "<p>",
+                    "nodeLabel": "Seleziona una categoria per leggere soltanto gli articoli disponibili di quell'\u2026"
+                  }
+                }
+              ]
+            },
+            {
+              "type": "table",
+              "headings": [
+                {
+                  "key": "phase",
+                  "valueType": "text",
+                  "label": "Phase"
+                },
+                {
+                  "key": "percent",
+                  "valueType": "text",
+                  "label": "% of LCP"
+                },
+                {
+                  "key": "timing",
+                  "valueType": "ms",
+                  "label": "Timing"
+                }
+              ],
+              "items": [
+                {
+                  "phase": "TTFB",
+                  "timing": 451.72865,
+                  "percent": "8%"
+                },
+                {
+                  "phase": "Load Delay",
+                  "timing": 0,
+                  "percent": "0%"
+                },
+                {
+                  "phase": "Load Time",
+                  "timing": 0,
+                  "percent": "0%"
+                },
+                {
+                  "phase": "Render Delay",
+                  "timing": 5401.72865,
+                  "percent": "92%"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "unused-javascript": {
+        "value": "",
+        "score": 1,
+        "details": {
+          "type": "opportunity",
+          "headings": [],
+          "items": [],
+          "overallSavingsMs": 0,
+          "overallSavingsBytes": 0,
+          "sortedBy": [
+            "wastedBytes"
+          ],
+          "debugData": {
+            "type": "debugdata",
+            "metricSavings": {
+              "FCP": 0,
+              "LCP": 0
+            }
+          }
+        }
+      },
+      "uses-text-compression": {
+        "value": "Est savings of 329\u00a0KiB",
+        "score": 0,
+        "details": {
+          "type": "opportunity",
+          "headings": [
+            {
+              "key": "url",
+              "valueType": "url",
+              "label": "URL"
+            },
+            {
+              "key": "totalBytes",
+              "valueType": "bytes",
+              "label": "Transfer Size"
+            },
+            {
+              "key": "wastedBytes",
+              "valueType": "bytes",
+              "label": "Est Savings"
+            }
+          ],
+          "items": [
+            {
+              "url": "http://127.0.0.1:8000/js/dati-locali.js?v=feb2e2592702",
+              "totalBytes": 138488,
+              "wastedBytes": 83010
+            },
+            {
+              "url": "http://127.0.0.1:8000/data/web-news.json",
+              "totalBytes": 86168,
+              "wastedBytes": 50728
+            },
+            {
+              "url": "http://127.0.0.1:8000/js/sito.js?v=c3ac9efd8503",
+              "totalBytes": 47820,
+              "wastedBytes": 33144
+            },
+            {
+              "url": "http://127.0.0.1:8000/data/stampa.json",
+              "totalBytes": 44407,
+              "wastedBytes": 30270
+            },
+            {
+              "url": "http://127.0.0.1:8000/js/pagine.js?v=151403a3d165",
+              "totalBytes": 43429,
+              "wastedBytes": 30056
+            },
+            {
+              "url": "http://127.0.0.1:8000/css/navigazione-e-archivi.css?v=133b66521f34",
+              "totalBytes": 27649,
+              "wastedBytes": 21259
+            },
+            {
+              "url": "http://127.0.0.1:8000/css/home-e-componenti.css?v=e2dcd810cc79",
+              "totalBytes": 26761,
+              "wastedBytes": 20862
+            },
+            {
+              "url": "http://127.0.0.1:8000/data/documenti.json",
+              "totalBytes": 19378,
+              "wastedBytes": 15429
+            },
+            {
+              "url": "http://127.0.0.1:8000/css/pagine.css?v=6814eaec89c9",
+              "totalBytes": 19011,
+              "wastedBytes": 14491
+            },
+            {
+              "url": "http://127.0.0.1:8000/css/stile.css?v=5080233c1621",
+              "totalBytes": 11396,
+              "wastedBytes": 8472
+            },
+            {
+              "url": "http://127.0.0.1:8000/js/home-news.js?v=5d76171e7786",
+              "totalBytes": 12788,
+              "wastedBytes": 7979
+            },
+            {
+              "url": "http://127.0.0.1:8000/js/ricerca.js?v=956c025062f4",
+              "totalBytes": 9207,
+              "wastedBytes": 5342
+            },
+            {
+              "url": "http://127.0.0.1:8000/js/contenuti.js?v=25dae96168a1",
+              "totalBytes": 5790,
+              "wastedBytes": 3733
+            },
+            {
+              "url": "http://127.0.0.1:8000/data/attivita.json",
+              "totalBytes": 5367,
+              "wastedBytes": 2995
+            },
+            {
+              "url": "http://127.0.0.1:8000/notizie.html",
+              "totalBytes": 4473,
+              "wastedBytes": 2988
+            },
+            {
+              "url": "http://127.0.0.1:8000/data/lettere.json",
+              "totalBytes": 3527,
+              "wastedBytes": 2382
+            },
+            {
+              "url": "http://127.0.0.1:8000/js/pubblicazioni.js?v=042d226f5557",
+              "totalBytes": 3902,
+              "wastedBytes": 2196
+            },
+            {
+              "url": "http://127.0.0.1:8000/js/caroselli.js?v=b8ea986a8d35",
+              "totalBytes": 2777,
+              "wastedBytes": 1711
+            }
+          ],
+          "overallSavingsMs": 2100,
+          "overallSavingsBytes": 337047,
+          "sortedBy": [
+            "wastedBytes"
+          ],
+          "debugData": {
+            "type": "debugdata",
+            "metricSavings": {
+              "FCP": 450,
+              "LCP": 2100
+            }
+          }
+        }
+      },
+      "uses-responsive-images": {
+        "value": "Est savings of 244\u00a0KiB",
+        "score": 0,
+        "details": {
+          "type": "opportunity",
+          "headings": [
+            {
+              "key": "node",
+              "valueType": "node",
+              "label": ""
+            },
+            {
+              "key": "url",
+              "valueType": "url",
+              "label": "URL"
+            },
+            {
+              "key": "totalBytes",
+              "valueType": "bytes",
+              "label": "Resource Size"
+            },
+            {
+              "key": "wastedBytes",
+              "valueType": "bytes",
+              "label": "Est Savings"
+            }
+          ],
+          "items": [
+            {
+              "node": {
+                "type": "node",
+                "lhId": "1-277-IMG",
+                "path": "1,HTML,1,BODY,0,DIV,6,FOOTER,0,DIV,0,DIV,0,DIV,0,DIV,0,SPAN,0,IMG",
+                "selector": "div > div.logo-foot > span.logo-foot-disc > img",
+                "boundingRect": {
+                  "top": 2286,
+                  "bottom": 2364,
+                  "left": 22,
+                  "right": 100,
+                  "width": 78,
+                  "height": 78
+                },
+                "snippet": "<img src=\"assets/logo.png\" alt=\"Logo UDC Aprilia\">",
+                "nodeLabel": "Logo UDC Aprilia"
+              },
+              "url": "http://127.0.0.1:8000/assets/logo.png",
+              "totalBytes": 269822,
+              "wastedBytes": 249712,
+              "wastedPercent": 92.5471
+            }
+          ],
+          "overallSavingsMs": 1480,
+          "overallSavingsBytes": 249712,
+          "sortedBy": [
+            "wastedBytes"
+          ],
+          "debugData": {
+            "type": "debugdata",
+            "metricSavings": {
+              "FCP": 0,
+              "LCP": 1480
+            }
+          }
+        }
+      },
+      "image-delivery-insight": {
+        "value": "Est savings of 263\u00a0KiB",
+        "score": 0,
+        "details": {
+          "type": "table",
+          "headings": [
+            {
+              "key": "url",
+              "valueType": "url",
+              "label": "URL",
+              "subItemsHeading": {
+                "key": "reason",
+                "valueType": "text"
+              }
+            },
+            {
+              "key": "totalBytes",
+              "valueType": "bytes",
+              "label": "Resource Size"
+            },
+            {
+              "key": "wastedBytes",
+              "valueType": "bytes",
+              "label": "Est Savings",
+              "subItemsHeading": {
+                "key": "wastedBytes",
+                "valueType": "bytes"
+              }
+            }
+          ],
+          "items": [
+            {
+              "url": "http://127.0.0.1:8000/assets/logo.png",
+              "totalBytes": 269822,
+              "wastedBytes": 268808,
+              "subItems": {
+                "type": "subitems",
+                "items": [
+                  {
+                    "reason": "Using a modern image format (WebP, AVIF) or increasing the image compression could improve this image's download size.",
+                    "wastedBytes": 228155
+                  },
+                  {
+                    "reason": "This image file is larger than it needs to be (500x500) for its displayed dimensions (78x78). Use responsive images to reduce the image download size.",
+                    "wastedBytes": 263256
+                  }
+                ]
+              }
+            }
+          ],
+          "debugData": {
+            "type": "debugdata",
+            "wastedBytes": 268808
+          }
+        }
+      },
+      "lcp-breakdown-insight": {
+        "value": null,
+        "score": 1,
+        "details": {
+          "type": "list",
+          "items": [
+            {
+              "type": "table",
+              "headings": [
+                {
+                  "key": "label",
+                  "valueType": "text",
+                  "label": "Subpart"
+                },
+                {
+                  "key": "duration",
+                  "valueType": "ms",
+                  "label": "Duration"
+                }
+              ],
+              "items": [
+                {
+                  "subpart": "timeToFirstByte",
+                  "label": "Time to first byte",
+                  "duration": 3.578
+                },
+                {
+                  "subpart": "elementRenderDelay",
+                  "label": "Element render delay",
+                  "duration": 99.923
+                }
+              ]
+            },
+            {
+              "type": "node",
+              "lhId": "page-0-P",
+              "path": "1,HTML,1,BODY,0,DIV,5,MAIN,2,SECTION,0,DIV,0,DIV,2,P",
+              "selector": "section.section > div.container > div.archive-intro > p",
+              "boundingRect": {
+                "top": 590,
+                "bottom": 758,
+                "left": 14,
+                "right": 398,
+                "width": 384,
+                "height": 168
+              },
+              "snippet": "<p>",
+              "nodeLabel": "Seleziona una categoria per leggere soltanto gli articoli disponibili di quell'\u2026"
+            }
+          ]
+        }
+      },
+      "lcp-discovery-insight": {
+        "value": null,
+        "score": null,
+        "details": null
+      },
+      "network-dependency-tree-insight": {
+        "value": null,
+        "score": 0,
+        "details": {
+          "type": "list",
+          "items": [
+            {
+              "type": "list-section",
+              "value": {
+                "type": "network-tree",
+                "chains": {
+                  "154675291040EB1780DF571105B3C54C": {
+                    "url": "http://127.0.0.1:8000/notizie.html",
+                    "navStartToEndTime": 14,
+                    "transferSize": 4661,
+                    "isLongest": true,
+                    "children": {
+                      "19263.5": {
+                        "url": "http://127.0.0.1:8000/css/navigazione-e-archivi.css?v=133b66521f34",
+                        "navStartToEndTime": 21,
+                        "transferSize": 27837,
+                        "isLongest": true,
+                        "children": {}
+                      },
+                      "19263.2": {
+                        "url": "http://127.0.0.1:8000/css/stile.css?v=5080233c1621",
+                        "navStartToEndTime": 20,
+                        "transferSize": 11584,
+                        "children": {}
+                      },
+                      "19263.3": {
+                        "url": "http://127.0.0.1:8000/css/home-e-componenti.css?v=e2dcd810cc79",
+                        "navStartToEndTime": 20,
+                        "transferSize": 26949,
+                        "children": {}
+                      },
+                      "19263.4": {
+                        "url": "http://127.0.0.1:8000/css/pagine.css?v=6814eaec89c9",
+                        "navStartToEndTime": 18,
+                        "transferSize": 19199,
+                        "children": {}
+                      }
+                    }
+                  }
+                },
+                "longestChain": {
+                  "duration": 21
+                }
+              }
+            },
+            {
+              "type": "list-section",
+              "title": "Preconnected origins",
+              "description": "[preconnect](https://developer.chrome.com/docs/lighthouse/performance/uses-rel-preconnect/) hints help the browser establish a connection earlier in the page load, saving time when the first request for that origin is made. The following are the origins that the page preconnected to.",
+              "value": {
+                "type": "text",
+                "value": "no origins were preconnected"
+              }
+            },
+            {
+              "type": "list-section",
+              "title": "Preconnect candidates",
+              "description": "Add [preconnect](https://developer.chrome.com/docs/lighthouse/performance/uses-rel-preconnect/) hints to your most important origins, but try to use no more than 4.",
+              "value": {
+                "type": "text",
+                "value": "No additional origins are good candidates for preconnecting"
+              }
+            }
+          ]
+        }
+      },
+      "render-blocking-insight": {
+        "value": "Est savings of 720\u00a0ms",
+        "score": 0,
+        "details": {
+          "type": "table",
+          "headings": [
+            {
+              "key": "url",
+              "valueType": "url",
+              "label": "URL"
+            },
+            {
+              "key": "totalBytes",
+              "valueType": "bytes",
+              "label": "Transfer Size"
+            },
+            {
+              "key": "wastedMs",
+              "valueType": "timespanMs",
+              "label": "Duration"
+            }
+          ],
+          "items": [
+            {
+              "url": "http://127.0.0.1:8000/css/navigazione-e-archivi.css?v=133b66521f34",
+              "totalBytes": 27837,
+              "wastedMs": 752
+            },
+            {
+              "url": "http://127.0.0.1:8000/css/stile.css?v=5080233c1621",
+              "totalBytes": 11584,
+              "wastedMs": 302
+            },
+            {
+              "url": "http://127.0.0.1:8000/css/home-e-componenti.css?v=e2dcd810cc79",
+              "totalBytes": 26949,
+              "wastedMs": 752
+            },
+            {
+              "url": "http://127.0.0.1:8000/css/pagine.css?v=6814eaec89c9",
+              "totalBytes": 19199,
+              "wastedMs": 602
+            }
+          ]
+        }
+      }
+    },
     "note": "Misure di laboratorio; TBT non \u00e8 INP reale."
   }
 ]
