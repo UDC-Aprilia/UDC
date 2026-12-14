@@ -17,7 +17,8 @@ window.UDCInitSearch = function ({
     content
 }) {
     // Ricerca globale: usa esclusivamente i cataloghi pubblici già caricati.
-    const globalSearch = () => {
+    const globalSearch = (event) => {
+        let opener = event.currentTarget;
         const panel = document.createElement('dialog');
         panel.id = 'global-search';
         panel.style.cssText =
@@ -295,7 +296,11 @@ window.UDCInitSearch = function ({
                 renderSearch();
             }
         });
-        const openSearch = () => {
+        panel.addEventListener('close', () => {
+            if (opener?.isConnected) opener.focus({ preventScroll: true });
+        });
+        const openSearch = (trigger) => {
+            if (trigger?.currentTarget) opener = trigger.currentTarget;
             if (!panel.open) panel.showModal();
             shadow.getElementById('global-close').focus({ preventScroll: true });
             panel.scrollTop = 0;

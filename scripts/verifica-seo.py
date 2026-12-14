@@ -37,6 +37,15 @@ for url in urls:
     if soup.html.get("lang") != "it":
         errors.append(f"{path.name}: lingua non dichiarata")
     pages.append({"url": url, "title": soup.title.get_text(strip=True) if soup.title else ""})
+# L'indirizzo privacy.html è un alias storico che conduce al PDF, non una pagina indicizzabile.
+privacy = BeautifulSoup((root / "privacy.html").read_text(encoding="utf-8"), "html.parser")
+redirect = privacy.select_one('meta[http-equiv="refresh"]')
+expected = "documenti/Informativa-Privacy-UDC-Aprilia-2026.pdf"
+target = root / expected
+assert redirect and redirect.get("content") == "0;url=" + expected
+assert target.is_file() and target.read_bytes().startswith(b"%PDF-")
+assert privacy.select_one('a[href="' + expected + '"]')
+assert origin + "/privacy.html" not in urls
 for path in sorted(root.glob("*.html")):
     soup = BeautifulSoup(path.read_text(encoding="utf-8"), "html.parser")
     for item in soup.select("a[href], img[src], script[src], link[href]"):
@@ -60,6 +69,7 @@ for path in sorted(root.glob("*.html")):
 report = {
     "pages": pages, "errors": errors, "missingStaticLinks": missing,
     "externalLinks": sorted(external),
+    "privacyRedirect": {"source": "privacy.html", "target": expected, "verified": True},
     "note": "Inventario statico; disponibilità remota e link dinamici non verificati."
 }
 args.report.write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")

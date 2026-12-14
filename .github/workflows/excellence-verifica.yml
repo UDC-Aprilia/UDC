@@ -7,6 +7,8 @@ on:
       - 'js/**'
       - 'css/**'
       - 'scripts/**'
+      - 'privacy.html'
+      - 'sitemap.xml'
   workflow_dispatch:
 permissions:
   contents: write
@@ -37,7 +39,7 @@ jobs:
       - name: Stabilizza formattazione e misura le eccezioni
         run: |
           for i in 1 2 3; do
-            npx prettier --write js/sito.js js/pagine.js js/home-news.js js/gestione-foto.js js/rete-udc.js js/contenuti.js scripts/browser-check.mjs scripts/verifica-multibrowser.mjs
+            npx prettier --write js/sito.js js/pagine.js js/home-news.js js/gestione-foto.js js/rete-udc.js js/contenuti.js js/ricerca.js scripts/browser-check.mjs scripts/verifica-multibrowser.mjs
           done
           node scripts/verifica-qualita.mjs --inizializza
           python -c "import json; d=json.load(open('docs/qualita/ECCEZIONI-RIGHE.json')); print('Eccezioni:', len(d)); assert len(d)<77"
