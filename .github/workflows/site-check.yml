@@ -40,7 +40,7 @@ jobs:
           test ! -d _site/sorgenti_non_pubblicati
           rm -rf _site
 
-      - run: npm install --no-save --no-package-lock playwright@1.56.1 prettier@3.6.2
+      - run: npm install --no-save --no-package-lock --ignore-scripts playwright@1.56.1 prettier@3.6.2 terser@5.44.1 axe-core@4.10.3
       - name: Controllo permanente della leggibilità e degli alias storici
         run: |
           node scripts/verifica-qualita.mjs
@@ -52,3 +52,31 @@ jobs:
           trap 'kill "$server"' EXIT
           for i in $(seq 1 20); do curl -fsS http://127.0.0.1:8000/index.html >/dev/null && break; sleep 1; done
           node scripts/browser-check.mjs
+
+      - name: Verifica artefatto ottimizzato e audit WCAG 2.2
+        run: |
+          if [ -f manutenzione.attiva ]; then
+            mv manutenzione.attiva "$RUNNER_TEMP/udc-audit-manutenzione.attiva"
+          fi
+          restore_flag() {
+            if [ -f "$RUNNER_TEMP/udc-audit-manutenzione.attiva" ]; then
+              mv "$RUNNER_TEMP/udc-audit-manutenzione.attiva" manutenzione.attiva
+            fi
+          }
+          trap restore_flag EXIT
+          python scripts/prepara_sito_pubblico.py
+          node scripts/ottimizza-pubblicazione.mjs
+          PYTHONPATH=scripts python -c "from pathlib import Path; from versiona_risorse import version_assets; version_assets(Path('_site'))"
+          python -m http.server 8000 --bind 127.0.0.1 --directory _site &
+          server=$!
+          trap 'kill "$server" 2>/dev/null || true; restore_flag' EXIT
+          for i in $(seq 1 20); do curl -fsS http://127.0.0.1:8000/index.html >/dev/null && break; sleep 1; done
+          node scripts/browser-check.mjs
+          node scripts/audit-accessibilita.mjs http://127.0.0.1:8000 "$RUNNER_TEMP/udc-wcag.json" --rigoroso
+      - name: Rapporto accessibilità
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: audit-wcag
+          path: ${{ runner.temp }}/udc-wcag.json
+          if-no-files-found: ignore

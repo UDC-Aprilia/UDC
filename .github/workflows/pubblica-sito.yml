@@ -20,7 +20,15 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+      - uses: actions/setup-node@v5
+        with:
+          node-version: '22'
       - run: python scripts/prepara_sito_pubblico.py
+      - name: Ottimizza il solo artefatto pubblico
+        run: |
+          npm install --no-save --no-package-lock --ignore-scripts terser@5.44.1
+          node scripts/ottimizza-pubblicazione.mjs
+          PYTHONPATH=scripts python -c "from pathlib import Path; from versiona_risorse import version_assets; version_assets(Path('_site'))"
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:

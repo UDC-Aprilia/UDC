@@ -63,3 +63,20 @@ I controlli permanenti sono nel workflow Controlli sito.
 Per ripetere il confronto installare anche playwright@1.56.1, axe-core@4.10.3,
 pngjs@7.0.0 e pixelmatch@7.1.0, predisporre due build locali e passare i rispettivi
 URL a node scripts/confronta-browser.mjs.
+
+## Fase Premium Elite
+
+I sorgenti JavaScript restano leggibili e versionati in Git. Il workflow di pubblicazione
+ottimizza soltanto le copie in _site/js con Terser 5.44.1, senza rinominare identificatori
+né attivare compressioni semantiche. Il versionamento delle risorse viene ricalcolato
+sull'artefatto finale. La modalità manutenzione non contiene JavaScript da ottimizzare.
+
+I controlli permanenti eseguono il collaudo funzionale sia sui sorgenti sia sulla build
+ottimizzata e l'audit automatico WCAG 2.2 AA su 17 pagine a due larghezze.
+I rapporti Premium Elite sono in docs/qualita/PREMIUM-*.json. Risultato del collaudo:
+34 scenari, zero violazioni automatiche e zero overflow orizzontali; 38 segnalazioni
+non conclusive richiedono verifica manuale. Non è una certificazione di conformità WCAG.
+Il contrasto dei testi secondari e le aree interattive del carosello sono stati corretti.
+La riduzione misurata del JavaScript è del 29,8% in byte e dell'8,1% in gzip;
+non si tratta di misure dei tempi di caricamento effettivi degli utenti.
+La soglia indicativa di 120 caratteri resta in vigore, con le eccezioni documentate.
