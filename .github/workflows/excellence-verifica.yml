@@ -1,0 +1,121 @@
+name: Excellence - collaudo avanzato
+on:
+  push:
+    branches: [excellence-2026-12-14]
+    paths:
+      - '.github/workflows/excellence-verifica.yml'
+      - 'js/**'
+      - 'css/**'
+      - 'scripts/**'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: udc-excellence
+  cancel-in-progress: false
+jobs:
+  verifica:
+    if: github.ref == 'refs/heads/excellence-2026-12-14'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: excellence-2026-12-14
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v5
+        with:
+          node-version: '22'
+      - name: Dipendenze di collaudo
+        run: |
+          python -m pip install pytest==8.3.5 beautifulsoup4==4.13.4
+          npm install --no-save --ignore-scripts prettier@3.6.2 terser@5.44.1 playwright@1.56.1 axe-core@4.10.3 pngjs@7.0.0 pixelmatch@7.1.0 lighthouse@12.8.0
+          npx playwright install --with-deps chromium firefox webkit
+      - name: Stabilizza formattazione e misura le eccezioni
+        run: |
+          for i in 1 2 3; do
+            npx prettier --write js/sito.js js/pagine.js js/home-news.js js/gestione-foto.js js/rete-udc.js js/contenuti.js scripts/browser-check.mjs scripts/verifica-multibrowser.mjs
+          done
+          node scripts/verifica-qualita.mjs --inizializza
+          python -c "import json; d=json.load(open('docs/qualita/ECCEZIONI-RIGHE.json')); print('Eccezioni:', len(d)); assert len(d)<77"
+          node scripts/verifica-qualita.mjs
+          python scripts/versiona_risorse.py
+          python scripts/verifica-duplicati.py --inizializza
+          python scripts/verifica-duplicati.py
+          python scripts/verifica-foto.py --check
+      - name: Test e build di confronto
+        run: |
+          python -m pytest -q
+          node scripts/test-utilita.mjs
+          node scripts/check-site.mjs
+          python scripts/aggiorna_layout.py --check
+          python scripts/crea_copia_locale.py --check
+          git worktree add --detach "$RUNNER_TEMP/udc-before" fe410544e0e0903fac21726601aeb4a0a4fb367e
+          (cd "$RUNNER_TEMP/udc-before" && python scripts/prepara_sito_pubblico.py)
+          python scripts/prepara_sito_pubblico.py
+          node scripts/ottimizza-pubblicazione.mjs
+          python scripts/ottimizza-immagini.py --report docs/qualita/EXCELLENCE-IMMAGINI.json
+          PYTHONPATH=scripts python -c "from pathlib import Path; from versiona_risorse import version_assets; version_assets(Path('_site'))"
+          python scripts/verifica-seo.py docs/qualita/EXCELLENCE-SEO.json
+          git diff --exit-code -- data assets documenti lettere pubblicazioni sorgenti_non_pubblicati
+      - name: Collaudo funzionale, confronto e WCAG
+        run: |
+          python -m http.server 8001 --bind 127.0.0.1 --directory "$RUNNER_TEMP/udc-before/_site" &
+          before=$!
+          python -m http.server 8000 --bind 127.0.0.1 --directory _site &
+          after=$!
+          trap 'kill "$before" "$after"' EXIT
+          for i in $(seq 1 20); do curl -fsS http://127.0.0.1:8000/index.html >/dev/null && curl -fsS http://127.0.0.1:8001/index.html >/dev/null && break; sleep 1; done
+          node scripts/browser-check.mjs
+          node scripts/audit-accessibilita.mjs http://127.0.0.1:8000 docs/qualita/EXCELLENCE-WCAG.json --rigoroso
+          node scripts/confronta-browser.mjs http://127.0.0.1:8001 http://127.0.0.1:8000
+          mv docs/qualita/CONFRONTO-BROWSER.json docs/qualita/EXCELLENCE-CONFRONTO.json
+          git restore -- docs/qualita/CONFRONTO-BROWSER.json
+          node scripts/verifica-multibrowser.mjs http://127.0.0.1:8000 docs/qualita/EXCELLENCE-BROWSER.json
+      - name: Lighthouse mobile e desktop
+        run: |
+          python -m http.server 8000 --bind 127.0.0.1 --directory _site &
+          server=$!
+          trap 'kill "$server"' EXIT
+          export CHROME_PATH="$(node -e "console.log(require('playwright').chromium.executablePath())")"
+          for i in $(seq 1 20); do curl -fsS http://127.0.0.1:8000/index.html >/dev/null && break; sleep 1; done
+          for page in index notizie foto; do
+            for device in mobile desktop; do
+              extra=()
+              if [ "$device" = desktop ]; then extra=(--preset=desktop); fi
+              npx lighthouse "http://127.0.0.1:8000/$page.html" "${extra[@]}" --quiet --chrome-flags="--headless --no-sandbox --disable-dev-shm-usage" --output=json --output-path="$RUNNER_TEMP/lh-$page-$device.json"
+            done
+          done
+          python scripts/riassumi-lighthouse.py "$RUNNER_TEMP" docs/qualita/EXCELLENCE-LIGHTHOUSE.json
+      - name: Controllo dipendenze (rapporto diagnostico)
+        run: |
+          npm audit --json > docs/qualita/EXCELLENCE-NPM-AUDIT.json || test -s docs/qualita/EXCELLENCE-NPM-AUDIT.json
+      - name: Verifica manutenzione
+        run: |
+          printf 'Manutenzione di collaudo.\n' > manutenzione.attiva
+          trap 'rm -f manutenzione.attiva' EXIT
+          python scripts/prepara_sito_pubblico.py
+          node scripts/ottimizza-pubblicazione.mjs
+          python scripts/ottimizza-immagini.py
+          test ! -d _site/data
+          test ! -d _site/js
+      - name: Rapporti
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: excellence-rapporti
+          path: docs/qualita/EXCELLENCE-*.json
+          if-no-files-found: warn
+      - name: Commit esclusivamente sul ramo di verifica
+        run: |
+          test "$(git branch --show-current)" = "excellence-2026-12-14"
+          test ! -e manutenzione.attiva
+          git add -- js scripts css '*.html' sitemap.xml docs/qualita/ECCEZIONI-RIGHE.json docs/qualita/EXCELLENCE-*.json
+          git diff --cached --exit-code -- data assets documenti lettere pubblicazioni sorgenti_non_pubblicati CNAME robots.txt
+          git config user.name "UDC quality"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Consolida formattazione e rapporti di collaudo Excellence"
+          git push origin HEAD:refs/heads/excellence-2026-12-14
