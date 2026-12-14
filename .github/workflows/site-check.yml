@@ -40,7 +40,11 @@ jobs:
           test ! -d _site/sorgenti_non_pubblicati
           rm -rf _site
 
-      - run: npm install --no-save --no-package-lock playwright@1.56.1
+      - run: npm install --no-save --no-package-lock playwright@1.56.1 prettier@3.6.2
+      - name: Controllo permanente della leggibilità e degli alias storici
+        run: |
+          node scripts/verifica-qualita.mjs
+          python scripts/verifica-foto.py --check
       - run: npx playwright install --with-deps chromium
       - run: |
           python3 -m http.server 8000 --bind 127.0.0.1 &

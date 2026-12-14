@@ -28,7 +28,7 @@ I moduli JavaScript classici defer mantengono il funzionamento file://.
 
 ## Manutenzione temporanea
 
-Il solo interruttore è il file manutenzione.attiva già presente nel repository.
+Il solo interruttore è il file manutenzione.attiva nella radice del repository.
 Crearlo e ripubblicare per oscurare, eliminarlo e ripubblicare per ripristinare.
 Il modello istituzionale è manutenzione/pagina.html.
 Non caricare materiali riservati nel repository pubblico.
@@ -48,3 +48,18 @@ Non caricare materiali riservati nel repository pubblico.
 - Per i documenti storici consultare docs/storico/INDICE.md.
 - Il confronto grafico automatizzato usa Chromium a due larghezze e confronta le build filtrate;
   il rapporto include controlli di accessibilità e misure indicative delle risorse.
+
+## Esiti e limiti del perfezionamento
+
+Il rapporto del confronto è in docs/qualita/CONFRONTO-BROWSER.json.
+Sono stati verificati 34 scenari, con zero differenze di pixel rilevate e zero nuove regressioni.
+Il controllo automatico ha rilevato problemi di contrasto preesistenti in Home e Notizie.
+Non equivale a una certificazione WCAG. Le risorse compresse misurate aumentano mediamente
+di circa il 3,8%; i tempi di caricamento sono indicativi e non misurati sul sito in produzione.
+Le eccezioni residue al limite di 120 caratteri sono registrate, non tutte inevitabili.
+I nomi pubblici e i contratti dei moduli restano invariati per compatibilità.
+Le fotografie identiche sono inventariate ma non eliminate; i vecchi URL restano validi.
+I controlli permanenti sono nel workflow Controlli sito.
+Per ripetere il confronto installare anche playwright@1.56.1, axe-core@4.10.3,
+pngjs@7.0.0 e pixelmatch@7.1.0, predisporre due build locali e passare i rispettivi
+URL a node scripts/confronta-browser.mjs.
