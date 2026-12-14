@@ -30,7 +30,7 @@ jobs:
           python-version: '3.12'
       - uses: actions/setup-node@v5
         with:
-          node-version: '22'
+          node-version: '24'
       - name: Dipendenze di collaudo
         run: |
           python -m pip install pytest==8.3.5 beautifulsoup4==4.13.4
@@ -40,7 +40,7 @@ jobs:
       - name: Stabilizza formattazione e misura le eccezioni
         run: |
           for i in 1 2 3; do
-            npx prettier --write js/sito.js js/pagine.js js/home-news.js js/gestione-foto.js js/rete-udc.js js/contenuti.js js/ricerca.js scripts/browser-check.mjs scripts/verifica-multibrowser.mjs
+            npx prettier --write js/sito.js js/pagine.js js/home-news.js js/gestione-foto.js js/rete-udc.js js/contenuti.js js/ricerca.js js/utilita.js scripts/ottimizza-pubblicazione.mjs scripts/test-utilita.mjs scripts/browser-check.mjs scripts/verifica-multibrowser.mjs
           done
           node scripts/verifica-qualita.mjs --inizializza
           python -c "import json; d=json.load(open('docs/qualita/ECCEZIONI-RIGHE.json')); print('Eccezioni:', len(d)); assert len(d)<77"
@@ -96,7 +96,7 @@ jobs:
       - name: Controllo dipendenze (rapporto diagnostico)
         run: |
           npm audit --json > docs/qualita/EXCELLENCE-NPM-AUDIT.json || true
-          node -e "const r=require('./docs/qualita/EXCELLENCE-NPM-AUDIT.json'); if(r.error || !r.metadata) process.exit(1); console.log(r.metadata.vulnerabilities)"
+          node -e "const r=require('./docs/qualita/EXCELLENCE-NPM-AUDIT.json'); if(r.error || !r.metadata) process.exit(1); console.log(r.metadata.vulnerabilities); if(r.metadata.vulnerabilities.high || r.metadata.vulnerabilities.critical) process.exit(1)"
       - name: Verifica manutenzione
         run: |
           printf 'Manutenzione di collaudo.\n' > manutenzione.attiva

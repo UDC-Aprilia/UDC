@@ -5,11 +5,11 @@
   "description": "Dipendenze di build e collaudo; non distribuite nel sito",
   "devDependencies": {
     "axe-core": "4.10.3",
-    "lighthouse": "12.8.0",
+    "lighthouse": "13.8.0",
     "pixelmatch": "7.1.0",
     "playwright": "1.56.1",
     "pngjs": "7.0.0",
     "prettier": "3.6.2",
-    "terser": "5.44.1"
+    "terser": "5.51.4"
   }
 }

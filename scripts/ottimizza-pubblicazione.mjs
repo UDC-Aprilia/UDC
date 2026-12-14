@@ -21,7 +21,9 @@ for (const name of readdirSync(directory).sort()) {
     assert(lstatSync(file).isFile(), 'Risorsa non regolare: ' + file);
     const source = readFileSync(file, 'utf8');
     // Nessuna rinomina o compressione semantica; conservare i contratti pubblici.
-    const result = await minify(source, {
+    const input =
+        name === 'dati-locali.js' ? source + '\nwindow.UDCBuildSnapshot = true;\n' : source;
+    const result = await minify(input, {
         compress: false,
         mangle: false,
         format: { comments: false, ascii_only: false, semicolons: true }
@@ -35,12 +37,14 @@ for (const name of readdirSync(directory).sort()) {
     // Non sostituire una risorsa se l'ottimizzazione la appesantisce.
     const use = after < before && afterGzip <= beforeGzip;
     if (use) writeFileSync(file, output, 'utf8');
+    // Non perdere il marcatore anche se un catalogo eccezionalmente non si riduce.
+    else if (name === 'dati-locali.js') writeFileSync(file, input, 'utf8');
     report.push({
         file: name,
         bytesBefore: before,
-        bytesAfter: use ? after : before,
+        bytesAfter: use ? after : Buffer.byteLength(input),
         gzipBefore: beforeGzip,
-        gzipAfter: use ? afterGzip : beforeGzip
+        gzipAfter: use ? afterGzip : gzipSync(input).length
     });
 }
 const totals = report.reduce(

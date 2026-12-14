@@ -2,6 +2,11 @@
 window.UDCUtils = Object.freeze({
     async loadJson(filename, localKey) {
         const offlineCopy = window.UDCLocalData?.[localKey];
+        // La build pubblicata contiene uno snapshot generato dagli stessi JSON.
+        // Clonarlo mantiene indipendenti i consumatori, come una risposta fetch.
+        if (window.UDCBuildSnapshot === true && offlineCopy !== undefined) {
+            return structuredClone(offlineCopy);
+        }
         if (window.location.protocol === 'file:') {
             if (offlineCopy !== undefined) return offlineCopy;
             throw new Error('Catalogo locale non presente: ' + filename);

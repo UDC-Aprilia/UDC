@@ -2,7 +2,11 @@ import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import vm from 'node:vm';
 
-const context = { URL, window: { location: { href: 'https://example.test/index.html' } } };
+const context = {
+    URL,
+    structuredClone,
+    window: { location: { href: 'https://example.test/index.html' } }
+};
 vm.createContext(context);
 vm.runInContext(readFileSync('js/utilita.js', 'utf8'), context);
 const { validateUrl } = context.window.UDCUtils;
@@ -26,3 +30,11 @@ assert.equal(safeUrl('foto.html', true), 'file:///tmp/foto.html');
 assert.equal(safeUrl('//other.example/x', true), '');
 assert.equal(safeUrl('javascript:alert(1)', true), '');
 console.log('Policy URL: 16 verifiche superate');
+
+context.window.UDCBuildSnapshot = true;
+context.window.UDCLocalData = { foto: [{ titolo: 'Test' }] };
+const snapshot = await context.window.UDCUtils.loadJson('foto.json', 'foto');
+snapshot[0].titolo = 'Modificato';
+assert.equal(context.window.UDCLocalData.foto[0].titolo, 'Test');
+assert.equal((await context.window.UDCUtils.loadJson('foto.json', 'foto'))[0].titolo, 'Test');
+console.log('Snapshot pubblico: copia indipendente verificata');
