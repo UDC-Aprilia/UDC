@@ -12,13 +12,33 @@ jobs:
       - uses: actions/setup-node@v5
         with:
           node-version: '22'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Test Python e policy URL
+        run: |
+          python -m pip install pytest==8.3.5 beautifulsoup4==4.13.4
+          python -m pytest -q
+          node scripts/test-utilita.mjs
+          python scripts/aggiorna_layout.py --check
+          python scripts/crea_copia_locale.py --check
       - name: Verifica versionamento risorse (diagnostica)
         run: node scripts/version-assets.mjs --check
         continue-on-error: true
       - run: node scripts/check-site.mjs
       - name: Verifica build pubblica filtrata
         run: python3 scripts/prepara_sito_pubblico.py
-      - run: rm -rf _site
+      - name: Verifica build normale anche durante la manutenzione
+        run: |
+          if [ -f manutenzione.attiva ]; then
+            mv manutenzione.attiva "$RUNNER_TEMP/udc-manutenzione.attiva"
+            trap 'mv "$RUNNER_TEMP/udc-manutenzione.attiva" manutenzione.attiva' EXIT
+            python scripts/prepara_sito_pubblico.py
+          fi
+          test -f _site/data/lettere.json
+          test -f _site/js/pagine.js
+          test ! -d _site/sorgenti_non_pubblicati
+          rm -rf _site
 
       - run: npm install --no-save --no-package-lock playwright@1.56.1
       - run: npx playwright install --with-deps chromium
