@@ -37,7 +37,7 @@
     top: calc(100% + 5px);
     min-width: 225px;
     background: #fff;
-    border: 1px solid #dbe3ed;
+    border: 1px solid var(--udc-bordo-standard);
     border-radius: 9px;
     padding: 7px;
     box-shadow: 0 12px 30px #102b5026;
@@ -106,7 +106,7 @@
     margin: 0 auto;
     padding: 20px 24px 50px;
     font: 16px/1.6 system-ui,sans-serif;
-    color: #102b50;
+    color: var(--udc-blu-istituzionale);
 }
 .static-shell header {
     display: flex;
@@ -114,7 +114,7 @@
     gap: 25px;
     flex-wrap: wrap;
     padding: 18px 0;
-    border-bottom: 1px solid #dbe3ed;
+    border-bottom: 1px solid var(--udc-bordo-standard);
 }
 .static-shell .static-nav {
     display: flex;
@@ -130,7 +130,7 @@
     line-height: 1.2;
 }
 .static-shell footer {
-    border-top: 1px solid #dbe3ed;
+    border-top: 1px solid var(--udc-bordo-standard);
     padding-top: 20px;
 }
 .static-noscript {
@@ -154,7 +154,7 @@
     border: 1px solid #bbcbd9;
     border-radius: 4px;
     background: #fff;
-    color: #102b50;
+    color: var(--udc-blu-istituzionale);
     font: inherit;
 }
 .udc-news-card[hidden] {
@@ -171,7 +171,7 @@
     border: 1px solid #b7c8db;
     border-radius: 7px;
     background: #fff;
-    color: #102b50;
+    color: var(--udc-blu-istituzionale);
     padding: 10px 13px;
     min-height: 42px;
     font-family: inherit;
@@ -182,12 +182,12 @@
 }
 .udc-news-category:hover,
 .udc-news-category:focus-visible {
-    border-color: #102b50;
+    border-color: var(--udc-blu-istituzionale);
     background: #eef3f8;
 }
 .udc-news-category.is-active {
-    background: #102b50;
-    border-color: #102b50;
+    background: var(--udc-blu-istituzionale);
+    border-color: var(--udc-blu-istituzionale);
     color: #fff;
 }
 .udc-news-category:focus-visible,
@@ -218,7 +218,7 @@
     text-decoration: none;
 }
 .udc-news-filters a.udc-news-category:hover, .udc-news-filters a.udc-news-category:focus-visible {
-    background: #102b50;
+    background: var(--udc-blu-istituzionale);
     color: #fff;
 }
 /* Due collegamenti verificati rimangono scorrevoli anche senza articoli RSS. */
@@ -1111,7 +1111,7 @@ body {
 }
 .press-pagination button {
     border: 1px solid #cbd5e1;
-    border-radius: 8px;
+    border-radius: var(--udc-raggio-piccolo);
     background: #fff;
     color: #17334b;
     padding: .65rem .85rem;
@@ -1140,7 +1140,7 @@ body {
     margin: 2rem 0;
     padding: 1.25rem;
     border: 1px solid #d9e0e8;
-    border-radius: 12px;
+    border-radius: var(--udc-raggio-medio);
     background: #fafcfe;
 }
 .press-online-item {
@@ -1176,14 +1176,14 @@ body {
 .coordinator-bio summary {
     cursor: pointer;
     font-weight: 700;
-    color: #102b50;
+    color: var(--udc-blu-istituzionale);
     padding: .5rem 0;
 }
 .coordinator-contact {
     overflow-wrap: anywhere;
 }
 .coordinator-contact a {
-    color: #102b50;
+    color: var(--udc-blu-istituzionale);
     text-decoration: underline;
     text-underline-offset: 3px;
 }
@@ -1213,12 +1213,12 @@ body {
 .profile-grid .profile-memberships {
     font-size: .85rem;
     font-weight: 600;
-    color: #102b50;
+    color: var(--udc-blu-istituzionale);
 }
 .profile-grid .coordinator-bio h4 {
     margin: 1.15rem 0 .35rem;
     font-size: 1rem;
-    color: #102b50;
+    color: var(--udc-blu-istituzionale);
 }
 .profile-grid .coordinator-bio ul {
     padding-inline-start: 1.25rem;

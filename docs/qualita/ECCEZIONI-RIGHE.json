@@ -1,0 +1,541 @@
+[
+  {
+    "path": "js/gestione-foto.js",
+    "line": 14,
+    "length": 129,
+    "hash": "bdac76f5b95921dfe5b40d117d90288e2533ada5b542082c7ab7983b743a1cef",
+    "reason": "URL atomica: mantenere leggibile il collegamento senza alterarne il valore."
+  },
+  {
+    "path": "js/home-news.js",
+    "line": 100,
+    "length": 205,
+    "hash": "999efda7d117810c5be297a10319a3ca180a5c49829ebc5914c458ad2745b825",
+    "reason": "Eccezione residua del formatter: richiede scomposizione manuale e verifica del comportamento."
+  },
+  {
+    "path": "js/home-news.js",
+    "line": 200,
+    "length": 238,
+    "hash": "1bfa76857b2a23b5a2b17cbc0e440995f6dbb8b85c26f6288d9a9a8abe2b93a8",
+    "reason": "Eccezione residua del formatter: richiede scomposizione manuale e verifica del comportamento."
+  },
+  {
+    "path": "js/home-news.js",
+    "line": 272,
+    "length": 213,
+    "hash": "b382085372c29c9d8ba000c9a50662f6dfbc49fc42f1a86e528f21df8b6fd7f7",
+    "reason": "Espressione regolare o percorso: non spezzare un token lessicale."
+  },
+  {
+    "path": "js/home-news.js",
+    "line": 283,
+    "length": 184,
+    "hash": "6e9a360836d0580ee1695a336aba5d07bbfb6aa358ae5700c6d3f8972cf39499",
+    "reason": "Eccezione residua del formatter: richiede scomposizione manuale e verifica del comportamento."
+  },
+  {
+    "path": "js/pagine.js",
+    "line": 37,
+    "length": 151,
+    "hash": "33db7c30d4188446fc9c222c3fce0ac26a0156c8e2e550b72d308559a2f198a9",
+    "reason": "Eccezione residua del formatter: richiede scomposizione manuale e verifica del comportamento."
+  },
+  {
+    "path": "js/pagine.js",
+    "line": 156,
+    "length": 127,
+    "hash": "0d170e71519a997a6dcea24d797d29aec69e11a912eb2bde91b6629a36c4da47",
+    "reason": "Eccezione residua del formatter: richiede scomposizione manuale e verifica del comportamento."
+  },
+  {
+    "path": "js/pagine.js",
+    "line": 191,
+    "length": 121,
+    "hash": "b77718214e8f2271050299fc5e0fbf08d270ecef8b891cf78b14335bffc79fe3",
+    "reason": "Eccezione residua del formatter: richiede scomposizione manuale e verifica del comportamento."
+  },
+  {
+    "path": "js/pagine.js",
+    "line": 207,
+    "length": 123,
+    "hash": "e9205b8d9fae762565472b97bba811941b691c18a5df28e31f9f2f9c3077364a",
+    "reason": "Eccezione residua del formatter: richiede scomposizione manuale e verifica del comportamento."
+  },
+  {
+    "path": "js/pagine.js",
+    "line": 257,
+    "length": 163,
+    "hash": "ddc7209a1b66199795fc171fd30cde55d05725306a8d4474c55adb4dc1f431f0",
+    "reason": "Eccezione residua del formatter: richiede scomposizione manuale e verifica del comportamento."
+  },
+  {
+    "path": "js/pagine.js",
+    "line": 294,
+    "length": 158,
+    "hash": "d0bbf6c6a2ce9c3795c68140b33a6b2f50eb34ff06ad5121ed37191aef05d2ba",
+    "reason": "Eccezione residua del formatter: richiede scomposizione manuale e verifica del comportamento."
+  },
+  {
+    "path": "js/pagine.js",
+    "line": 348,
+    "length": 153,
+    "hash": "5c87a679312a930943b0db9a8702ce3eed46120358e88b2d53c271f50dae58f2",
+    "reason": "Eccezione residua del formatter: richiede scomposizione manuale e verifica del comportamento."
+  },
+  {
+    "path": "js/pagine.js",
+    "line": 358,
+    "length": 146,
+    "hash": "733416a23b33a39b877a9fb60fff6daf0c6265169e9837063f8fa3c6cf51cfc7",
+    "reason": "Eccezione residua del formatter: richiede scomposizione manuale e verifica del comportamento."
+  },
+  {
+    "path": "js/pagine.js",
+    "line": 362,
+    "length": 143,
+    "hash": "1936f313a7a23a356201b4ef82159a7a0b9fe77267820c798749e13956062e5b",
+    "reason": "Eccezione residua del formatter: richiede scomposizione manuale e verifica del comportamento."
+  },
+  {
+    "path": "js/pagine.js",
+    "line": 384,
+    "length": 139,
+    "hash": "987dccba2da4abef38a6925e3fbfd627bcbeee9bf9a0bfdd60418505dbc65e6a",
+    "reason": "Eccezione residua del formatter: richiede scomposizione manuale e verifica del comportamento."
+  },
+  {
+    "path": "js/pagine.js",
+    "line": 388,
+    "length": 164,
+    "hash": "a70cb36800aa2551ba235f0a0a9e317dd36539169617548cc772572e545acbcb",
+    "reason": "Eccezione residua del formatter: richiede scomposizione manuale e verifica del comportamento."
+  },
+  {
+    "path": "js/pagine.js",
+    "line": 392,
+    "length": 135,
+    "hash": "2052342932c7ec5817264208485c7132f057bc02f2b072c1c94a470fc3988143",
+    "reason": "Eccezione residua del formatter: richiede scomposizione manuale e verifica del comportamento."
+  },
+  {
+    "path": "js/pagine.js",
+    "line": 403,
+    "length": 148,
+    "hash": "b907e365a04a512709ddb0b718198c3922691e094e0b0fc6ffbb4d30461f8143",
+    "reason": "Eccezione residua del formatter: richiede scomposizione manuale e verifica del comportamento."
+  },
+  {
+    "path": "js/pagine.js",
+    "line": 467,
+    "length": 126,
+    "hash": "146bc31262fb3acb3afdcee36b28b705df6a9f6df974cc6554e42692b3147ed5",
+    "reason": "Eccezione residua del formatter: richiede scomposizione manuale e verifica del comportamento."
+  },
+  {
+    "path": "js/pagine.js",
+    "line": 475,
+    "length": 163,
+    "hash": "7b55cfaa52b2476d07c039e1d3f21be577ee7e057c542ce3bb34f660720b1ae6",
+    "reason": "Eccezione residua del formatter: richiede scomposizione manuale e verifica del comportamento."
+  },
+  {
+    "path": "js/pagine.js",
+    "line": 508,
+    "length": 150,
+    "hash": "483143358d9be0fc6caf1a30e2e449673245078437da4340ad8183c43384fb6b",
+    "reason": "Eccezione residua del formatter: richiede scomposizione manuale e verifica del comportamento."
+  },
+  {
+    "path": "js/pagine.js",
+    "line": 520,
+    "length": 180,
+    "hash": "4fec2ed87aa2f4f13e6e6d804835acc1828624598fc2da762c13fd859012f75f",
+    "reason": "Eccezione residua del formatter: richiede scomposizione manuale e verifica del comportamento."
+  },
+  {
+    "path": "js/pagine.js",
+    "line": 521,
+    "length": 139,
+    "hash": "1356827bb34459d720d68fcc59fef5f1b639b5f55cff8d734de3a10c35b173e7",
+    "reason": "Eccezione residua del formatter: richiede scomposizione manuale e verifica del comportamento."
+  },
+  {
+    "path": "js/pagine.js",
+    "line": 522,
+    "length": 121,
+    "hash": "a191dc6cc0bb16d349c161ff2c7166bc71a9f0b39f6e945e75bf05bb4cc8a59a",
+    "reason": "Eccezione residua del formatter: richiede scomposizione manuale e verifica del comportamento."
+  },
+  {
+    "path": "js/pagine.js",
+    "line": 534,
+    "length": 131,
+    "hash": "460f26956a1d8c3a65534db52dc7da3252eac0cf8b9bb6ecdf63f6a08140ec97",
+    "reason": "Eccezione residua del formatter: richiede scomposizione manuale e verifica del comportamento."
+  },
+  {
+    "path": "js/pagine.js",
+    "line": 545,
+    "length": 138,
+    "hash": "d88723d2238723d638c3beab5fad0eb6977318e4dbd7047e79d79296edd6661e",
+    "reason": "Eccezione residua del formatter: richiede scomposizione manuale e verifica del comportamento."
+  },
+  {
+    "path": "js/pagine.js",
+    "line": 577,
+    "length": 152,
+    "hash": "2edccabceed10e9184254148da787a7300a551c6f4e79d7c5efbe6ac24962a83",
+    "reason": "Eccezione residua del formatter: richiede scomposizione manuale e verifica del comportamento."
+  },
+  {
+    "path": "js/pagine.js",
+    "line": 649,
+    "length": 159,
+    "hash": "5d1df6a5d5706ab92b60662c00078675261a1bda3e0f76c49abb87122c920c05",
+    "reason": "Eccezione residua del formatter: richiede scomposizione manuale e verifica del comportamento."
+  },
+  {
+    "path": "js/rete-udc.js",
+    "line": 93,
+    "length": 145,
+    "hash": "2c1f5aa5d24b074e030922a504f63a2d3e479374a1215c7cfdac87227b8c98eb",
+    "reason": "Eccezione residua del formatter: richiede scomposizione manuale e verifica del comportamento."
+  },
+  {
+    "path": "js/rete-udc.js",
+    "line": 102,
+    "length": 141,
+    "hash": "00a83d650150f9ed1eef9e8c7750548889c18cc692c31d042d14184a8707e766",
+    "reason": "Eccezione residua del formatter: richiede scomposizione manuale e verifica del comportamento."
+  },
+  {
+    "path": "js/rete-udc.js",
+    "line": 103,
+    "length": 175,
+    "hash": "1b507eb09c003cec03ef28be38fcd218b51bf2bcbbadaa69b63ec6cd502ea11c",
+    "reason": "Eccezione residua del formatter: richiede scomposizione manuale e verifica del comportamento."
+  },
+  {
+    "path": "js/rete-udc.js",
+    "line": 104,
+    "length": 137,
+    "hash": "6a336e434c1d478a8e3df55c9ae8b0548af783dfd77c69a53485dd0495a7b46e",
+    "reason": "Eccezione residua del formatter: richiede scomposizione manuale e verifica del comportamento."
+  },
+  {
+    "path": "js/sito.js",
+    "line": 14,
+    "length": 128,
+    "hash": "8054b5fad42686d620ab04d917b00e54c2aeaf274c1d5977143912067d1b052c",
+    "reason": "Eccezione residua del formatter: richiede scomposizione manuale e verifica del comportamento."
+  },
+  {
+    "path": "js/sito.js",
+    "line": 16,
+    "length": 143,
+    "hash": "cf28825ccdff99549f3c074e0800643e41656f7af9945452ef90bd740624289e",
+    "reason": "Eccezione residua del formatter: richiede scomposizione manuale e verifica del comportamento."
+  },
+  {
+    "path": "js/sito.js",
+    "line": 18,
+    "length": 184,
+    "hash": "5a7576c478f332823562483bb7c94fd93c8f3f5180ffc7e6cbab868ac5d9b576",
+    "reason": "Eccezione residua del formatter: richiede scomposizione manuale e verifica del comportamento."
+  },
+  {
+    "path": "js/sito.js",
+    "line": 92,
+    "length": 121,
+    "hash": "8143ef208708c94037b8f4df54639893b4d43b57de0bf62ee0d2a7b5e1646593",
+    "reason": "Eccezione residua del formatter: richiede scomposizione manuale e verifica del comportamento."
+  },
+  {
+    "path": "js/sito.js",
+    "line": 110,
+    "length": 146,
+    "hash": "ec74d047360eb95d1e93d4de8f783d923bb14dd1486dd57e44f428b9a2f2c1f6",
+    "reason": "Eccezione residua del formatter: richiede scomposizione manuale e verifica del comportamento."
+  },
+  {
+    "path": "js/sito.js",
+    "line": 118,
+    "length": 124,
+    "hash": "9d5e21c2c37b2435f30e0bdd543ac1441d5c392a1b51fe5a5a0ab344137a7971",
+    "reason": "Eccezione residua del formatter: richiede scomposizione manuale e verifica del comportamento."
+  },
+  {
+    "path": "js/sito.js",
+    "line": 129,
+    "length": 162,
+    "hash": "5043720a5943a42095cddd1d4e8636fd6f15236cdfc49da200b44d8574eaaf23",
+    "reason": "Eccezione residua del formatter: richiede scomposizione manuale e verifica del comportamento."
+  },
+  {
+    "path": "js/sito.js",
+    "line": 133,
+    "length": 125,
+    "hash": "757c83eca6a85c36063e491dd9deb4d501728d5ceb4b129891253f4962f3c80e",
+    "reason": "Eccezione residua del formatter: richiede scomposizione manuale e verifica del comportamento."
+  },
+  {
+    "path": "js/sito.js",
+    "line": 142,
+    "length": 174,
+    "hash": "6cb039f063be3a47d1384a6db266e4ce05e73a4e003e452dbfd44a7c24af3331",
+    "reason": "Eccezione residua del formatter: richiede scomposizione manuale e verifica del comportamento."
+  },
+  {
+    "path": "js/sito.js",
+    "line": 177,
+    "length": 152,
+    "hash": "11822fc63282e537fe4a51fe42954974d2685b63e63bd814676f22ecc2b86eae",
+    "reason": "Eccezione residua del formatter: richiede scomposizione manuale e verifica del comportamento."
+  },
+  {
+    "path": "js/sito.js",
+    "line": 237,
+    "length": 142,
+    "hash": "19e7eceb5e21894d7fc9dcfe0f8625ca03cc0ece7455c8b07eac8a7ce6094646",
+    "reason": "Eccezione residua del formatter: richiede scomposizione manuale e verifica del comportamento."
+  },
+  {
+    "path": "js/sito.js",
+    "line": 259,
+    "length": 161,
+    "hash": "7da5d4d88060a9b134d0b4a7a69c5784c35218733e3d07fdff74fa897922bdc8",
+    "reason": "Eccezione residua del formatter: richiede scomposizione manuale e verifica del comportamento."
+  },
+  {
+    "path": "js/sito.js",
+    "line": 271,
+    "length": 133,
+    "hash": "d2e998680a22942a498c8e5d70f684b4fc72ca7c37c122d8b86d70c1bae480e6",
+    "reason": "Eccezione residua del formatter: richiede scomposizione manuale e verifica del comportamento."
+  },
+  {
+    "path": "js/sito.js",
+    "line": 322,
+    "length": 124,
+    "hash": "b037f99a3dee318041bdf5c0c8937776222a4d769470d0ca0a7a35f8f011de49",
+    "reason": "Eccezione residua del formatter: richiede scomposizione manuale e verifica del comportamento."
+  },
+  {
+    "path": "js/sito.js",
+    "line": 334,
+    "length": 153,
+    "hash": "28954cac13019caf97d4930cdc6414853c31a425c52250075a534a2b26db19af",
+    "reason": "Eccezione residua del formatter: richiede scomposizione manuale e verifica del comportamento."
+  },
+  {
+    "path": "js/sito.js",
+    "line": 361,
+    "length": 171,
+    "hash": "67c04db331c08a4b33722a73ce4fe682bb66b27e8c1df9d5a9c8f029477e73ce",
+    "reason": "Espressione regolare o percorso: non spezzare un token lessicale."
+  },
+  {
+    "path": "js/sito.js",
+    "line": 368,
+    "length": 132,
+    "hash": "67d1ac40d393f8207cc54108a96852dd9c65b7587278dacce85c1484d9c66f1e",
+    "reason": "Eccezione residua del formatter: richiede scomposizione manuale e verifica del comportamento."
+  },
+  {
+    "path": "js/sito.js",
+    "line": 377,
+    "length": 159,
+    "hash": "f457c6952183be0ec2e421b42514ef119ee656a624a7b267b0068ffbb461a0c6",
+    "reason": "Eccezione residua del formatter: richiede scomposizione manuale e verifica del comportamento."
+  },
+  {
+    "path": "js/sito.js",
+    "line": 382,
+    "length": 136,
+    "hash": "1f9313b246a45c617e7474e7cb4895ad1e08fce9f286458500af3a4404942c70",
+    "reason": "Eccezione residua del formatter: richiede scomposizione manuale e verifica del comportamento."
+  },
+  {
+    "path": "js/sito.js",
+    "line": 395,
+    "length": 150,
+    "hash": "aa155bef9fdba746a9895c3db1c5ce1c7ffcce62c0285a4209ed53ebef9c5e71",
+    "reason": "Espressione regolare o percorso: non spezzare un token lessicale."
+  },
+  {
+    "path": "js/sito.js",
+    "line": 460,
+    "length": 153,
+    "hash": "4acf751230264433895b403a639e4190def430ddc120c1295f4ff7f0c51657b0",
+    "reason": "Eccezione residua del formatter: richiede scomposizione manuale e verifica del comportamento."
+  },
+  {
+    "path": "js/sito.js",
+    "line": 461,
+    "length": 167,
+    "hash": "e52c04c7131c514cde5fc73f4be090f30e812aa6761efd6a0185297fa4be7aaa",
+    "reason": "Eccezione residua del formatter: richiede scomposizione manuale e verifica del comportamento."
+  },
+  {
+    "path": "js/sito.js",
+    "line": 547,
+    "length": 163,
+    "hash": "0b408e608bb316ab119923d5b4f9102a079f27169a2e9fd07bdee1a19402c53c",
+    "reason": "Eccezione residua del formatter: richiede scomposizione manuale e verifica del comportamento."
+  },
+  {
+    "path": "js/sito.js",
+    "line": 714,
+    "length": 213,
+    "hash": "053b868765296edfa8dee1946b68aa183602bec07c70e7b8e9d900ed5679977e",
+    "reason": "Eccezione residua del formatter: richiede scomposizione manuale e verifica del comportamento."
+  },
+  {
+    "path": "js/sito.js",
+    "line": 725,
+    "length": 262,
+    "hash": "86ffaa34a6bc2a718bda36b9523e10418de81e26940b8ad1ffa0c060b9464524",
+    "reason": "Eccezione residua del formatter: richiede scomposizione manuale e verifica del comportamento."
+  },
+  {
+    "path": "js/sito.js",
+    "line": 726,
+    "length": 193,
+    "hash": "5a18afff180370df433abbe312c78eab3a1fcb0e0738b617afed79148cc27976",
+    "reason": "Eccezione residua del formatter: richiede scomposizione manuale e verifica del comportamento."
+  },
+  {
+    "path": "js/sito.js",
+    "line": 747,
+    "length": 141,
+    "hash": "62b54327e59d14e69219ea1b5bd7529c726cae11b558c642879528b64e3a2009",
+    "reason": "Eccezione residua del formatter: richiede scomposizione manuale e verifica del comportamento."
+  },
+  {
+    "path": "js/sito.js",
+    "line": 751,
+    "length": 125,
+    "hash": "30d3db65977871b2b78462265d928459e0622e5af7e3877e42349d55e073fe5b",
+    "reason": "Espressione regolare o percorso: non spezzare un token lessicale."
+  },
+  {
+    "path": "js/sito.js",
+    "line": 761,
+    "length": 182,
+    "hash": "6d8102cb0972e9ffae786ed729273c3e2ca77d33e870808e85e0ee6a9d14c65a",
+    "reason": "Eccezione residua del formatter: richiede scomposizione manuale e verifica del comportamento."
+  },
+  {
+    "path": "js/sito.js",
+    "line": 777,
+    "length": 230,
+    "hash": "5889781e2aca32e388da9336100df331a51f9f9e1b630fdad9326fd1d0ad5065",
+    "reason": "Eccezione residua del formatter: richiede scomposizione manuale e verifica del comportamento."
+  },
+  {
+    "path": "js/sito.js",
+    "line": 827,
+    "length": 195,
+    "hash": "b64681a810aeb636b7f1aa23a46c6316df06295a5d36221aff8fcb17f3c2c60d",
+    "reason": "Eccezione residua del formatter: richiede scomposizione manuale e verifica del comportamento."
+  },
+  {
+    "path": "js/sito.js",
+    "line": 1003,
+    "length": 128,
+    "hash": "758eff6dc573109b2fa7aaaabd6f77f7a848bb109dd1ecc1807062dd2a35f2b1",
+    "reason": "Eccezione residua del formatter: richiede scomposizione manuale e verifica del comportamento."
+  },
+  {
+    "path": "js/sito.js",
+    "line": 1364,
+    "length": 177,
+    "hash": "afb1e9b1f489f617f3de79cf0bd1edaa471611546636cff3f6d1d3eb089c9e4e",
+    "reason": "Eccezione residua del formatter: richiede scomposizione manuale e verifica del comportamento."
+  },
+  {
+    "path": "js/sito.js",
+    "line": 1430,
+    "length": 160,
+    "hash": "2b44363fa052824cf97b11f1f2243450e81b5cfe731c3f47a765b8829cba159b",
+    "reason": "URL atomica: mantenere leggibile il collegamento senza alterarne il valore."
+  },
+  {
+    "path": "js/sito.js",
+    "line": 1446,
+    "length": 164,
+    "hash": "6c37b77ced517e7e5835159d59b74d170a7b2ca7078c371b8bc42a1086a657e5",
+    "reason": "URL atomica: mantenere leggibile il collegamento senza alterarne il valore."
+  },
+  {
+    "path": "js/sito.js",
+    "line": 1452,
+    "length": 129,
+    "hash": "aaa3a578f72de2375d0babd2a4caf87669d79b8133b5735d9ac4f1923a641438",
+    "reason": "Eccezione residua del formatter: richiede scomposizione manuale e verifica del comportamento."
+  },
+  {
+    "path": "js/sito.js",
+    "line": 1454,
+    "length": 132,
+    "hash": "2af8e7f5aac0b27f5de922247eed55f5e04cf3c017857707a6ada97053910630",
+    "reason": "URL atomica: mantenere leggibile il collegamento senza alterarne il valore."
+  },
+  {
+    "path": "js/sito.js",
+    "line": 1470,
+    "length": 126,
+    "hash": "8d0e33857da25d43e95b5cc6b7c7761e99d874c43ae6ad98825fdeb98f4260c6",
+    "reason": "Eccezione residua del formatter: richiede scomposizione manuale e verifica del comportamento."
+  },
+  {
+    "path": "js/sito.js",
+    "line": 1472,
+    "length": 129,
+    "hash": "6919dd57bd95dc07834982576d5bc5a522d9e1081b28b1ec8ef53751a3810bdb",
+    "reason": "URL atomica: mantenere leggibile il collegamento senza alterarne il valore."
+  },
+  {
+    "path": "js/sito.js",
+    "line": 1480,
+    "length": 124,
+    "hash": "aa6f0e15e2e401d5392529f22249e5718620e63c95649d15437ecc3755196aad",
+    "reason": "URL atomica: mantenere leggibile il collegamento senza alterarne il valore."
+  },
+  {
+    "path": "js/sito.js",
+    "line": 1490,
+    "length": 132,
+    "hash": "9aff4c0d272dd08dff69b4e9b7d2b151c065d545fc418f263949f9b97988b92e",
+    "reason": "URL atomica: mantenere leggibile il collegamento senza alterarne il valore."
+  },
+  {
+    "path": "scripts/browser-check.mjs",
+    "line": 256,
+    "length": 355,
+    "hash": "dc5434e861fa9ea1d7a90c3c144b1af64e5aab8dbf9d6aef7343cc0b1787c304",
+    "reason": "URL atomica: mantenere leggibile il collegamento senza alterarne il valore."
+  },
+  {
+    "path": "scripts/browser-check.mjs",
+    "line": 257,
+    "length": 271,
+    "hash": "12524bf545ae8788982af2d4755168d4303c329abf0c3132848958b1964113b0",
+    "reason": "URL atomica: mantenere leggibile il collegamento senza alterarne il valore."
+  },
+  {
+    "path": "scripts/browser-check.mjs",
+    "line": 258,
+    "length": 185,
+    "hash": "4bd10f304fed7db30895277c09b41757dfb9972813a3cc60730a8b5bbd7f48c8",
+    "reason": "URL atomica: mantenere leggibile il collegamento senza alterarne il valore."
+  },
+  {
+    "path": "scripts/browser-check.mjs",
+    "line": 262,
+    "length": 132,
+    "hash": "bf098a6d8b77ed6dfd6f7e4b0b460cee5f6121f6b1ec22ec1c7e3ee33dc9be78",
+    "reason": "Eccezione residua del formatter: richiede scomposizione manuale e verifica del comportamento."
+  }
+]

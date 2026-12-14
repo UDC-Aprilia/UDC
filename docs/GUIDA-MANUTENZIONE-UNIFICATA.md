@@ -32,3 +32,19 @@ Il solo interruttore è il file manutenzione.attiva già presente nel repository
 Crearlo e ripubblicare per oscurare, eliminarlo e ripubblicare per ripristinare.
 Il modello istituzionale è manutenzione/pagina.html.
 Non caricare materiali riservati nel repository pubblico.
+
+## Qualità del codice e seconda fase
+
+- js/configurazione.js contiene il menu e le fonti istituzionali.
+- La logica condivisa di codifica Base64 e formattazione delle date è in js/utilita.js.
+- Le istruzioni JavaScript sono formattate con Prettier (4 spazi, obiettivo 100 caratteri).
+- Le eccezioni oltre 120 caratteri sono inventariate in docs/qualita/ECCEZIONI-RIGHE.json.
+- I cataloghi generati sono esclusi dalla formattazione manuale: usare i generatori esistenti.
+- Le variabili CSS comuni sono in css/stile.css; gli override intenzionali restano nell'ordine originario.
+- Per controllare le fotografie identiche usare scripts/verifica-foto.py. Gli alias storici restano
+  disponibili, poiché GitHub Pages non offre redirect binari trasparenti per gli indirizzi delle foto.
+- Per ripetere il controllo di formattazione installare Prettier 3.6.2 e usare
+  node scripts/verifica-qualita.mjs. Non aggiornare le eccezioni senza giustificazione.
+- Per i documenti storici consultare docs/storico/INDICE.md.
+- Il confronto grafico automatizzato usa Chromium a due larghezze e confronta le build filtrate;
+  il rapporto include controlli di accessibilità e misure indicative delle risorse.

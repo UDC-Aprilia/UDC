@@ -1,0 +1,192 @@
+{
+  "deadCode": [
+    "gestione-foto.js: escapeText",
+    "sito.js: rassegnaCasuale",
+    "sito.js: eventoRecente"
+  ],
+  "shared": [
+    "Codifica Base64 di byte e JSON: gestione-foto e gestione-notizie",
+    "Date con mese breve/lungo: utilita.js"
+  ],
+  "cssDeclarationsRemoved": 0,
+  "cssRulesRemoved": 0,
+  "cssTokens": {
+    "--udc-sfondo-neutro": 1,
+    "--udc-blu-istituzionale": 36,
+    "--udc-rosso-istituzionale": 7,
+    "--udc-raggio-medio": 4,
+    "--udc-raggio-piccolo": 3,
+    "--udc-bordo-standard": 3
+  },
+  "files": [
+    {
+      "path": "js/anteprima-notizie.js",
+      "before": {
+        "lines": 41,
+        "long": 7,
+        "max": 287
+      },
+      "after": {
+        "lines": 83,
+        "long": 0,
+        "max": 112
+      }
+    },
+    {
+      "path": "js/caroselli.js",
+      "before": {
+        "lines": 93,
+        "long": 1,
+        "max": 171
+      },
+      "after": {
+        "lines": 109,
+        "long": 0,
+        "max": 95
+      }
+    },
+    {
+      "path": "js/configurazione.js",
+      "before": {
+        "lines": 55,
+        "long": 3,
+        "max": 344
+      },
+      "after": {
+        "lines": 85,
+        "long": 0,
+        "max": 95
+      }
+    },
+    {
+      "path": "js/contenuti.js",
+      "before": {
+        "lines": 39,
+        "long": 5,
+        "max": 339
+      },
+      "after": {
+        "lines": 76,
+        "long": 0,
+        "max": 116
+      }
+    },
+    {
+      "path": "js/filtri-archivio.js",
+      "before": {
+        "lines": 43,
+        "long": 2,
+        "max": 168
+      },
+      "after": {
+        "lines": 55,
+        "long": 0,
+        "max": 96
+      }
+    },
+    {
+      "path": "js/gestione-foto.js",
+      "before": {
+        "lines": 209,
+        "long": 16,
+        "max": 401
+      },
+      "after": {
+        "lines": 311,
+        "long": 1,
+        "max": 129
+      }
+    },
+    {
+      "path": "js/gestione-notizie.js",
+      "before": {
+        "lines": 504,
+        "long": 47,
+        "max": 585
+      },
+      "after": {
+        "lines": 888,
+        "long": 0,
+        "max": 116
+      }
+    },
+    {
+      "path": "js/home-news.js",
+      "before": {
+        "lines": 254,
+        "long": 24,
+        "max": 288
+      },
+      "after": {
+        "lines": 382,
+        "long": 4,
+        "max": 238
+      }
+    },
+    {
+      "path": "js/pagine.js",
+      "before": {
+        "lines": 275,
+        "long": 175,
+        "max": 1017
+      },
+      "after": {
+        "lines": 756,
+        "long": 23,
+        "max": 180
+      }
+    },
+    {
+      "path": "js/rete-udc.js",
+      "before": {
+        "lines": 53,
+        "long": 12,
+        "max": 273
+      },
+      "after": {
+        "lines": 130,
+        "long": 4,
+        "max": 175
+      }
+    },
+    {
+      "path": "js/ricerca.js",
+      "before": {
+        "lines": 136,
+        "long": 29,
+        "max": 465
+      },
+      "after": {
+        "lines": 313,
+        "long": 0,
+        "max": 118
+      }
+    },
+    {
+      "path": "js/sito.js",
+      "before": {
+        "lines": 758,
+        "long": 128,
+        "max": 3895
+      },
+      "after": {
+        "lines": 1628,
+        "long": 41,
+        "max": 262
+      }
+    },
+    {
+      "path": "js/utilita.js",
+      "before": {
+        "lines": 91,
+        "long": 0,
+        "max": 113
+      },
+      "after": {
+        "lines": 88,
+        "long": 0,
+        "max": 94
+      }
+    }
+  ]
+}

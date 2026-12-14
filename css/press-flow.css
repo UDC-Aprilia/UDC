@@ -56,7 +56,7 @@
     padding: 1.35rem;
     background: white;
     border: 1px solid #e5dfd4;
-    border-radius: 12px;
+    border-radius: var(--udc-raggio-medio);
     white-space: normal;
 }
 .press-flow-meta,.press-flow-label {
@@ -167,7 +167,7 @@
     width: 100%;
     max-width: 520px;
     border: 1px solid #c9c1b4;
-    border-radius: 8px;
+    border-radius: var(--udc-raggio-piccolo);
     padding: .85rem 1rem;
     font: inherit;
     background: white;
