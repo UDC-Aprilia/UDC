@@ -1,0 +1,923 @@
+{
+  "scenarios": [
+    {
+      "engine": "chromium",
+      "width": 360,
+      "page": "/",
+      "errors": []
+    },
+    {
+      "engine": "chromium",
+      "width": 360,
+      "page": "/missione.html",
+      "errors": []
+    },
+    {
+      "engine": "chromium",
+      "width": 360,
+      "page": "/programma.html",
+      "errors": []
+    },
+    {
+      "engine": "chromium",
+      "width": 360,
+      "page": "/organi.html",
+      "errors": []
+    },
+    {
+      "engine": "chromium",
+      "width": 360,
+      "page": "/consiglio-generale.html",
+      "errors": []
+    },
+    {
+      "engine": "chromium",
+      "width": 360,
+      "page": "/notizie.html",
+      "errors": []
+    },
+    {
+      "engine": "chromium",
+      "width": 360,
+      "page": "/eventi.html",
+      "errors": []
+    },
+    {
+      "engine": "chromium",
+      "width": 360,
+      "page": "/comunicati.html",
+      "errors": []
+    },
+    {
+      "engine": "chromium",
+      "width": 360,
+      "page": "/archivio-comunicati.html",
+      "errors": []
+    },
+    {
+      "engine": "chromium",
+      "width": 360,
+      "page": "/archivio-lettere.html",
+      "errors": []
+    },
+    {
+      "engine": "chromium",
+      "width": 360,
+      "page": "/foto.html",
+      "errors": []
+    },
+    {
+      "engine": "chromium",
+      "width": 360,
+      "page": "/collegamenti.html",
+      "errors": []
+    },
+    {
+      "engine": "chromium",
+      "width": 360,
+      "page": "/tesseramento.html",
+      "errors": []
+    },
+    {
+      "engine": "chromium",
+      "width": 360,
+      "page": "/contatti.html",
+      "errors": []
+    },
+    {
+      "engine": "chromium",
+      "width": 360,
+      "page": "/rete-udc.html",
+      "errors": []
+    },
+    {
+      "engine": "chromium",
+      "width": 360,
+      "page": "/cultura.html",
+      "errors": []
+    },
+    {
+      "engine": "chromium",
+      "width": 360,
+      "page": "/fonti-istituzionali.html",
+      "errors": []
+    },
+    {
+      "engine": "chromium",
+      "width": 768,
+      "page": "/",
+      "errors": []
+    },
+    {
+      "engine": "chromium",
+      "width": 768,
+      "page": "/missione.html",
+      "errors": []
+    },
+    {
+      "engine": "chromium",
+      "width": 768,
+      "page": "/programma.html",
+      "errors": []
+    },
+    {
+      "engine": "chromium",
+      "width": 768,
+      "page": "/organi.html",
+      "errors": []
+    },
+    {
+      "engine": "chromium",
+      "width": 768,
+      "page": "/consiglio-generale.html",
+      "errors": []
+    },
+    {
+      "engine": "chromium",
+      "width": 768,
+      "page": "/notizie.html",
+      "errors": []
+    },
+    {
+      "engine": "chromium",
+      "width": 768,
+      "page": "/eventi.html",
+      "errors": []
+    },
+    {
+      "engine": "chromium",
+      "width": 768,
+      "page": "/comunicati.html",
+      "errors": []
+    },
+    {
+      "engine": "chromium",
+      "width": 768,
+      "page": "/archivio-comunicati.html",
+      "errors": []
+    },
+    {
+      "engine": "chromium",
+      "width": 768,
+      "page": "/archivio-lettere.html",
+      "errors": []
+    },
+    {
+      "engine": "chromium",
+      "width": 768,
+      "page": "/foto.html",
+      "errors": []
+    },
+    {
+      "engine": "chromium",
+      "width": 768,
+      "page": "/collegamenti.html",
+      "errors": []
+    },
+    {
+      "engine": "chromium",
+      "width": 768,
+      "page": "/tesseramento.html",
+      "errors": []
+    },
+    {
+      "engine": "chromium",
+      "width": 768,
+      "page": "/contatti.html",
+      "errors": []
+    },
+    {
+      "engine": "chromium",
+      "width": 768,
+      "page": "/rete-udc.html",
+      "errors": []
+    },
+    {
+      "engine": "chromium",
+      "width": 768,
+      "page": "/cultura.html",
+      "errors": []
+    },
+    {
+      "engine": "chromium",
+      "width": 768,
+      "page": "/fonti-istituzionali.html",
+      "errors": []
+    },
+    {
+      "engine": "chromium",
+      "width": 1440,
+      "page": "/",
+      "errors": []
+    },
+    {
+      "engine": "chromium",
+      "width": 1440,
+      "page": "/missione.html",
+      "errors": []
+    },
+    {
+      "engine": "chromium",
+      "width": 1440,
+      "page": "/programma.html",
+      "errors": []
+    },
+    {
+      "engine": "chromium",
+      "width": 1440,
+      "page": "/organi.html",
+      "errors": []
+    },
+    {
+      "engine": "chromium",
+      "width": 1440,
+      "page": "/consiglio-generale.html",
+      "errors": []
+    },
+    {
+      "engine": "chromium",
+      "width": 1440,
+      "page": "/notizie.html",
+      "errors": []
+    },
+    {
+      "engine": "chromium",
+      "width": 1440,
+      "page": "/eventi.html",
+      "errors": []
+    },
+    {
+      "engine": "chromium",
+      "width": 1440,
+      "page": "/comunicati.html",
+      "errors": []
+    },
+    {
+      "engine": "chromium",
+      "width": 1440,
+      "page": "/archivio-comunicati.html",
+      "errors": []
+    },
+    {
+      "engine": "chromium",
+      "width": 1440,
+      "page": "/archivio-lettere.html",
+      "errors": []
+    },
+    {
+      "engine": "chromium",
+      "width": 1440,
+      "page": "/foto.html",
+      "errors": []
+    },
+    {
+      "engine": "chromium",
+      "width": 1440,
+      "page": "/collegamenti.html",
+      "errors": []
+    },
+    {
+      "engine": "chromium",
+      "width": 1440,
+      "page": "/tesseramento.html",
+      "errors": []
+    },
+    {
+      "engine": "chromium",
+      "width": 1440,
+      "page": "/contatti.html",
+      "errors": []
+    },
+    {
+      "engine": "chromium",
+      "width": 1440,
+      "page": "/rete-udc.html",
+      "errors": []
+    },
+    {
+      "engine": "chromium",
+      "width": 1440,
+      "page": "/cultura.html",
+      "errors": []
+    },
+    {
+      "engine": "chromium",
+      "width": 1440,
+      "page": "/fonti-istituzionali.html",
+      "errors": []
+    },
+    {
+      "engine": "firefox",
+      "width": 360,
+      "page": "/",
+      "errors": []
+    },
+    {
+      "engine": "firefox",
+      "width": 360,
+      "page": "/missione.html",
+      "errors": []
+    },
+    {
+      "engine": "firefox",
+      "width": 360,
+      "page": "/programma.html",
+      "errors": []
+    },
+    {
+      "engine": "firefox",
+      "width": 360,
+      "page": "/organi.html",
+      "errors": []
+    },
+    {
+      "engine": "firefox",
+      "width": 360,
+      "page": "/consiglio-generale.html",
+      "errors": []
+    },
+    {
+      "engine": "firefox",
+      "width": 360,
+      "page": "/notizie.html",
+      "errors": []
+    },
+    {
+      "engine": "firefox",
+      "width": 360,
+      "page": "/eventi.html",
+      "errors": []
+    },
+    {
+      "engine": "firefox",
+      "width": 360,
+      "page": "/comunicati.html",
+      "errors": []
+    },
+    {
+      "engine": "firefox",
+      "width": 360,
+      "page": "/archivio-comunicati.html",
+      "errors": []
+    },
+    {
+      "engine": "firefox",
+      "width": 360,
+      "page": "/archivio-lettere.html",
+      "errors": []
+    },
+    {
+      "engine": "firefox",
+      "width": 360,
+      "page": "/foto.html",
+      "errors": []
+    },
+    {
+      "engine": "firefox",
+      "width": 360,
+      "page": "/collegamenti.html",
+      "errors": []
+    },
+    {
+      "engine": "firefox",
+      "width": 360,
+      "page": "/tesseramento.html",
+      "errors": []
+    },
+    {
+      "engine": "firefox",
+      "width": 360,
+      "page": "/contatti.html",
+      "errors": []
+    },
+    {
+      "engine": "firefox",
+      "width": 360,
+      "page": "/rete-udc.html",
+      "errors": []
+    },
+    {
+      "engine": "firefox",
+      "width": 360,
+      "page": "/cultura.html",
+      "errors": []
+    },
+    {
+      "engine": "firefox",
+      "width": 360,
+      "page": "/fonti-istituzionali.html",
+      "errors": []
+    },
+    {
+      "engine": "firefox",
+      "width": 768,
+      "page": "/",
+      "errors": []
+    },
+    {
+      "engine": "firefox",
+      "width": 768,
+      "page": "/missione.html",
+      "errors": []
+    },
+    {
+      "engine": "firefox",
+      "width": 768,
+      "page": "/programma.html",
+      "errors": []
+    },
+    {
+      "engine": "firefox",
+      "width": 768,
+      "page": "/organi.html",
+      "errors": []
+    },
+    {
+      "engine": "firefox",
+      "width": 768,
+      "page": "/consiglio-generale.html",
+      "errors": []
+    },
+    {
+      "engine": "firefox",
+      "width": 768,
+      "page": "/notizie.html",
+      "errors": []
+    },
+    {
+      "engine": "firefox",
+      "width": 768,
+      "page": "/eventi.html",
+      "errors": []
+    },
+    {
+      "engine": "firefox",
+      "width": 768,
+      "page": "/comunicati.html",
+      "errors": []
+    },
+    {
+      "engine": "firefox",
+      "width": 768,
+      "page": "/archivio-comunicati.html",
+      "errors": []
+    },
+    {
+      "engine": "firefox",
+      "width": 768,
+      "page": "/archivio-lettere.html",
+      "errors": []
+    },
+    {
+      "engine": "firefox",
+      "width": 768,
+      "page": "/foto.html",
+      "errors": []
+    },
+    {
+      "engine": "firefox",
+      "width": 768,
+      "page": "/collegamenti.html",
+      "errors": []
+    },
+    {
+      "engine": "firefox",
+      "width": 768,
+      "page": "/tesseramento.html",
+      "errors": []
+    },
+    {
+      "engine": "firefox",
+      "width": 768,
+      "page": "/contatti.html",
+      "errors": []
+    },
+    {
+      "engine": "firefox",
+      "width": 768,
+      "page": "/rete-udc.html",
+      "errors": []
+    },
+    {
+      "engine": "firefox",
+      "width": 768,
+      "page": "/cultura.html",
+      "errors": []
+    },
+    {
+      "engine": "firefox",
+      "width": 768,
+      "page": "/fonti-istituzionali.html",
+      "errors": []
+    },
+    {
+      "engine": "firefox",
+      "width": 1440,
+      "page": "/",
+      "errors": []
+    },
+    {
+      "engine": "firefox",
+      "width": 1440,
+      "page": "/missione.html",
+      "errors": []
+    },
+    {
+      "engine": "firefox",
+      "width": 1440,
+      "page": "/programma.html",
+      "errors": []
+    },
+    {
+      "engine": "firefox",
+      "width": 1440,
+      "page": "/organi.html",
+      "errors": []
+    },
+    {
+      "engine": "firefox",
+      "width": 1440,
+      "page": "/consiglio-generale.html",
+      "errors": []
+    },
+    {
+      "engine": "firefox",
+      "width": 1440,
+      "page": "/notizie.html",
+      "errors": []
+    },
+    {
+      "engine": "firefox",
+      "width": 1440,
+      "page": "/eventi.html",
+      "errors": []
+    },
+    {
+      "engine": "firefox",
+      "width": 1440,
+      "page": "/comunicati.html",
+      "errors": []
+    },
+    {
+      "engine": "firefox",
+      "width": 1440,
+      "page": "/archivio-comunicati.html",
+      "errors": []
+    },
+    {
+      "engine": "firefox",
+      "width": 1440,
+      "page": "/archivio-lettere.html",
+      "errors": []
+    },
+    {
+      "engine": "firefox",
+      "width": 1440,
+      "page": "/foto.html",
+      "errors": []
+    },
+    {
+      "engine": "firefox",
+      "width": 1440,
+      "page": "/collegamenti.html",
+      "errors": []
+    },
+    {
+      "engine": "firefox",
+      "width": 1440,
+      "page": "/tesseramento.html",
+      "errors": []
+    },
+    {
+      "engine": "firefox",
+      "width": 1440,
+      "page": "/contatti.html",
+      "errors": []
+    },
+    {
+      "engine": "firefox",
+      "width": 1440,
+      "page": "/rete-udc.html",
+      "errors": []
+    },
+    {
+      "engine": "firefox",
+      "width": 1440,
+      "page": "/cultura.html",
+      "errors": []
+    },
+    {
+      "engine": "firefox",
+      "width": 1440,
+      "page": "/fonti-istituzionali.html",
+      "errors": []
+    },
+    {
+      "engine": "webkit",
+      "width": 360,
+      "page": "/",
+      "errors": []
+    },
+    {
+      "engine": "webkit",
+      "width": 360,
+      "page": "/missione.html",
+      "errors": []
+    },
+    {
+      "engine": "webkit",
+      "width": 360,
+      "page": "/programma.html",
+      "errors": []
+    },
+    {
+      "engine": "webkit",
+      "width": 360,
+      "page": "/organi.html",
+      "errors": []
+    },
+    {
+      "engine": "webkit",
+      "width": 360,
+      "page": "/consiglio-generale.html",
+      "errors": []
+    },
+    {
+      "engine": "webkit",
+      "width": 360,
+      "page": "/notizie.html",
+      "errors": []
+    },
+    {
+      "engine": "webkit",
+      "width": 360,
+      "page": "/eventi.html",
+      "errors": []
+    },
+    {
+      "engine": "webkit",
+      "width": 360,
+      "page": "/comunicati.html",
+      "errors": []
+    },
+    {
+      "engine": "webkit",
+      "width": 360,
+      "page": "/archivio-comunicati.html",
+      "errors": []
+    },
+    {
+      "engine": "webkit",
+      "width": 360,
+      "page": "/archivio-lettere.html",
+      "errors": []
+    },
+    {
+      "engine": "webkit",
+      "width": 360,
+      "page": "/foto.html",
+      "errors": []
+    },
+    {
+      "engine": "webkit",
+      "width": 360,
+      "page": "/collegamenti.html",
+      "errors": []
+    },
+    {
+      "engine": "webkit",
+      "width": 360,
+      "page": "/tesseramento.html",
+      "errors": []
+    },
+    {
+      "engine": "webkit",
+      "width": 360,
+      "page": "/contatti.html",
+      "errors": []
+    },
+    {
+      "engine": "webkit",
+      "width": 360,
+      "page": "/rete-udc.html",
+      "errors": []
+    },
+    {
+      "engine": "webkit",
+      "width": 360,
+      "page": "/cultura.html",
+      "errors": []
+    },
+    {
+      "engine": "webkit",
+      "width": 360,
+      "page": "/fonti-istituzionali.html",
+      "errors": []
+    },
+    {
+      "engine": "webkit",
+      "width": 768,
+      "page": "/",
+      "errors": []
+    },
+    {
+      "engine": "webkit",
+      "width": 768,
+      "page": "/missione.html",
+      "errors": []
+    },
+    {
+      "engine": "webkit",
+      "width": 768,
+      "page": "/programma.html",
+      "errors": []
+    },
+    {
+      "engine": "webkit",
+      "width": 768,
+      "page": "/organi.html",
+      "errors": []
+    },
+    {
+      "engine": "webkit",
+      "width": 768,
+      "page": "/consiglio-generale.html",
+      "errors": []
+    },
+    {
+      "engine": "webkit",
+      "width": 768,
+      "page": "/notizie.html",
+      "errors": []
+    },
+    {
+      "engine": "webkit",
+      "width": 768,
+      "page": "/eventi.html",
+      "errors": []
+    },
+    {
+      "engine": "webkit",
+      "width": 768,
+      "page": "/comunicati.html",
+      "errors": []
+    },
+    {
+      "engine": "webkit",
+      "width": 768,
+      "page": "/archivio-comunicati.html",
+      "errors": []
+    },
+    {
+      "engine": "webkit",
+      "width": 768,
+      "page": "/archivio-lettere.html",
+      "errors": []
+    },
+    {
+      "engine": "webkit",
+      "width": 768,
+      "page": "/foto.html",
+      "errors": []
+    },
+    {
+      "engine": "webkit",
+      "width": 768,
+      "page": "/collegamenti.html",
+      "errors": []
+    },
+    {
+      "engine": "webkit",
+      "width": 768,
+      "page": "/tesseramento.html",
+      "errors": []
+    },
+    {
+      "engine": "webkit",
+      "width": 768,
+      "page": "/contatti.html",
+      "errors": []
+    },
+    {
+      "engine": "webkit",
+      "width": 768,
+      "page": "/rete-udc.html",
+      "errors": []
+    },
+    {
+      "engine": "webkit",
+      "width": 768,
+      "page": "/cultura.html",
+      "errors": []
+    },
+    {
+      "engine": "webkit",
+      "width": 768,
+      "page": "/fonti-istituzionali.html",
+      "errors": []
+    },
+    {
+      "engine": "webkit",
+      "width": 1440,
+      "page": "/",
+      "errors": []
+    },
+    {
+      "engine": "webkit",
+      "width": 1440,
+      "page": "/missione.html",
+      "errors": []
+    },
+    {
+      "engine": "webkit",
+      "width": 1440,
+      "page": "/programma.html",
+      "errors": []
+    },
+    {
+      "engine": "webkit",
+      "width": 1440,
+      "page": "/organi.html",
+      "errors": []
+    },
+    {
+      "engine": "webkit",
+      "width": 1440,
+      "page": "/consiglio-generale.html",
+      "errors": []
+    },
+    {
+      "engine": "webkit",
+      "width": 1440,
+      "page": "/notizie.html",
+      "errors": []
+    },
+    {
+      "engine": "webkit",
+      "width": 1440,
+      "page": "/eventi.html",
+      "errors": []
+    },
+    {
+      "engine": "webkit",
+      "width": 1440,
+      "page": "/comunicati.html",
+      "errors": []
+    },
+    {
+      "engine": "webkit",
+      "width": 1440,
+      "page": "/archivio-comunicati.html",
+      "errors": []
+    },
+    {
+      "engine": "webkit",
+      "width": 1440,
+      "page": "/archivio-lettere.html",
+      "errors": []
+    },
+    {
+      "engine": "webkit",
+      "width": 1440,
+      "page": "/foto.html",
+      "errors": []
+    },
+    {
+      "engine": "webkit",
+      "width": 1440,
+      "page": "/collegamenti.html",
+      "errors": []
+    },
+    {
+      "engine": "webkit",
+      "width": 1440,
+      "page": "/tesseramento.html",
+      "errors": []
+    },
+    {
+      "engine": "webkit",
+      "width": 1440,
+      "page": "/contatti.html",
+      "errors": []
+    },
+    {
+      "engine": "webkit",
+      "width": 1440,
+      "page": "/rete-udc.html",
+      "errors": []
+    },
+    {
+      "engine": "webkit",
+      "width": 1440,
+      "page": "/cultura.html",
+      "errors": []
+    },
+    {
+      "engine": "webkit",
+      "width": 1440,
+      "page": "/fonti-istituzionali.html",
+      "errors": []
+    }
+  ],
+  "failures": []
+}

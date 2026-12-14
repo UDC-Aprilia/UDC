@@ -1404,10 +1404,7 @@
                 items
                     .filter(
                         (item) =>
-                            item &&
-                            item.titolo &&
-                            item.data &&
-                            /^https:\/\//i.test(item.link || '')
+                            item && item.titolo && item.data && /^https:\/\//i.test(item.link || '')
                     )
                     .sort((a, b) => String(b.data).localeCompare(String(a.data)));
             fetch('data/stampa.json', { cache: 'no-store' })
@@ -1419,13 +1416,12 @@
                     if (!Array.isArray(items)) throw Error('Formato indice non valido');
                     // Articoli con collegamento esterno: redazionali e segnalazioni RSS; deduplicati.
                     const seen = new Set();
-                    onlineItems = eligiblePress(items)
-                        .filter((item) => {
-                            const key = String(item.link).split('?')[0].replace(/\/$/, '');
-                            if (seen.has(key)) return false;
-                            seen.add(key);
-                            return true;
-                        });
+                    onlineItems = eligiblePress(items).filter((item) => {
+                        const key = String(item.link).split('?')[0].replace(/\/$/, '');
+                        if (seen.has(key)) return false;
+                        seen.add(key);
+                        return true;
+                    });
                     refreshOnline();
                 })
                 .catch(() => {

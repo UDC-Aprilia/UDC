@@ -1,0 +1,22 @@
+{
+  "files": [
+    {
+      "path": "assets/evento-2026-11-25-47b6eb1f-8a4c-400a-8a1c-7d9d58eb358b.png",
+      "before": 2242044,
+      "after": 2021092
+    },
+    {
+      "path": "assets/evento-2026-12-02-92b32bc7-70db-41c7-8808-0029052ae5a3.png",
+      "before": 1400010,
+      "after": 1231399
+    },
+    {
+      "path": "assets/logo.png",
+      "before": 282040,
+      "after": 269822
+    }
+  ],
+  "before": 3924094,
+  "after": 3522313,
+  "changed": 3
+}

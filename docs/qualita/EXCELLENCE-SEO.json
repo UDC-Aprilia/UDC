@@ -1,0 +1,89 @@
+{
+  "pages": [
+    {
+      "url": "https://udc-aprilia.it/",
+      "title": "UDC Aprilia | Coordinamento comunale, notizie e iniziative"
+    },
+    {
+      "url": "https://udc-aprilia.it/missione.html",
+      "title": "Chi siamo: identità e coordinamento | UDC Aprilia"
+    },
+    {
+      "url": "https://udc-aprilia.it/programma.html",
+      "title": "Programma amministrativo 2027–2032 | UDC Aprilia"
+    },
+    {
+      "url": "https://udc-aprilia.it/organi.html",
+      "title": "Direzione e organi del coordinamento | UDC Aprilia"
+    },
+    {
+      "url": "https://udc-aprilia.it/consiglio-generale.html",
+      "title": "Consiglio generale | UDC Aprilia"
+    },
+    {
+      "url": "https://udc-aprilia.it/notizie.html",
+      "title": "Osservatorio notizie | UDC Aprilia"
+    },
+    {
+      "url": "https://udc-aprilia.it/eventi.html",
+      "title": "Eventi e appuntamenti | UDC Aprilia"
+    },
+    {
+      "url": "https://udc-aprilia.it/comunicati.html",
+      "title": "Comunicati e rassegna stampa | UDC Aprilia"
+    },
+    {
+      "url": "https://udc-aprilia.it/archivio-comunicati.html",
+      "title": "Archivio comunicati ufficiali | UDC Aprilia"
+    },
+    {
+      "url": "https://udc-aprilia.it/archivio-lettere.html",
+      "title": "Lettere e comunicazioni istituzionali | UDC Aprilia"
+    },
+    {
+      "url": "https://udc-aprilia.it/foto.html",
+      "title": "Galleria e archivio fotografico | UDC Aprilia"
+    },
+    {
+      "url": "https://udc-aprilia.it/collegamenti.html",
+      "title": "Collegamenti e rete territoriale | UDC Aprilia"
+    },
+    {
+      "url": "https://udc-aprilia.it/tesseramento.html",
+      "title": "Tesseramento e adesione | UDC Aprilia"
+    },
+    {
+      "url": "https://udc-aprilia.it/contatti.html",
+      "title": "Contatti del coordinamento | UDC Aprilia"
+    },
+    {
+      "url": "https://udc-aprilia.it/rete-udc.html",
+      "title": "Attività UDC: iniziative e documenti | UDC Aprilia"
+    },
+    {
+      "url": "https://udc-aprilia.it/cultura.html",
+      "title": "Cultura e libri | UDC Aprilia"
+    },
+    {
+      "url": "https://udc-aprilia.it/fonti-istituzionali.html",
+      "title": "Fonti istituzionali e trasparenza | UDC Aprilia"
+    }
+  ],
+  "errors": [],
+  "missingStaticLinks": [],
+  "externalLinks": [
+    "https://atlantideditore.it/product/la-citta-degli-operai/",
+    "https://github.com/UDC-Aprilia/UDC-Riservato/tree/main/modulistica",
+    "https://github.com/settings/personal-access-tokens/new",
+    "https://news.google.com/search?q=UDC%20Aprilia&hl=it&gl=IT&ceid=IT%3Ait",
+    "https://www.amazon.it/s?k=9791298648326",
+    "https://www.amazon.it/s?k=Pensare+Aprilia+Pietro+Fazio+9791298648364",
+    "https://www.comune.aprilia.lt.it/"
+  ],
+  "privacyRedirect": {
+    "source": "privacy.html",
+    "target": "documenti/Informativa-Privacy-UDC-Aprilia-2026.pdf",
+    "verified": true
+  },
+  "note": "Inventario statico; disponibilità remota e link dinamici non verificati."
+}

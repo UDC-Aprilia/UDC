@@ -1,0 +1,1851 @@
+{
+  "scenarios": [
+    {
+      "page": "index.html",
+      "width": 1280,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": [
+            {
+              "target": [
+                "span > small"
+              ]
+            },
+            {
+              "target": [
+                "details:nth-child(2) > summary > span[aria-hidden=\"true\"]"
+              ]
+            },
+            {
+              "target": [
+                "details:nth-child(5) > summary > span[aria-hidden=\"true\"]"
+              ]
+            },
+            {
+              "target": [
+                "details:nth-child(7) > summary > span[aria-hidden=\"true\"]"
+              ]
+            },
+            {
+              "target": [
+                ".btn-elite-quiet > span[aria-hidden=\"true\"]"
+              ]
+            },
+            {
+              "target": [
+                ".elite-slide-kicker"
+              ]
+            },
+            {
+              "target": [
+                "#slide-caption"
+              ]
+            },
+            {
+              "target": [
+                ".elite-gallery-link"
+              ]
+            },
+            {
+              "target": [
+                ".prog2027-home-link > span[aria-hidden=\"true\"]"
+              ]
+            },
+            {
+              "target": [
+                ".editorial-membership-btn > span[aria-hidden=\"true\"]"
+              ]
+            }
+          ]
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "page": "missione.html",
+      "width": 1280,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": [
+            {
+              "target": [
+                "small"
+              ]
+            },
+            {
+              "target": [
+                "details[data-active=\"true\"] > summary > span[aria-hidden=\"true\"]"
+              ]
+            },
+            {
+              "target": [
+                "details:nth-child(5) > summary > span[aria-hidden=\"true\"]"
+              ]
+            },
+            {
+              "target": [
+                "details:nth-child(7) > summary > span[aria-hidden=\"true\"]"
+              ]
+            },
+            {
+              "target": [
+                ".breadcrumb"
+              ]
+            },
+            {
+              "target": [
+                ".breadcrumb > a[href=\"index.html\"]"
+              ]
+            },
+            {
+              "target": [
+                "h1"
+              ]
+            },
+            {
+              "target": [
+                ".container > p"
+              ]
+            }
+          ]
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "page": "organi.html",
+      "width": 1280,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": [
+            {
+              "target": [
+                "small"
+              ]
+            },
+            {
+              "target": [
+                "details[data-active=\"true\"] > summary > span[aria-hidden=\"true\"]"
+              ]
+            },
+            {
+              "target": [
+                ".nav-group:nth-child(5) > summary > span[aria-hidden=\"true\"]"
+              ]
+            },
+            {
+              "target": [
+                ".nav-group:nth-child(7) > summary > span[aria-hidden=\"true\"]"
+              ]
+            },
+            {
+              "target": [
+                ".breadcrumb"
+              ]
+            },
+            {
+              "target": [
+                ".breadcrumb > a[href=\"index.html\"]"
+              ]
+            },
+            {
+              "target": [
+                "h1"
+              ]
+            },
+            {
+              "target": [
+                ".page-head > .container > p"
+              ]
+            }
+          ]
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "page": "consiglio-generale.html",
+      "width": 1280,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": [
+            {
+              "target": [
+                "small"
+              ]
+            },
+            {
+              "target": [
+                "details[data-active=\"true\"] > summary > span[aria-hidden=\"true\"]"
+              ]
+            },
+            {
+              "target": [
+                ".nav-group:nth-child(5) > summary > span[aria-hidden=\"true\"]"
+              ]
+            },
+            {
+              "target": [
+                ".nav-group:nth-child(7) > summary > span[aria-hidden=\"true\"]"
+              ]
+            },
+            {
+              "target": [
+                ".breadcrumb"
+              ]
+            },
+            {
+              "target": [
+                ".breadcrumb > a[href=\"index.html\"]"
+              ]
+            },
+            {
+              "target": [
+                "h1"
+              ]
+            },
+            {
+              "target": [
+                ".page-head > .container > p"
+              ]
+            }
+          ]
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "page": "tesseramento.html",
+      "width": 1280,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": [
+            {
+              "target": [
+                "span > small"
+              ]
+            },
+            {
+              "target": [
+                "details[data-active=\"true\"] > summary > span[aria-hidden=\"true\"]"
+              ]
+            },
+            {
+              "target": [
+                "details:nth-child(5) > summary > span[aria-hidden=\"true\"]"
+              ]
+            },
+            {
+              "target": [
+                "details:nth-child(7) > summary > span[aria-hidden=\"true\"]"
+              ]
+            },
+            {
+              "target": [
+                ".breadcrumb"
+              ]
+            },
+            {
+              "target": [
+                ".breadcrumb > a[href=\"index.html\"]"
+              ]
+            },
+            {
+              "target": [
+                "h1"
+              ]
+            },
+            {
+              "target": [
+                ".container > p"
+              ]
+            }
+          ]
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "page": "rete-udc.html",
+      "width": 1280,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": [
+            {
+              "target": [
+                "small"
+              ]
+            },
+            {
+              "target": [
+                "details:nth-child(2) > summary > span[aria-hidden=\"true\"]"
+              ]
+            },
+            {
+              "target": [
+                "details:nth-child(5) > summary > span[aria-hidden=\"true\"]"
+              ]
+            },
+            {
+              "target": [
+                "details:nth-child(7) > summary > span[aria-hidden=\"true\"]"
+              ]
+            },
+            {
+              "target": [
+                ".breadcrumb"
+              ]
+            },
+            {
+              "target": [
+                ".breadcrumb > a[href=\"index.html\"]"
+              ]
+            },
+            {
+              "target": [
+                "h1"
+              ]
+            },
+            {
+              "target": [
+                ".container > p"
+              ]
+            },
+            {
+              "target": [
+                ".floating-home > span[aria-hidden=\"true\"]"
+              ]
+            }
+          ]
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "page": "programma.html",
+      "width": 1280,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": [
+            {
+              "target": [
+                "small"
+              ]
+            },
+            {
+              "target": [
+                "details:nth-child(2) > summary > span[aria-hidden=\"true\"]"
+              ]
+            },
+            {
+              "target": [
+                "details:nth-child(5) > summary > span[aria-hidden=\"true\"]"
+              ]
+            },
+            {
+              "target": [
+                "details:nth-child(7) > summary > span[aria-hidden=\"true\"]"
+              ]
+            },
+            {
+              "target": [
+                ".breadcrumb"
+              ]
+            },
+            {
+              "target": [
+                ".breadcrumb > a[href=\"index.html\"]"
+              ]
+            },
+            {
+              "target": [
+                "h1"
+              ]
+            },
+            {
+              "target": [
+                ".page-head > .container > p"
+              ]
+            },
+            {
+              "target": [
+                ".prog2027-primary > span[aria-hidden=\"true\"]"
+              ]
+            }
+          ]
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "page": "notizie.html",
+      "width": 1280,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": [
+            {
+              "target": [
+                "small"
+              ]
+            },
+            {
+              "target": [
+                "details:nth-child(2) > summary > span[aria-hidden=\"true\"]"
+              ]
+            },
+            {
+              "target": [
+                "details[data-active=\"true\"] > summary > span[aria-hidden=\"true\"]"
+              ]
+            },
+            {
+              "target": [
+                "details:nth-child(7) > summary > span[aria-hidden=\"true\"]"
+              ]
+            },
+            {
+              "target": [
+                ".breadcrumb"
+              ]
+            },
+            {
+              "target": [
+                ".breadcrumb > a[href=\"index.html\"]"
+              ]
+            },
+            {
+              "target": [
+                "h1"
+              ]
+            },
+            {
+              "target": [
+                ".container > p"
+              ]
+            },
+            {
+              "target": [
+                "article[aria-hidden=\"false\"] > .udc-news-card-head > .udc-news-label"
+              ]
+            },
+            {
+              "target": [
+                "article[aria-hidden=\"false\"] > .udc-news-card-head > .udc-news-date"
+              ]
+            },
+            {
+              "target": [
+                "article[aria-hidden=\"false\"] > .udc-news-card-body > .udc-news-card-overline"
+              ]
+            },
+            {
+              "target": [
+                "article[aria-hidden=\"false\"] > .udc-news-card-body > h3 > a[target=\"_blank\"][rel=\"noopener noreferrer\"]"
+              ]
+            },
+            {
+              "target": [
+                "article[aria-hidden=\"false\"] > .udc-news-card-body > .udc-news-source"
+              ]
+            },
+            {
+              "target": [
+                "article[aria-hidden=\"false\"] > .udc-news-read[target=\"_blank\"][rel=\"noopener noreferrer\"]"
+              ]
+            },
+            {
+              "target": [
+                "article[aria-hidden=\"false\"] > .udc-news-tab-note"
+              ]
+            },
+            {
+              "target": [
+                ".floating-home > span[aria-hidden=\"true\"]"
+              ]
+            }
+          ]
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "page": "eventi.html",
+      "width": 1280,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": [
+            {
+              "target": [
+                "small"
+              ]
+            },
+            {
+              "target": [
+                "details:nth-child(2) > summary > span[aria-hidden=\"true\"]"
+              ]
+            },
+            {
+              "target": [
+                "details[data-active=\"true\"] > summary > span[aria-hidden=\"true\"]"
+              ]
+            },
+            {
+              "target": [
+                "details:nth-child(7) > summary > span[aria-hidden=\"true\"]"
+              ]
+            },
+            {
+              "target": [
+                ".breadcrumb"
+              ]
+            },
+            {
+              "target": [
+                ".breadcrumb > a[href=\"index.html\"]"
+              ]
+            },
+            {
+              "target": [
+                "h1"
+              ]
+            },
+            {
+              "target": [
+                ".container > p"
+              ]
+            }
+          ]
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "page": "comunicati.html",
+      "width": 1280,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": [
+            {
+              "target": [
+                ".brand > span > small"
+              ]
+            },
+            {
+              "target": [
+                ".nav-group:nth-child(2) > summary > span[aria-hidden=\"true\"]"
+              ]
+            },
+            {
+              "target": [
+                "details[data-active=\"true\"] > summary > span[aria-hidden=\"true\"]"
+              ]
+            },
+            {
+              "target": [
+                ".nav-group:nth-child(7) > summary > span[aria-hidden=\"true\"]"
+              ]
+            },
+            {
+              "target": [
+                ".breadcrumb"
+              ]
+            },
+            {
+              "target": [
+                ".breadcrumb > a[href=\"index.html\"]"
+              ]
+            },
+            {
+              "target": [
+                "h1"
+              ]
+            },
+            {
+              "target": [
+                ".container > p"
+              ]
+            },
+            {
+              "target": [
+                ".press-search-premium > .kicker"
+              ]
+            },
+            {
+              "target": [
+                "#press-search-title"
+              ]
+            },
+            {
+              "target": [
+                ".press-search-premium > p"
+              ]
+            },
+            {
+              "target": [
+                "label[for=\"press-query\"]"
+              ]
+            },
+            {
+              "target": [
+                "label[for=\"press-field\"]"
+              ]
+            },
+            {
+              "target": [
+                "label[for=\"press-from\"]"
+              ]
+            },
+            {
+              "target": [
+                "label[for=\"press-to\"]"
+              ]
+            },
+            {
+              "target": [
+                "#press-search-reset"
+              ]
+            },
+            {
+              "target": [
+                ".press-external > div > h3"
+              ]
+            },
+            {
+              "target": [
+                ".press-external > div > p"
+              ]
+            },
+            {
+              "target": [
+                ".press-archive-chevron"
+              ]
+            }
+          ]
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "page": "foto.html",
+      "width": 1280,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": [
+            {
+              "target": [
+                "small"
+              ]
+            },
+            {
+              "target": [
+                "details:nth-child(2) > summary > span[aria-hidden=\"true\"]"
+              ]
+            },
+            {
+              "target": [
+                "details[data-active=\"true\"] > summary > span[aria-hidden=\"true\"]"
+              ]
+            },
+            {
+              "target": [
+                "details:nth-child(7) > summary > span[aria-hidden=\"true\"]"
+              ]
+            },
+            {
+              "target": [
+                ".breadcrumb"
+              ]
+            },
+            {
+              "target": [
+                ".breadcrumb > a[href=\"index.html\"]"
+              ]
+            },
+            {
+              "target": [
+                "h1"
+              ]
+            },
+            {
+              "target": [
+                ".page-head > .container > p"
+              ]
+            }
+          ]
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "page": "cultura.html",
+      "width": 1280,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": [
+            {
+              "target": [
+                "small"
+              ]
+            },
+            {
+              "target": [
+                "details:nth-child(2) > summary > span[aria-hidden=\"true\"]"
+              ]
+            },
+            {
+              "target": [
+                "details:nth-child(5) > summary > span[aria-hidden=\"true\"]"
+              ]
+            },
+            {
+              "target": [
+                "details:nth-child(7) > summary > span[aria-hidden=\"true\"]"
+              ]
+            },
+            {
+              "target": [
+                ".breadcrumb"
+              ]
+            },
+            {
+              "target": [
+                ".breadcrumb > a[href=\"index.html\"]"
+              ]
+            },
+            {
+              "target": [
+                "h1"
+              ]
+            },
+            {
+              "target": [
+                ".container > p"
+              ]
+            },
+            {
+              "target": [
+                ".radici-chiesa > figcaption > .radici-place-number"
+              ]
+            },
+            {
+              "target": [
+                ".radici-chiesa > figcaption > strong"
+              ]
+            },
+            {
+              "target": [
+                ".radici-chiesa > figcaption > span:nth-child(3)"
+              ]
+            },
+            {
+              "target": [
+                ".radici-biblioteca > figcaption > .radici-place-number"
+              ]
+            },
+            {
+              "target": [
+                ".radici-biblioteca > figcaption > strong"
+              ]
+            },
+            {
+              "target": [
+                ".radici-biblioteca > figcaption > span:nth-child(3)"
+              ]
+            },
+            {
+              "target": [
+                ".radici-link > span[aria-hidden=\"true\"]"
+              ]
+            }
+          ]
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "page": "archivio-comunicati.html",
+      "width": 1280,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": [
+            {
+              "target": [
+                "small"
+              ]
+            },
+            {
+              "target": [
+                "details:nth-child(2) > summary > span[aria-hidden=\"true\"]"
+              ]
+            },
+            {
+              "target": [
+                "details:nth-child(5) > summary > span[aria-hidden=\"true\"]"
+              ]
+            },
+            {
+              "target": [
+                "details[data-active=\"true\"] > summary > span[aria-hidden=\"true\"]"
+              ]
+            },
+            {
+              "target": [
+                ".breadcrumb"
+              ]
+            },
+            {
+              "target": [
+                ".breadcrumb > a[href=\"index.html\"]"
+              ]
+            },
+            {
+              "target": [
+                "h1"
+              ]
+            },
+            {
+              "target": [
+                ".container > p"
+              ]
+            }
+          ]
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "page": "archivio-lettere.html",
+      "width": 1280,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": [
+            {
+              "target": [
+                "small"
+              ]
+            },
+            {
+              "target": [
+                "details:nth-child(2) > summary > span[aria-hidden=\"true\"]"
+              ]
+            },
+            {
+              "target": [
+                "details:nth-child(5) > summary > span[aria-hidden=\"true\"]"
+              ]
+            },
+            {
+              "target": [
+                "details[data-active=\"true\"] > summary > span[aria-hidden=\"true\"]"
+              ]
+            },
+            {
+              "target": [
+                ".breadcrumb"
+              ]
+            },
+            {
+              "target": [
+                ".breadcrumb > a[href=\"index.html\"]"
+              ]
+            },
+            {
+              "target": [
+                "h1"
+              ]
+            },
+            {
+              "target": [
+                ".container > p"
+              ]
+            }
+          ]
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "page": "collegamenti.html",
+      "width": 1280,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": [
+            {
+              "target": [
+                "small"
+              ]
+            },
+            {
+              "target": [
+                "details:nth-child(2) > summary > span[aria-hidden=\"true\"]"
+              ]
+            },
+            {
+              "target": [
+                "details:nth-child(5) > summary > span[aria-hidden=\"true\"]"
+              ]
+            },
+            {
+              "target": [
+                "details[data-active=\"true\"] > summary > span[aria-hidden=\"true\"]"
+              ]
+            },
+            {
+              "target": [
+                ".breadcrumb"
+              ]
+            },
+            {
+              "target": [
+                ".breadcrumb > a[href=\"index.html\"]"
+              ]
+            },
+            {
+              "target": [
+                "h1"
+              ]
+            },
+            {
+              "target": [
+                ".page-head > .container > p"
+              ]
+            }
+          ]
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "page": "fonti-istituzionali.html",
+      "width": 1280,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": [
+            {
+              "target": [
+                "small"
+              ]
+            },
+            {
+              "target": [
+                "details:nth-child(2) > summary > span[aria-hidden=\"true\"]"
+              ]
+            },
+            {
+              "target": [
+                "details:nth-child(5) > summary > span[aria-hidden=\"true\"]"
+              ]
+            },
+            {
+              "target": [
+                "details[data-active=\"true\"] > summary > span[aria-hidden=\"true\"]"
+              ]
+            },
+            {
+              "target": [
+                ".breadcrumb"
+              ]
+            },
+            {
+              "target": [
+                ".breadcrumb > a[href=\"index.html\"]"
+              ]
+            },
+            {
+              "target": [
+                "h1"
+              ]
+            },
+            {
+              "target": [
+                ".page-head > .container > p"
+              ]
+            }
+          ]
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "page": "contatti.html",
+      "width": 1280,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": [
+            {
+              "target": [
+                "small"
+              ]
+            },
+            {
+              "target": [
+                "details:nth-child(2) > summary > span[aria-hidden=\"true\"]"
+              ]
+            },
+            {
+              "target": [
+                "details:nth-child(5) > summary > span[aria-hidden=\"true\"]"
+              ]
+            },
+            {
+              "target": [
+                "details:nth-child(7) > summary > span[aria-hidden=\"true\"]"
+              ]
+            },
+            {
+              "target": [
+                ".breadcrumb"
+              ]
+            },
+            {
+              "target": [
+                ".breadcrumb > a[href=\"index.html\"]"
+              ]
+            },
+            {
+              "target": [
+                "h1"
+              ]
+            },
+            {
+              "target": [
+                ".container > p"
+              ]
+            }
+          ]
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "page": "index.html",
+      "width": 390,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": [
+            {
+              "target": [
+                ".toggle"
+              ]
+            },
+            {
+              "target": [
+                ".btn-elite-quiet > span[aria-hidden=\"true\"]"
+              ]
+            },
+            {
+              "target": [
+                ".elite-slide-kicker"
+              ]
+            },
+            {
+              "target": [
+                "#slide-caption"
+              ]
+            },
+            {
+              "target": [
+                ".elite-gallery-link"
+              ]
+            },
+            {
+              "target": [
+                ".prog2027-home-link > span[aria-hidden=\"true\"]"
+              ]
+            },
+            {
+              "target": [
+                ".editorial-membership-btn > span[aria-hidden=\"true\"]"
+              ]
+            }
+          ]
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "page": "missione.html",
+      "width": 390,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": [
+            {
+              "target": [
+                ".toggle"
+              ]
+            },
+            {
+              "target": [
+                ".breadcrumb"
+              ]
+            },
+            {
+              "target": [
+                ".breadcrumb > a[href=\"index.html\"]"
+              ]
+            },
+            {
+              "target": [
+                "h1"
+              ]
+            },
+            {
+              "target": [
+                ".container > p"
+              ]
+            }
+          ]
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "page": "organi.html",
+      "width": 390,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": [
+            {
+              "target": [
+                ".toggle"
+              ]
+            },
+            {
+              "target": [
+                ".breadcrumb"
+              ]
+            },
+            {
+              "target": [
+                ".breadcrumb > a[href=\"index.html\"]"
+              ]
+            },
+            {
+              "target": [
+                "h1"
+              ]
+            },
+            {
+              "target": [
+                ".page-head > .container > p"
+              ]
+            }
+          ]
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "page": "consiglio-generale.html",
+      "width": 390,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": [
+            {
+              "target": [
+                ".toggle"
+              ]
+            },
+            {
+              "target": [
+                ".breadcrumb"
+              ]
+            },
+            {
+              "target": [
+                ".breadcrumb > a[href=\"index.html\"]"
+              ]
+            },
+            {
+              "target": [
+                "h1"
+              ]
+            },
+            {
+              "target": [
+                ".page-head > .container > p"
+              ]
+            }
+          ]
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "page": "tesseramento.html",
+      "width": 390,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": [
+            {
+              "target": [
+                ".toggle"
+              ]
+            },
+            {
+              "target": [
+                ".breadcrumb"
+              ]
+            },
+            {
+              "target": [
+                ".breadcrumb > a[href=\"index.html\"]"
+              ]
+            },
+            {
+              "target": [
+                "h1"
+              ]
+            },
+            {
+              "target": [
+                ".container > p"
+              ]
+            }
+          ]
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "page": "rete-udc.html",
+      "width": 390,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": [
+            {
+              "target": [
+                ".toggle"
+              ]
+            },
+            {
+              "target": [
+                ".breadcrumb"
+              ]
+            },
+            {
+              "target": [
+                ".breadcrumb > a[href=\"index.html\"]"
+              ]
+            },
+            {
+              "target": [
+                "h1"
+              ]
+            },
+            {
+              "target": [
+                ".container > p"
+              ]
+            },
+            {
+              "target": [
+                ".floating-home > span[aria-hidden=\"true\"]"
+              ]
+            }
+          ]
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "page": "programma.html",
+      "width": 390,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": [
+            {
+              "target": [
+                ".toggle"
+              ]
+            },
+            {
+              "target": [
+                ".breadcrumb"
+              ]
+            },
+            {
+              "target": [
+                ".breadcrumb > a[href=\"index.html\"]"
+              ]
+            },
+            {
+              "target": [
+                "h1"
+              ]
+            },
+            {
+              "target": [
+                ".page-head > .container > p"
+              ]
+            },
+            {
+              "target": [
+                ".prog2027-primary > span[aria-hidden=\"true\"]"
+              ]
+            }
+          ]
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "page": "notizie.html",
+      "width": 390,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": [
+            {
+              "target": [
+                ".toggle"
+              ]
+            },
+            {
+              "target": [
+                ".breadcrumb"
+              ]
+            },
+            {
+              "target": [
+                ".breadcrumb > a[href=\"index.html\"]"
+              ]
+            },
+            {
+              "target": [
+                "h1"
+              ]
+            },
+            {
+              "target": [
+                ".container > p"
+              ]
+            },
+            {
+              "target": [
+                "article[aria-hidden=\"false\"] > .udc-news-card-head > .udc-news-label"
+              ]
+            },
+            {
+              "target": [
+                "article[aria-hidden=\"false\"] > .udc-news-card-head > .udc-news-date"
+              ]
+            },
+            {
+              "target": [
+                "article[aria-hidden=\"false\"] > .udc-news-card-body > .udc-news-card-overline"
+              ]
+            },
+            {
+              "target": [
+                "article[aria-hidden=\"false\"] > .udc-news-card-body > h3 > a[target=\"_blank\"][rel=\"noopener noreferrer\"]"
+              ]
+            },
+            {
+              "target": [
+                "article[aria-hidden=\"false\"] > .udc-news-card-body > .udc-news-source"
+              ]
+            },
+            {
+              "target": [
+                "article[aria-hidden=\"false\"] > .udc-news-read[target=\"_blank\"][rel=\"noopener noreferrer\"]"
+              ]
+            },
+            {
+              "target": [
+                "article[aria-hidden=\"false\"] > .udc-news-tab-note"
+              ]
+            },
+            {
+              "target": [
+                ".floating-home > span[aria-hidden=\"true\"]"
+              ]
+            }
+          ]
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "page": "eventi.html",
+      "width": 390,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": [
+            {
+              "target": [
+                ".toggle"
+              ]
+            },
+            {
+              "target": [
+                ".breadcrumb"
+              ]
+            },
+            {
+              "target": [
+                ".breadcrumb > a[href=\"index.html\"]"
+              ]
+            },
+            {
+              "target": [
+                "h1"
+              ]
+            },
+            {
+              "target": [
+                ".container > p"
+              ]
+            }
+          ]
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "page": "comunicati.html",
+      "width": 390,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": [
+            {
+              "target": [
+                ".toggle"
+              ]
+            },
+            {
+              "target": [
+                ".breadcrumb"
+              ]
+            },
+            {
+              "target": [
+                ".breadcrumb > a[href=\"index.html\"]"
+              ]
+            },
+            {
+              "target": [
+                "h1"
+              ]
+            },
+            {
+              "target": [
+                ".container > p"
+              ]
+            },
+            {
+              "target": [
+                ".press-search-premium > .kicker"
+              ]
+            },
+            {
+              "target": [
+                "#press-search-title"
+              ]
+            },
+            {
+              "target": [
+                ".press-search-premium > p"
+              ]
+            },
+            {
+              "target": [
+                "label[for=\"press-query\"]"
+              ]
+            },
+            {
+              "target": [
+                "label[for=\"press-field\"]"
+              ]
+            },
+            {
+              "target": [
+                "label[for=\"press-from\"]"
+              ]
+            },
+            {
+              "target": [
+                "label[for=\"press-to\"]"
+              ]
+            },
+            {
+              "target": [
+                "#press-search-reset"
+              ]
+            },
+            {
+              "target": [
+                ".press-external > div > h3"
+              ]
+            },
+            {
+              "target": [
+                ".press-external > div > p"
+              ]
+            },
+            {
+              "target": [
+                ".press-archive-chevron"
+              ]
+            }
+          ]
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "page": "foto.html",
+      "width": 390,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": [
+            {
+              "target": [
+                ".toggle"
+              ]
+            },
+            {
+              "target": [
+                ".breadcrumb"
+              ]
+            },
+            {
+              "target": [
+                ".breadcrumb > a[href=\"index.html\"]"
+              ]
+            },
+            {
+              "target": [
+                "h1"
+              ]
+            },
+            {
+              "target": [
+                ".page-head > .container > p"
+              ]
+            }
+          ]
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "page": "cultura.html",
+      "width": 390,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": [
+            {
+              "target": [
+                ".toggle"
+              ]
+            },
+            {
+              "target": [
+                ".breadcrumb"
+              ]
+            },
+            {
+              "target": [
+                ".breadcrumb > a[href=\"index.html\"]"
+              ]
+            },
+            {
+              "target": [
+                "h1"
+              ]
+            },
+            {
+              "target": [
+                ".container > p"
+              ]
+            },
+            {
+              "target": [
+                ".radici-chiesa > figcaption > .radici-place-number"
+              ]
+            },
+            {
+              "target": [
+                ".radici-chiesa > figcaption > strong"
+              ]
+            },
+            {
+              "target": [
+                ".radici-chiesa > figcaption > span:nth-child(3)"
+              ]
+            },
+            {
+              "target": [
+                ".radici-biblioteca > figcaption > .radici-place-number"
+              ]
+            },
+            {
+              "target": [
+                ".radici-biblioteca > figcaption > strong"
+              ]
+            },
+            {
+              "target": [
+                ".radici-biblioteca > figcaption > span:nth-child(3)"
+              ]
+            },
+            {
+              "target": [
+                ".radici-link > span[aria-hidden=\"true\"]"
+              ]
+            }
+          ]
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "page": "archivio-comunicati.html",
+      "width": 390,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": [
+            {
+              "target": [
+                ".toggle"
+              ]
+            },
+            {
+              "target": [
+                ".breadcrumb"
+              ]
+            },
+            {
+              "target": [
+                ".breadcrumb > a[href=\"index.html\"]"
+              ]
+            },
+            {
+              "target": [
+                "h1"
+              ]
+            },
+            {
+              "target": [
+                ".container > p"
+              ]
+            }
+          ]
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "page": "archivio-lettere.html",
+      "width": 390,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": [
+            {
+              "target": [
+                ".toggle"
+              ]
+            },
+            {
+              "target": [
+                ".breadcrumb"
+              ]
+            },
+            {
+              "target": [
+                ".breadcrumb > a[href=\"index.html\"]"
+              ]
+            },
+            {
+              "target": [
+                "h1"
+              ]
+            },
+            {
+              "target": [
+                ".container > p"
+              ]
+            }
+          ]
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "page": "collegamenti.html",
+      "width": 390,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": [
+            {
+              "target": [
+                ".toggle"
+              ]
+            },
+            {
+              "target": [
+                ".breadcrumb"
+              ]
+            },
+            {
+              "target": [
+                ".breadcrumb > a[href=\"index.html\"]"
+              ]
+            },
+            {
+              "target": [
+                "h1"
+              ]
+            },
+            {
+              "target": [
+                ".page-head > .container > p"
+              ]
+            }
+          ]
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "page": "fonti-istituzionali.html",
+      "width": 390,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": [
+            {
+              "target": [
+                ".toggle"
+              ]
+            },
+            {
+              "target": [
+                ".breadcrumb"
+              ]
+            },
+            {
+              "target": [
+                ".breadcrumb > a[href=\"index.html\"]"
+              ]
+            },
+            {
+              "target": [
+                "h1"
+              ]
+            },
+            {
+              "target": [
+                ".page-head > .container > p"
+              ]
+            }
+          ]
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "page": "contatti.html",
+      "width": 390,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": [
+            {
+              "target": [
+                ".toggle"
+              ]
+            },
+            {
+              "target": [
+                ".breadcrumb"
+              ]
+            },
+            {
+              "target": [
+                ".breadcrumb > a[href=\"index.html\"]"
+              ]
+            },
+            {
+              "target": [
+                "h1"
+              ]
+            },
+            {
+              "target": [
+                ".container > p"
+              ]
+            }
+          ]
+        }
+      ],
+      "overflow": false
+    }
+  ]
+}

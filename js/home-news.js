@@ -84,11 +84,17 @@ window.UDC_initHomeNews = async function ({ stampa = [], eventi = [] } = {}) {
                 : category === 'Europa e Unione europea'
                   ? 'Europa'
                   : 'Italia';
-    const filterButtons = FILTERS.map(([id, name]) =>
-        '<button class="udc-news-category' +
-        (id === '' ? ' is-active' : '') +
-        '" type="button" data-category="' + id + '" aria-pressed="' +
-        (id === '') + '">' + name + '</button>'
+    const filterButtons = FILTERS.map(
+        ([id, name]) =>
+            '<button class="udc-news-category' +
+            (id === '' ? ' is-active' : '') +
+            '" type="button" data-category="' +
+            id +
+            '" aria-pressed="' +
+            (id === '') +
+            '">' +
+            name +
+            '</button>'
     ).join('');
     root.innerHTML =
         '<div class="udc-news-toolbar">\n    <div class="udc-news-heading"><span ' +
@@ -186,8 +192,9 @@ window.UDC_initHomeNews = async function ({ stampa = [], eventi = [] } = {}) {
         const attr = external ? ' target="_blank" rel="noopener noreferrer"' : '';
         const sourceLabel = isSource
             ? 'Vai alla fonte. Questo è un collegamento, non un nuovo articolo.'
-            : 'Fonte: ' + esc(item.source || 'fonte identificata') +
-                (aggregator ? ' · Collegamento tramite Google News' : ' · Collegamento diretto');
+            : 'Fonte: ' +
+              esc(item.source || 'fonte identificata') +
+              (aggregator ? ' · Collegamento tramite Google News' : ' · Collegamento diretto');
         return (
             `<article class="udc-news-card${isSource ? ' udc-news-card-source' : ''}">
       <div class="udc-news-card-head">` +
@@ -274,18 +281,27 @@ window.UDC_initHomeNews = async function ({ stampa = [], eventi = [] } = {}) {
                 .flatMap((name) => (LINKS[name] || []).map(([title, href]) => ({ title, href })))
                 .filter((item) => safeUrl(item.href, true))
                 .slice(0, 5);
-            const suggestionLinks = suggestions.map((item) => {
-                const attributes = /^https?:/.test(item.href) ? ' target="_blank" rel="noopener noreferrer"' : '';
-                return '<a href="' + esc(safeUrl(item.href, true)) + '"' + attributes +
-                    '>' + esc(item.title) + ' ↗</a>';
-            }).join('');
+            const suggestionLinks = suggestions
+                .map((item) => {
+                    const attributes = /^https?:/.test(item.href)
+                        ? ' target="_blank" rel="noopener noreferrer"'
+                        : '';
+                    return (
+                        '<a href="' +
+                        esc(safeUrl(item.href, true)) +
+                        '"' +
+                        attributes +
+                        '>' +
+                        esc(item.title) +
+                        ' ↗</a>'
+                    );
+                })
+                .join('');
             track.innerHTML =
                 '<div class="udc-news-empty"><h3>Nessun articolo disponibile per questa ' +
                 'area</h3>\n      <p>Non mostriamo collegamenti generici come se fossero ' +
                 'notizie. Puoi consultare direttamente le fonti indicate qui sotto.</p>' +
-                ('\n      <div class="udc-news-empty-links">' +
-                    suggestionLinks +
-                    '</div>') +
+                ('\n      <div class="udc-news-empty-links">' + suggestionLinks + '</div>') +
                 `</div>`;
             counter.textContent = '0 / 0';
             status.textContent =
@@ -296,7 +312,10 @@ window.UDC_initHomeNews = async function ({ stampa = [], eventi = [] } = {}) {
             position = 0;
             showCurrent();
             const countLabel = count === 1 ? 'articolo disponibile' : 'articoli disponibili';
-            status.textContent = count + ' ' + countLabel +
+            status.textContent =
+                count +
+                ' ' +
+                countLabel +
                 ' · ogni articolo conduce alla pubblicazione originale, in una nuova scheda.';
         }
         requestAnimationFrame(sync);

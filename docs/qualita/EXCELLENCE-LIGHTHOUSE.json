@@ -1,0 +1,86 @@
+[
+  {
+    "scenario": "lh-foto-desktop",
+    "scores": {
+      "performance": 0.99,
+      "accessibility": 1,
+      "best-practices": 1,
+      "seo": 1
+    },
+    "LCP_ms": 962.6699000000001,
+    "CLS": 0.0006811978691469514,
+    "TBT_ms": 0,
+    "FCP_ms": 324.6699,
+    "note": "Misure di laboratorio; TBT non \u00e8 INP reale."
+  },
+  {
+    "scenario": "lh-foto-mobile",
+    "scores": {
+      "performance": 0.82,
+      "accessibility": 1,
+      "best-practices": 1,
+      "seo": 1
+    },
+    "LCP_ms": 4952.9322,
+    "CLS": 0,
+    "TBT_ms": 20,
+    "FCP_ms": 1352.9322,
+    "note": "Misure di laboratorio; TBT non \u00e8 INP reale."
+  },
+  {
+    "scenario": "lh-index-desktop",
+    "scores": {
+      "performance": 0.96,
+      "accessibility": 1,
+      "best-practices": 1,
+      "seo": 1
+    },
+    "LCP_ms": 1444.1057000000003,
+    "CLS": 0.0006811978691469514,
+    "TBT_ms": 0,
+    "FCP_ms": 324.1057,
+    "note": "Misure di laboratorio; TBT non \u00e8 INP reale."
+  },
+  {
+    "scenario": "lh-index-mobile",
+    "scores": {
+      "performance": 0.76,
+      "accessibility": 1,
+      "best-practices": 1,
+      "seo": 1
+    },
+    "LCP_ms": 7502.310100000001,
+    "CLS": 0,
+    "TBT_ms": 23,
+    "FCP_ms": 1352.3101,
+    "note": "Misure di laboratorio; TBT non \u00e8 INP reale."
+  },
+  {
+    "scenario": "lh-notizie-desktop",
+    "scores": {
+      "performance": 0.99,
+      "accessibility": 1,
+      "best-practices": 1,
+      "seo": 1
+    },
+    "LCP_ms": 923.0914,
+    "CLS": 0.0006811978691469514,
+    "TBT_ms": 0,
+    "FCP_ms": 323.0914,
+    "note": "Misure di laboratorio; TBT non \u00e8 INP reale."
+  },
+  {
+    "scenario": "lh-notizie-mobile",
+    "scores": {
+      "performance": 0.78,
+      "accessibility": 1,
+      "best-practices": 1,
+      "seo": 1
+    },
+    "LCP_ms": 5852.698799999999,
+    "CLS": 0,
+    "TBT_ms": 26,
+    "FCP_ms": 1352.6988,
+    "note": "Misure di laboratorio; TBT non \u00e8 INP reale."
+  }
+]

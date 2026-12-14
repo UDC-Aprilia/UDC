@@ -5,8 +5,9 @@ import { readFileSync, writeFileSync } from 'node:fs';
 const [origin, output] = process.argv.slice(2);
 assert(origin && output);
 const sitemap = readFileSync('_site/sitemap.xml', 'utf8');
-const pages = [...sitemap.matchAll(/<loc>https:\/\/udc-aprilia\.it(.*?)<\/loc>/g)]
-    .map((match) => match[1] || '/');
+const pages = [...sitemap.matchAll(/<loc>https:\/\/udc-aprilia\.it(.*?)<\/loc>/g)].map(
+    (match) => match[1] || '/'
+);
 assert(pages.length >= 17);
 const sizes = [
     { width: 360, height: 800 },
@@ -21,7 +22,9 @@ for (const [name, engine] of Object.entries({ chromium, firefox, webkit })) {
         for (const viewport of sizes) {
             for (const path of pages) {
                 const context = await browser.newContext({
-                    viewport, reducedMotion: 'reduce', locale: 'it-IT'
+                    viewport,
+                    reducedMotion: 'reduce',
+                    locale: 'it-IT'
                 });
                 const page = await context.newPage();
                 const errors = [];
@@ -50,13 +53,18 @@ for (const [name, engine] of Object.entries({ chromium, firefox, webkit })) {
                         await dialog.locator('#global-query').fill('UDC');
                         await dialog.locator('button[type=submit]').focus();
                         await page.keyboard.press('Enter');
-                        await dialog.locator('#global-results article').first()
+                        await dialog
+                            .locator('#global-results article')
+                            .first()
                             .waitFor({ state: 'visible' });
                         await page.keyboard.press('Escape');
                         await dialog.waitFor({ state: 'hidden' });
-                        assert.equal(await search.evaluate((el) => el === document.activeElement), true);
+                        assert.equal(
+                            await search.evaluate((el) => el === document.activeElement),
+                            true
+                        );
                         const dots = page.locator('.elite-dots button');
-                        if (await dots.count() > 1) {
+                        if ((await dots.count()) > 1) {
                             await dots.nth(1).focus();
                             await page.keyboard.press('Enter');
                             assert.equal(await dots.nth(1).getAttribute('aria-current'), 'true');
@@ -64,7 +72,12 @@ for (const [name, engine] of Object.entries({ chromium, firefox, webkit })) {
                     }
                     assert.deepEqual(errors, []);
                 } catch (error) {
-                    failures.push({ engine: name, width: viewport.width, page: path, error: error.message });
+                    failures.push({
+                        engine: name,
+                        width: viewport.width,
+                        page: path,
+                        error: error.message
+                    });
                 } finally {
                     report.push({ engine: name, width: viewport.width, page: path, errors });
                     await context.close();
