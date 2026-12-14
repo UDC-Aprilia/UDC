@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="robots" content="noindex, nofollow, noarchive">
+    <meta name="theme-color" content="#102b50">
+    <meta name="description" content="Il sito UDC Aprilia è temporaneamente in manutenzione.">
+    <title>Sito in manutenzione | UDC Aprilia</title>
+    <link rel="icon" type="image/png" href="/assets/logo.png">
+    <style>
+        :root { color-scheme: light; --blu: #102b50; --testo: #43536a; --sfondo: #f3f6fa; --bordo: #dce4ee; }
+        * { box-sizing: border-box; }
+        body {
+            margin: 0;
+            min-height: 100vh;
+            min-height: 100svh;
+            display: grid;
+            grid-template-rows: 7px 1fr auto;
+            background: var(--sfondo);
+            color: var(--blu);
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+            line-height: 1.65;
+        }
+        .fascia { background: var(--blu); }
+        main { display: grid; place-items: center; padding: 32px 18px; }
+        .avviso {
+            width: min(100%, 660px);
+            padding: clamp(24px, 6vw, 56px);
+            text-align: center;
+            background: white;
+            border: 1px solid var(--bordo);
+            border-radius: 12px;
+            box-shadow: 0 12px 40px rgb(16 43 80 / 7%);
+        }
+        .logo { display: block; width: 100px; height: 100px; object-fit: contain; margin: 0 auto 20px; }
+        .ente { margin: 0; font-size: 1.05rem; font-weight: 750; letter-spacing: .12em; }
+        .sottotitolo { margin: 4px 0 28px; color: var(--testo); font-size: .95rem; }
+        .separatore { width: 56px; height: 3px; margin: 0 auto 28px; background: var(--blu); border: 0; }
+        h1 { margin: 0 0 18px; font-family: Georgia, "Times New Roman", serif; font-size: clamp(1.9rem, 5vw, 3rem); line-height: 1.15; }
+        .messaggio { margin: 0 auto 16px; max-width: 46ch; color: var(--testo); font-size: 1.05rem; }
+        .ringraziamento { margin: 24px 0 0; font-weight: 600; }
+        footer { padding: 16px 20px 24px; text-align: center; color: var(--testo); font-size: .85rem; }
+    </style>
+</head>
+<body>
+    <div class="fascia" aria-hidden="true"></div>
+    <main>
+        <section class="avviso" aria-labelledby="titolo">
+            <img class="logo" src="/assets/logo.png" alt="Logo UDC" width="100" height="100">
+            <p class="ente">UDC APRILIA</p>
+            <p class="sottotitolo">Coordinamento comunale</p>
+            <hr class="separatore">
+            <h1 id="titolo">Sito temporaneamente in manutenzione</h1>
+            <p class="messaggio">Il sito istituzionale è momentaneamente non disponibile per interventi di aggiornamento e manutenzione tecnica.</p>
+            <p class="messaggio">La consultazione sarà ripristinata al termine delle operazioni.</p>
+            <p class="ringraziamento">Grazie per la comprensione.</p>
+        </section>
+    </main>
+    <footer>UDC Aprilia · udc-aprilia.it</footer>
+</body>
+</html>

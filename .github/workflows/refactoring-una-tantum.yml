@@ -1,0 +1,78 @@
+name: Migrazione conservativa (ramo di verifica)
+on:
+  push:
+    branches: [refactoring-2026-12-14]
+    paths:
+      - '.github/workflows/refactoring-una-tantum.yml'
+      - 'scripts/refactoring-migration.py'
+      - 'scripts/refactoring-migration.cjs'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: refactoring-una-tantum
+  cancel-in-progress: false
+jobs:
+  migrazione:
+    if: github.ref == 'refs/heads/refactoring-2026-12-14'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: refactoring-2026-12-14
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Dipendenze per il solo collaudo
+        run: |
+          python -m pip install pytest==8.3.5 beautifulsoup4==4.13.4
+          npm install --no-save --no-package-lock --ignore-scripts typescript@5.8.3 postcss@8.5.6 playwright@1.56.1
+      - name: Riproduci la riorganizzazione del codice
+        run: python scripts/refactoring-migration.py
+      - name: Verifica cataloghi, sintassi e test
+        run: |
+          python -m pytest -q
+          node scripts/check-site.mjs
+          node scripts/test-utilita.mjs
+          python scripts/aggiorna_layout.py --check
+          python scripts/crea_copia_locale.py --check
+          python scripts/versiona_risorse.py --check
+          git diff --exit-code -- data assets documenti lettere pubblicazioni sorgenti_non_pubblicati
+      - name: Verifica entrambe le modalita di pubblicazione
+        run: |
+          test -f manutenzione.attiva
+          python scripts/prepara_sito_pubblico.py
+          test -f _site/index.html
+          test -f _site/404.html
+          test ! -d _site/data
+          test ! -d _site/documenti
+          test ! -d _site/lettere
+          mv manutenzione.attiva "$RUNNER_TEMP/udc-manutenzione.attiva"
+          trap 'mv "$RUNNER_TEMP/udc-manutenzione.attiva" manutenzione.attiva' EXIT
+          python scripts/prepara_sito_pubblico.py
+          test -f _site/index.html
+          test -f _site/data/lettere.json
+          test -f _site/js/pagine.js
+          test ! -d _site/sorgenti_non_pubblicati
+          rm -rf _site
+      - name: Collaudo browser
+        run: |
+          npx playwright install --with-deps chromium
+          python -m http.server 8000 --bind 127.0.0.1 &
+          server=$!
+          trap 'kill "$server"' EXIT
+          for i in $(seq 1 20); do curl -fsS http://127.0.0.1:8000/index.html >/dev/null && break; sleep 1; done
+          node scripts/browser-check.mjs
+      - name: Commit del risultato sul solo ramo di verifica
+        run: |
+          test "$(git branch --show-current)" = "refactoring-2026-12-14"
+          git add -- .editorconfig .gitignore LEGGIMI-REFACTORING.md '*.html' css js modelli scripts tests docs manutenzione
+          git diff --cached --exit-code -- data assets documenti lettere pubblicazioni sorgenti_non_pubblicati manutenzione.attiva
+          git config user.name "UDC refactoring"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Riorganizza codice UDC e verifica cataloghi e manutenzione"
+          git push origin HEAD:refs/heads/refactoring-2026-12-14
