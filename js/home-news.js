@@ -84,6 +84,12 @@ window.UDC_initHomeNews = async function ({ stampa = [], eventi = [] } = {}) {
                 : category === 'Europa e Unione europea'
                   ? 'Europa'
                   : 'Italia';
+    const filterButtons = FILTERS.map(([id, name]) =>
+        '<button class="udc-news-category' +
+        (id === '' ? ' is-active' : '') +
+        '" type="button" data-category="' + id + '" aria-pressed="' +
+        (id === '') + '">' + name + '</button>'
+    ).join('');
     root.innerHTML =
         '<div class="udc-news-toolbar">\n    <div class="udc-news-heading"><span ' +
         'class="udc-news-eyebrow">OSSERVATORIO · FONTI VERIFICABILI</span>' +
@@ -97,7 +103,7 @@ window.UDC_initHomeNews = async function ({ stampa = [], eventi = [] } = {}) {
             'successiva" title="Notizia successiva">›</button>') +
         ('</div></div>\n    <div class="udc-news-filters" role="group" ' +
             'aria-label="Seleziona l\'area delle notizie">\n      ' +
-            `${FILTERS.map(([id, name]) => `<button class="udc-news-category${id === '' ? ' is-active' : ''}" type="button" data-category="${id}" aria-pressed="${id === ''}">${name}</button>`).join('')}` +
+            filterButtons +
             '\n    </div>') +
         ('\n    <div class="udc-news-display"><div id="udc-news-track" ' +
             'class="udc-news-track" role="region" aria-roledescription="carosello" ' +
@@ -178,6 +184,10 @@ window.UDC_initHomeNews = async function ({ stampa = [], eventi = [] } = {}) {
             item.linkKind === 'aggregatore' || /^https:\/\/news\.google\.com\//i.test(href);
         const external = /^https?:/.test(href);
         const attr = external ? ' target="_blank" rel="noopener noreferrer"' : '';
+        const sourceLabel = isSource
+            ? 'Vai alla fonte. Questo è un collegamento, non un nuovo articolo.'
+            : 'Fonte: ' + esc(item.source || 'fonte identificata') +
+                (aggregator ? ' · Collegamento tramite Google News' : ' · Collegamento diretto');
         return (
             `<article class="udc-news-card${isSource ? ' udc-news-card-source' : ''}">
       <div class="udc-news-card-head">` +
@@ -197,7 +207,7 @@ window.UDC_initHomeNews = async function ({ stampa = [], eventi = [] } = {}) {
                 '>' +
                 `${esc(item.title)}` +
                 '</a></h3>\n      <p class="udc-news-source">' +
-                `${isSource ? 'Vai alla fonte. Questo è un collegamento, non un nuovo articolo.' : 'Fonte: ' + esc(item.source || 'fonte identificata') + (aggregator ? ' · Collegamento tramite Google News' : ' · Collegamento diretto')}` +
+                sourceLabel +
                 '</p>') +
             ('</div>\n      <a class="udc-news-read" href="' +
                 `${esc(href)}` +
@@ -264,12 +274,17 @@ window.UDC_initHomeNews = async function ({ stampa = [], eventi = [] } = {}) {
                 .flatMap((name) => (LINKS[name] || []).map(([title, href]) => ({ title, href })))
                 .filter((item) => safeUrl(item.href, true))
                 .slice(0, 5);
+            const suggestionLinks = suggestions.map((item) => {
+                const attributes = /^https?:/.test(item.href) ? ' target="_blank" rel="noopener noreferrer"' : '';
+                return '<a href="' + esc(safeUrl(item.href, true)) + '"' + attributes +
+                    '>' + esc(item.title) + ' ↗</a>';
+            }).join('');
             track.innerHTML =
                 '<div class="udc-news-empty"><h3>Nessun articolo disponibile per questa ' +
                 'area</h3>\n      <p>Non mostriamo collegamenti generici come se fossero ' +
                 'notizie. Puoi consultare direttamente le fonti indicate qui sotto.</p>' +
                 ('\n      <div class="udc-news-empty-links">' +
-                    `${suggestions.map((item) => `<a href="${esc(safeUrl(item.href, true))}"${/^https?:/.test(item.href) ? ' target="_blank" rel="noopener noreferrer"' : ''}>${esc(item.title)} ↗</a>`).join('')}` +
+                    suggestionLinks +
                     '</div>') +
                 `</div>`;
             counter.textContent = '0 / 0';
@@ -280,7 +295,9 @@ window.UDC_initHomeNews = async function ({ stampa = [], eventi = [] } = {}) {
             track.innerHTML = visible.map(card).join('');
             position = 0;
             showCurrent();
-            status.textContent = `${count} ${count === 1 ? 'articolo disponibile' : 'articoli disponibili'} · ogni articolo conduce alla pubblicazione originale, in una nuova scheda.`;
+            const countLabel = count === 1 ? 'articolo disponibile' : 'articoli disponibili';
+            status.textContent = count + ' ' + countLabel +
+                ' · ogni articolo conduce alla pubblicazione originale, in una nuova scheda.';
         }
         requestAnimationFrame(sync);
     }

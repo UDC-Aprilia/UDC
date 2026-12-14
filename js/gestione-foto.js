@@ -11,7 +11,8 @@
     };
     const validName = (s) => /^[a-zA-Z0-9_.-]+$/.test(s) && !s.startsWith('.');
     const api = (path) =>
-        `https://api.github.com/repos/${encodeURIComponent(session.owner)}/${encodeURIComponent(session.repo)}/contents/${path}`;
+        'https://api.github.com/repos/' +
+        `${encodeURIComponent(session.owner)}/${encodeURIComponent(session.repo)}/contents/${path}`;
     const { encodeBase64, jsonBase64 } = window.UDCUtils;
 
     async function request(url, method = 'GET', data = null) {

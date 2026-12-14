@@ -34,7 +34,7 @@ window.UDCBuildPages = function (dependencies) {
         territorial
     } = dependencies;
     return {
-        fonti: `${heading('Fonti istituzionali e trasparenza', 'Centro di documentazione civica: collegamenti al Comune di Aprilia.')}${civicSection}`,
+        fonti: heading('Fonti istituzionali e trasparenza', 'Centro di documentazione civica: collegamenti al Comune di Aprilia.') + civicSection,
         home:
             '<section class="elite-hero editorial-hero" aria-labelledby="homepage-title">' +
             '<div class="container elite-hero-grid">' +
@@ -63,7 +63,7 @@ window.UDCBuildPages = function (dependencies) {
             `<strong id="slide-caption">${escape(fotoHome[0]?.titolo || 'Il coordinamento sul territorio')}</strong>` +
             ('<a class="elite-gallery-link" href="foto.html">Guarda tutte le fotografie ' +
                 '→</a></div><div class="elite-slide-controls">') +
-            ('<div class="elite-dots" aria-label="Seleziona fotografia">' +
+            ('<div class="elite-dots" role="group" aria-label="Seleziona fotografia">' +
                 `${homeDots}` +
                 '</div><button class="elite-playpause" type="button" aria-label="Metti in ' +
                 'pausa la dissolvenza" title="Metti in pausa la dissolvenza">Ⅱ</button>') +
@@ -153,7 +153,7 @@ window.UDCBuildPages = function (dependencies) {
                 'Informazioni e modulistica <span aria-hidden="true">→</span>') +
             `</a></div></section>`,
         rete:
-            `${heading('Attività UDC', 'Iniziative, appuntamenti e documenti: un percorso distinto dalla rassegna stampa.')}` +
+            heading('Attività UDC', 'Iniziative, appuntamenti e documenti: un percorso distinto dalla rassegna stampa.') +
             '\n    <section class="section section-white elite-editorial">' +
             ('<div class="container"><div class="elite-editorial-intro"><span ' +
                 'class="kicker">ATTIVITÀ DOCUMENTATE</span>') +
@@ -188,7 +188,7 @@ window.UDCBuildPages = function (dependencies) {
                 'href="comunicati.html#archivio-stampa">Vai alla Rassegna stampa →</a>') +
             `</div></div></section>`,
         notizie:
-            `${heading('Osservatorio notizie', 'Articoli da fonti identificate, consultabili per territorio e tema.')}` +
+            heading('Osservatorio notizie', 'Articoli da fonti identificate, consultabili per territorio e tema.') +
             '<section class="section section-white editorial-news page-news-archive">' +
             ('<div class="container"><div class="archive-intro"><span class="kicker">' +
                 'Aprilia · Lazio · Italia · Europa · UDC</span>') +
@@ -204,7 +204,7 @@ window.UDCBuildPages = function (dependencies) {
                 '→</a><a class="text-link" href="eventi.html">Eventi e iniziative →</a>') +
             `</div></div></section>`,
         cultura:
-            `${heading('Cultura e libri', 'Libri, storia e riflessioni per conoscere Aprilia e la società che cambia.')}` +
+            heading('Cultura e libri', 'Libri, storia e riflessioni per conoscere Aprilia e la società che cambia.') +
             '\n<section class="radici-section" aria-labelledby="radici-title">' +
             ('<div class="container"><div class="radici-heading"><div ' +
                 'class="radici-eyebrow"><span class="radici-rule" aria-hidden="true">') +
@@ -254,7 +254,7 @@ window.UDCBuildPages = function (dependencies) {
                 'radici ↑</a></div>') +
             `</div></section>`,
         missione:
-            `${heading('Chi siamo', 'Identità e organizzazione del coordinamento comunale UDC Aprilia.')}<section class="section section-white elite-editorial">` +
+            heading('Chi siamo', 'Identità e organizzazione del coordinamento comunale UDC Aprilia.') + `<section class="section section-white elite-editorial">` +
             ('<div class="container"><div class="elite-editorial-intro"><span ' +
                 'class="kicker">IDENTITÀ ISTITUZIONALE</span>') +
             ('<h2>Il coordinamento UDC Aprilia</h2><p>Il coordinamento comunale è il ' +
@@ -291,7 +291,7 @@ window.UDCBuildPages = function (dependencies) {
                 '</div></div></section>'),
         programma: program
             ? programPublished()
-            : `${heading('Programma amministrativo 2027–2032', 'Elezioni amministrative 2027 · informazioni sul percorso di elaborazione e approvazione.')}` +
+            : heading('Programma amministrativo 2027–2032', 'Elezioni amministrative 2027 · informazioni sul percorso di elaborazione e approvazione.') +
               '<section class="prog2027-hero" aria-labelledby="prog2027-title">' +
               ('<div class="container prog2027-grid"><div><span class="prog2027-kicker">UDC ' +
                   'APRILIA · AMMINISTRATIVE 2027</span>') +
@@ -345,7 +345,7 @@ window.UDCBuildPages = function (dependencies) {
                   'dalla normativa applicabile.</div>') +
               `</div></section>`,
         organi:
-            `${heading('Organi e consiglio direttivo', 'Composizione del coordinamento comunale e incarichi.')}<section class="section section-white">` +
+            heading('Organi e consiglio direttivo', 'Composizione del coordinamento comunale e incarichi.') + `<section class="section section-white">` +
             ('<div class="container"><span class="kicker">Responsabili</span><h2>Il ' +
                 'coordinamento</h2>' +
                 `${people(leadership)}` +
@@ -359,7 +359,7 @@ window.UDCBuildPages = function (dependencies) {
                 '</div>') +
             `</section>`,
         consiglio:
-            `${heading('Consiglio generale', 'I componenti e le rispettive responsabilità, con fotografia individuale in cornice rotonda.')}` +
+            heading('Consiglio generale', 'I componenti e le rispettive responsabilità, con fotografia individuale in cornice rotonda.') +
             '<section class="section section-white">' +
             ('<div class="container"><span class="kicker">Organizzazione del ' +
                 'coordinamento</span><h2>Coordinatore e vicecoordinatrici</h2>') +
@@ -385,7 +385,7 @@ window.UDCBuildPages = function (dependencies) {
                 '</div>') +
             `</div></section>`,
         eventi:
-            `${heading('Eventi e appuntamenti', 'Incontri, manifestazioni e iniziative del coordinamento e del partito.')}<section class="section section-white">` +
+            heading('Eventi e appuntamenti', 'Incontri, manifestazioni e iniziative del coordinamento e del partito.') + `<section class="section section-white">` +
             ('<div class="container">' +
                 `${archiveControls(d.eventi)}` +
                 '</div></section>' +
@@ -400,7 +400,7 @@ window.UDCBuildPages = function (dependencies) {
                 }` +
                 ' '),
         comunicati:
-            `${heading('Rassegna stampa', 'Fonti giornalistiche, archivio documentale e ricerca estesa.')}<section class="section section-white">` +
+            heading('Rassegna stampa', 'Fonti giornalistiche, archivio documentale e ricerca estesa.') + `<section class="section section-white">` +
             ('<div class="container"><div class="note">Le notizie appartengono alle ' +
                 'rispettive testate: sono indicati titolo, data, fonte e collegamento ' +
                 'originale. Le segnalazioni automatiche richiedono verifica presso ' +
@@ -472,7 +472,7 @@ window.UDCBuildPages = function (dependencies) {
                 'corrisponde ai filtri. Puoi estendere la ricerca alla stampa online.</p>') +
             `</div></details></section></div></section>`,
         lettere:
-            `${heading('Lettere e comunicazioni istituzionali', 'Lettere inviate, consegne PEC, protocolli, risposte ed esiti documentati, distinti per anno.')}` +
+            heading('Lettere e comunicazioni istituzionali', 'Lettere inviate, consegne PEC, protocolli, risposte ed esiti documentati, distinti per anno.') +
             '<section class="section section-white">' +
             ('<div class="container"><div class="note">Archivio pubblico delle iniziative ' +
                 'del Coordinamento comunale UDC Aprilia: lettere inviate, stato PEC, ' +
@@ -505,7 +505,7 @@ window.UDCBuildPages = function (dependencies) {
                 '</div>') +
             `</section>`,
         galleria:
-            `${heading('Galleria fotografica', 'Immagini degli appuntamenti e delle attività del partito.')}<section class="section section-white">` +
+            heading('Galleria fotografica', 'Immagini degli appuntamenti e delle attività del partito.') + `<section class="section section-white">` +
             ('<div class="container"><span class="kicker">Archivio fotografico</span><h2>' +
                 'Momenti e incontri</h2>') +
             ('<p class="section-lead">Consulta le fotografie per anno e mese. Le immagini ' +
@@ -531,7 +531,7 @@ window.UDCBuildPages = function (dependencies) {
                 'type="button" aria-label="Chiudi">×</button>') +
             `<img src="" alt=""></dialog>`,
         collegamenti:
-            `${heading('Collegamenti UDC', 'Una rete organizzata per il livello nazionale, regionale, provinciale e comunale.')}` +
+            heading('Collegamenti UDC', 'Una rete organizzata per il livello nazionale, regionale, provinciale e comunale.') +
             '<section class="section section-white">' +
             ('<div class="container"><span class="kicker">Rete del partito</span><h2>I ' +
                 'riferimenti territoriali</h2>') +
@@ -542,7 +542,7 @@ window.UDCBuildPages = function (dependencies) {
                 '</div>') +
             `</section>`,
         contatti:
-            `${heading('Contatti', 'Recapiti e uffici del coordinamento comunale UDC Aprilia.')}<section class="section section-white">` +
+            heading('Contatti', 'Recapiti e uffici del coordinamento comunale UDC Aprilia.') + `<section class="section section-white">` +
             ('<div class="container"><div class="contact-intro"><span class="kicker">' +
                 'Contatti istituzionali</span>') +
             ('<h2>Come contattare UDC Aprilia</h2><p>Per facilitare la comunicazione, ' +
@@ -574,7 +574,7 @@ window.UDCBuildPages = function (dependencies) {
                 'noreferrer">sito UDC Italia ↗</a>.</p>') +
             `</div></div></section>`,
         tesseramento:
-            `${heading('Tesseramento', 'Informazioni per conoscere le modalità di adesione all’UDC Aprilia.')}<section class="section section-white">` +
+            heading('Tesseramento', 'Informazioni per conoscere le modalità di adesione all’UDC Aprilia.') + `<section class="section section-white">` +
             ('<div class="container membership-wrap"><div class="membership-intro"><span ' +
                 'class="kicker">Partecipazione e responsabilità</span>') +
             ('<h2>La partecipazione comincia da una scelta consapevole.</h2><p ' +
@@ -646,7 +646,7 @@ window.UDCBuildPages = function (dependencies) {
                 'consegna →</a>') +
             `</div></div></section>`,
         privacy:
-            `${heading('Privacy e protezione dei dati', 'Informativa sul sito e sulle comunicazioni istituzionali.')}<section class="section section-white">` +
+            heading('Privacy e protezione dei dati', 'Informativa sul sito e sulle comunicazioni istituzionali.') + `<section class="section section-white">` +
             ('<div class="container prose privacy-prose"><p class="section-lead"><strong>' +
                 'Informativa ai sensi degli articoli 12 e 13 del Regolamento (UE) ' +
                 '2016/679.</strong> Aggiornamento: 23 novembre 2026.</p>') +

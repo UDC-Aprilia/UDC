@@ -90,7 +90,8 @@ window.UDC_initReteUdc = async function () {
             return (
                 `<section class="rete-person" id="${esc(topic.id)}" aria-labelledby="rete-${esc(topic.id)}-title">` +
                 `
-      <div class="rete-person-head"><span class="kicker">${esc(topic.role)}</span><h2 id="rete-${esc(topic.id)}-title">${esc(topic.name)}</h2>` +
+      <div class="rete-person-head"><span class="kicker">${esc(topic.role)}</span>` +
+                `<h2 id="rete-${esc(topic.id)}-title">${esc(topic.name)}</h2>` +
                 ('<p>' +
                     `${esc(topic.what)}` +
                     '</p></div>\n      <div class="rete-person-news">' +
@@ -99,9 +100,12 @@ window.UDC_initReteUdc = async function () {
                             ? found
                                   .map(
                                       (x) =>
-                                          `<article class="rete-article"><time datetime="${esc(x.date)}">${esc(formatDate(x.date))}</time>` +
-                                          `<h3><a href="${esc(safeUrl(x.href))}" target="_blank" rel="noopener noreferrer">${esc(x.title)} <span aria-hidden="true">↗</span>` +
-                                          `</a></h3><p>${esc(x.source)}${x.kind === 'aggregatore' ? ' · tramite Google News' : ''}</p>` +
+                                          `<article class="rete-article"><time datetime="${esc(x.date)}">` +
+                                          `${esc(formatDate(x.date))}</time>` +
+                                          `<h3><a href="${esc(safeUrl(x.href))}" target="_blank" rel="noopener noreferrer">` +
+                                          `${esc(x.title)} <span aria-hidden="true">↗</span>` +
+                                          `</a></h3><p>${esc(x.source)}` +
+                                          `${x.kind === 'aggregatore' ? ' · tramite Google News' : ''}</p>` +
                                           `</article>`
                                   )
                                   .join('')
