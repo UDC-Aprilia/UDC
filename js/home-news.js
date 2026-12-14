@@ -1,4 +1,3 @@
-/** Carosello: Tutte mescola le aree; ogni filtro mostra esclusivamente la sua categoria. */
 window.UDC_initHomeNews = async function ({ stampa = [], eventi = [] } = {}) {
     const root = document.getElementById('udc-news-widget');
     if (!root)
@@ -37,20 +36,35 @@ window.UDC_initHomeNews = async function ({ stampa = [], eventi = [] } = {}) {
     const areaOf = category => category.startsWith('UDC ') ? 'UDC' :
         category === 'Città di Aprilia' ? 'Aprilia' : category === 'Regione Lazio' ? 'Lazio' :
             category === 'Europa e Unione europea' ? 'Europa' : 'Italia';
-    root.innerHTML = `<div class="udc-news-toolbar">
-    <div class="udc-news-heading"><span class="udc-news-eyebrow">OSSERVATORIO · FONTI VERIFICABILI</span><p>Le notizie, senza rumore.</p></div>
-    <div class="udc-news-buttons" role="group" aria-label="Controlli notizie">
-      <button id="udc-news-prev" type="button" aria-label="Notizia precedente" title="Notizia precedente">‹</button>
-      <button id="udc-news-play" type="button" aria-label="Metti in pausa" title="Metti in pausa">Ⅱ</button>
-      <button id="udc-news-next" type="button" aria-label="Notizia successiva" title="Notizia successiva">›</button></div></div>
+    root.innerHTML = (
+        `<div class="udc-news-toolbar">
+    <div class="udc-news-heading"><span class="udc-news-eyebrow">OSSERVATORIO · FONTI VERIFICABILI</span>` +
+        `<p>Le notizie, senza rumore.</p></div>
+    <div class="udc-news-buttons" role="group" aria-label="Controlli notizie">` +
+        `
+      <button id="udc-news-prev" type="button" aria-label="Notizia precedente" title="Notizia precedente">‹</button>` +
+        `
+      <button id="udc-news-play" type="button" aria-label="Metti in pausa" title="Metti in pausa">Ⅱ</button>` +
+        `
+      <button id="udc-news-next" type="button" aria-label="Notizia successiva" title="Notizia successiva">›</button>` +
+        `</div></div>
     <div class="udc-news-filters" role="group" aria-label="Seleziona l'area delle notizie">
       ${FILTERS.map(([id, name]) => `<button class="udc-news-category${id === '' ? ' is-active' : ''}" type="button" data-category="${id}" aria-pressed="${id === ''}">${name}</button>`).join('')}
+    </div>` +
+        `
+    <div class="udc-news-display"><div id="udc-news-track" class="udc-news-track" role="region" aria-roledescription="carosello" aria-label="Notizia selezionata" aria-live="off">` +
+        `</div>
+      <div class="udc-news-aside"><span class="udc-news-aside-kicker">INFORMAZIONE TRASPARENTE</span>` +
+        `<h3>Direttamente dalle fonti.</h3><p>Gli articoli esterni si aprono in una nuova scheda. Per tornare qui, chiudi quella scheda oppure seleziona UDC Aprilia in alto. Le notizie esterne non sono comunicati UDC.</p>` +
+        `<a href="https://www.comune.aprilia.lt.it/" target="_blank" rel="noopener noreferrer" class="udc-news-municipality">Portale del Comune di Aprilia <span aria-hidden="true">↗</span>` +
+        `</a><a href="index.html" class="udc-news-municipality udc-news-back">← Torna alla home</a>` +
+        `<div class="udc-news-aside-foot"><span class="udc-news-counter" id="udc-news-counter">—</span>` +
+        `<span>Selezione di notizie e fonti</span></div></div>
     </div>
-    <div class="udc-news-display"><div id="udc-news-track" class="udc-news-track" role="region" aria-roledescription="carosello" aria-label="Notizia selezionata" aria-live="off"></div>
-      <div class="udc-news-aside"><span class="udc-news-aside-kicker">INFORMAZIONE TRASPARENTE</span><h3>Direttamente dalle fonti.</h3><p>Gli articoli esterni si aprono in una nuova scheda. Per tornare qui, chiudi quella scheda oppure seleziona UDC Aprilia in alto. Le notizie esterne non sono comunicati UDC.</p><a href="https://www.comune.aprilia.lt.it/" target="_blank" rel="noopener noreferrer" class="udc-news-municipality">Portale del Comune di Aprilia <span aria-hidden="true">↗</span></a><a href="index.html" class="udc-news-municipality udc-news-back">← Torna alla home</a><div class="udc-news-aside-foot"><span class="udc-news-counter" id="udc-news-counter">—</span><span>Selezione di notizie e fonti</span></div></div>
-    </div>
-    <p id="udc-news-status" class="udc-news-status" role="status">Caricamento notizie…</p>
-    <p id="udc-news-meta" class="udc-news-meta"></p>`;
+    <p id="udc-news-status" class="udc-news-status" role="status">Caricamento notizie…</p>` +
+        `
+    <p id="udc-news-meta" class="udc-news-meta"></p>`
+    );
     const track = root.querySelector('#udc-news-track');
     const status = root.querySelector('#udc-news-status');
     const meta = root.querySelector('#udc-news-meta');
@@ -108,13 +122,20 @@ window.UDC_initHomeNews = async function ({ stampa = [], eventi = [] } = {}) {
         const aggregator = item.linkKind === 'aggregatore' || /^https:\/\/news\.google\.com\//i.test(href);
         const external = /^https?:/.test(href);
         const attr = external ? ' target="_blank" rel="noopener noreferrer"' : '';
-        return `<article class="udc-news-card${isSource ? ' udc-news-card-source' : ''}">
-      <div class="udc-news-card-head"><span class="udc-news-label">${esc(item.category)}</span>
-      <span class="udc-news-date">${isSource ? 'Portale della fonte' : esc(formatDate(item.date))}</span></div>
-      <div class="udc-news-card-body"><span class="udc-news-card-overline">${isSource ? 'COLLEGAMENTO ISTITUZIONALE' : 'NOTIZIA DAL WEB'}</span>
+        return (
+            `<article class="udc-news-card${isSource ? ' udc-news-card-source' : ''}">
+      <div class="udc-news-card-head">` +
+            `<span class="udc-news-label">${esc(item.category)}</span>
+      <span class="udc-news-date">${isSource ? 'Portale della fonte' : esc(formatDate(item.date))}</span>` +
+            `</div>
+      <div class="udc-news-card-body"><span class="udc-news-card-overline">${isSource ? 'COLLEGAMENTO ISTITUZIONALE' : 'NOTIZIA DAL WEB'}</span>` +
+            `
       <h3><a href="${esc(href)}"${attr}>${esc(item.title)}</a></h3>
-      <p class="udc-news-source">${isSource ? 'Vai alla fonte. Questo è un collegamento, non un nuovo articolo.' : 'Fonte: ' + esc(item.source || 'fonte identificata') + (aggregator ? ' · Collegamento tramite Google News' : ' · Collegamento diretto')}</p></div>
-      <a class="udc-news-read" href="${esc(href)}"${attr} aria-label="${isSource ? 'Consulta la fonte originale' : 'Leggi la notizia completa'}${external ? ' (nuova scheda)' : ''}">${isSource ? 'Visita il sito originale' : 'Leggi la notizia completa'} <span aria-hidden="true">↗</span></a>${external ? '<p class="udc-news-tab-note">Si apre in una nuova scheda. Chiudila per tornare all’Osservatorio UDC Aprilia.</p>' : '<a class="udc-news-return" href="index.html">← Torna alla home</a>'}</article>`;
+      <p class="udc-news-source">${isSource ? 'Vai alla fonte. Questo è un collegamento, non un nuovo articolo.' : 'Fonte: ' + esc(item.source || 'fonte identificata') + (aggregator ? ' · Collegamento tramite Google News' : ' · Collegamento diretto')}</p>` +
+            `</div>
+      <a class="udc-news-read" href="${esc(href)}"${attr} aria-label="${isSource ? 'Consulta la fonte originale' : 'Leggi la notizia completa'}${external ? ' (nuova scheda)' : ''}">${isSource ? 'Visita il sito originale' : 'Leggi la notizia completa'} <span aria-hidden="true">↗</span>` +
+            `</a>${external ? '<p class="udc-news-tab-note">Si apre in una nuova scheda. Chiudila per tornare all’Osservatorio UDC Aprilia.</p>' : '<a class="udc-news-return" href="index.html">← Torna alla home</a>'}</article>`
+        );
     }
     function sync() {
         clearInterval(timer);
@@ -156,9 +177,13 @@ window.UDC_initHomeNews = async function ({ stampa = [], eventi = [] } = {}) {
             const areas = selected ? (FILTER_AREAS[selected] || []) : categories;
             const suggestions = areas.flatMap(name => (LINKS[name] || []).map(([title, href]) => ({ title, href })))
                 .filter(item => safeUrl(item.href, true)).slice(0, 5);
-            track.innerHTML = `<div class="udc-news-empty"><h3>Nessun articolo disponibile per questa area</h3>
-      <p>Non mostriamo collegamenti generici come se fossero notizie. Puoi consultare direttamente le fonti indicate qui sotto.</p>
-      <div class="udc-news-empty-links">${suggestions.map(item => `<a href="${esc(safeUrl(item.href, true))}"${/^https?:/.test(item.href) ? ' target="_blank" rel="noopener noreferrer"' : ''}>${esc(item.title)} ↗</a>`).join('')}</div></div>`;
+            track.innerHTML = (
+                `<div class="udc-news-empty"><h3>Nessun articolo disponibile per questa area</h3>
+      <p>Non mostriamo collegamenti generici come se fossero notizie. Puoi consultare direttamente le fonti indicate qui sotto.</p>` +
+                `
+      <div class="udc-news-empty-links">${suggestions.map(item => `<a href="${esc(safeUrl(item.href, true))}"${/^https?:/.test(item.href) ? ' target="_blank" rel="noopener noreferrer"' : ''}>${esc(item.title)} ↗</a>`).join('')}</div>` +
+                `</div>`
+            );
             counter.textContent = '0 / 0';
             status.textContent = 'Nessuna notizia effettivamente disponibile per la selezione. I collegamenti sopra sono fonti da consultare, non articoli.';
         }
@@ -189,10 +214,12 @@ window.UDC_initHomeNews = async function ({ stampa = [], eventi = [] } = {}) {
     track.addEventListener('pointerenter', () => { hover = true; sync(); });
     track.addEventListener('pointerleave', () => { hover = false; sync(); });
     track.addEventListener('focusin', () => { focus = true; sync(); });
-    track.addEventListener('focusout', event => { if (!track.contains(event.relatedTarget)) {
-        focus = false;
-        sync();
-    } });
+    track.addEventListener('focusout', event => {
+        if (!track.contains(event.relatedTarget)) {
+            focus = false;
+            sync();
+        }
+    });
     document.addEventListener('visibilitychange', sync);
     reduced.addEventListener('change', e => { paused = e.matches; sync(); });
     let feed = { items: [] };

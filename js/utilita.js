@@ -25,16 +25,33 @@ window.UDCUtils = Object.freeze({
         const chars = { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' };
         return String(value ?? '').replace(/[&<>"']/g, char => chars[char]);
     },
-    safeUrl(value, allowRelative = false) {
+    // Policy esplicita: nessun URL relativo nel CMS; HTTP ammesso solo dove previsto.
+    validateUrl(value, { base, protocols = ['https:'] } = {}) {
         try {
-            const url = new URL(String(value || ''), window.location.href);
-            if (url.protocol !== 'https:' && !(allowRelative && (url.protocol === 'http:' || (url.protocol === 'file:' && value && !String(value).startsWith('//')))))
+            const raw = String(value ?? '').trim();
+            if (!raw)
                 return '';
-            return url.href;
+            const url = base === undefined ? new URL(raw) : new URL(raw, base);
+            return protocols.includes(url.protocol) ? url.href : '';
         }
         catch {
             return '';
         }
+    },
+    safeUrl(value, allowRelative = false) {
+        const raw = String(value || '').trim();
+        const protocols = ['https:'];
+        if (allowRelative) {
+            protocols.push('http:');
+            // Mantiene il supporto ai collegamenti locali senza accettare //host in file://.
+            if (raw && !raw.startsWith('//')) {
+                protocols.push('file:');
+            }
+        }
+        return window.UDCUtils.validateUrl(raw, {
+            base: window.location.href,
+            protocols
+        });
     },
     formatDate(value) {
         if (!/^\d{4}-\d{2}-\d{2}$/.test(value || ''))

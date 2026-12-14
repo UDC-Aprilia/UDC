@@ -1,4 +1,3 @@
-/* Gestione interamente statica. Credenziali solo in memoria, mai su disco/localStorage. */
 (() => {
     'use strict';
     const $ = id => document.getElementById(id);
@@ -7,8 +6,12 @@
     const escapeText = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
     const validName = s => /^[a-zA-Z0-9_.-]+$/.test(s) && !s.startsWith('.');
     const api = path => `https://api.github.com/repos/${encodeURIComponent(session.owner)}/${encodeURIComponent(session.repo)}/contents/${path}`;
-    const encode64 = bytes => { let output = ''; for (let i = 0; i < bytes.length; i += 8192)
-        output += String.fromCharCode(...bytes.subarray(i, i + 8192)); return btoa(output); };
+    const encode64 = bytes => {
+        let output = '';
+        for (let i = 0; i < bytes.length; i += 8192)
+            output += String.fromCharCode(...bytes.subarray(i, i + 8192));
+        return btoa(output);
+    };
     const json64 = value => encode64(new TextEncoder().encode(JSON.stringify(value, null, 2) + '\n'));
     async function request(url, method = 'GET', data = null) {
         const response = await fetch(url, { method, headers: {
@@ -170,13 +173,16 @@
             ctx.fillStyle = '#ffffff';
             ctx.fillRect(0, 0, canvas.width, canvas.height);
             ctx.drawImage(img, 0, 0, canvas.width, canvas.height);
-            canvas.toBlob(async (blob) => { if (!blob)
-                return reject(new Error('Impossibile convertire la fotografia.')); try {
-                resolve(new Uint8Array(await blob.arrayBuffer()));
-            }
-            catch (e) {
-                reject(e);
-            } }, 'image/jpeg', 0.82);
+            canvas.toBlob(async (blob) => {
+                if (!blob)
+                    return reject(new Error('Impossibile convertire la fotografia.'));
+                try {
+                    resolve(new Uint8Array(await blob.arrayBuffer()));
+                }
+                catch (e) {
+                    reject(e);
+                }
+            }, 'image/jpeg', 0.82);
         };
         img.onerror = () => { URL.revokeObjectURL(object); reject(new Error('Immagine non leggibile: ' + file.name)); };
         img.src = object;

@@ -16,41 +16,24 @@ DIRECTORIES={'assets':{'.jpg','.jpeg','.png','.webp','.gif','.svg','.ico','.avif
 
 MAINTENANCE_FLAG = ROOT / 'manutenzione.attiva'
 
-MAINTENANCE_HTML = """<!doctype html>
-<html lang="it">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="robots" content="noindex, nofollow, noarchive">
-  <meta name="theme-color" content="#102b50">
-  <title>Sito temporaneamente non disponibile</title>
-  <style>
-    *{box-sizing:border-box}
-    body{margin:0;min-height:100vh;min-height:100dvh;display:grid;place-items:center;padding:24px;background:#f4f6f9;color:#102b50;font:16px/1.65 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
-    main{width:100%;max-width:620px;background:#fff;border:1px solid #dfe5ec;border-radius:16px;padding:clamp(28px,6vw,60px);text-align:center;box-shadow:0 12px 40px #102b5010}
-    .line{width:48px;height:4px;background:#a6afbb;border-radius:3px;margin:0 auto 28px}
-    h1{font-size:clamp(1.7rem,4vw,2.4rem);line-height:1.2;letter-spacing:-.025em;margin:0 0 20px}
-    p{margin:0;color:#46566b}
-  </style>
-</head>
-<body>
-  <main>
-    <div class="line" aria-hidden="true"></div>
-    <h1>Sito temporaneamente non disponibile</h1>
-    <p>Il sito è momentaneamente sospeso.<br>Ci scusiamo per il disagio.</p>
-  </main>
-</body>
-</html>
-"""
+MAINTENANCE_PAGE = ROOT / 'manutenzione' / 'pagina.html'
 
 
 def build_maintenance():
     """Pubblica esclusivamente la pagina di cortesia; nessun contenuto sorgente."""
+    if DEST.is_symlink():
+        raise SystemExit('Destinazione _site non valida.')
+    logo = ROOT / 'assets' / 'logo.png'
+    for source in (MAINTENANCE_PAGE, logo):
+        if source.is_symlink() or not source.is_file():
+            raise SystemExit(f'Risorsa di manutenzione non valida: {source}')
     if DEST.exists():
         shutil.rmtree(DEST)
     DEST.mkdir()
     for name in ('index.html', '404.html'):
-        (DEST / name).write_text(MAINTENANCE_HTML, encoding='utf-8')
+        shutil.copy2(MAINTENANCE_PAGE, DEST / name)
+    (DEST / 'assets').mkdir()
+    shutil.copy2(logo, DEST / 'assets' / 'logo.png')
     # Consente ai motori di leggere noindex sulle pagine di cortesia.
     (DEST / 'robots.txt').write_text('User-agent: *\nAllow: /\n', encoding='utf-8')
     if (ROOT / 'CNAME').is_file():
@@ -146,7 +129,12 @@ def main():
                 target=DEST/f.relative_to(ROOT)
                 target.parent.mkdir(parents=True,exist_ok=True)
                 shutil.copy2(f,target)
+    from crea_copia_locale import generate as generate_local
+    generate_local(ROOT, DEST / "js" / "dati-locali.js")
     editorial_fallback(publications, DEST)
+    # Versiona tutte le risorse sulla base dei file effettivamente pubblicati.
+    from versiona_risorse import version_assets
+    version_assets(DEST)
     (DEST/'.nojekyll').touch()
     if not (DEST/'index.html').exists():raise SystemExit('index.html mancante')
     print('Sito pubblico costruito in _site/, senza archivi privati o file sorgente.')

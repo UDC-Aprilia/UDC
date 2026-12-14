@@ -174,12 +174,12 @@ def deduplica(items):
     return sorted(result,key=lambda i:i['date'],reverse=True)
 
 def salva_snapshot(payload):
-    cataloghi = {}
-    for key, filename in {'foto':'foto.json','stampa':'stampa.json','attivita':'attivita.json','documenti':'documenti.json'}.items():
-        cataloghi[key] = json.loads((OUTPUT.parent / filename).read_text(encoding='utf-8'))
-    cataloghi['webNews'] = payload
-    (ROOT / 'js/dati-locali.js').write_text('/* Cataloghi locali generati automaticamente. */\nwindow.UDCLocalData = '
-        + json.dumps(cataloghi, ensure_ascii=False, indent=2) + ';\n', encoding='utf-8')
+    """Compatibilità con i workflow esistenti: il JSON è la fonte ufficiale."""
+    from crea_copia_locale import generate
+
+    if json.loads(OUTPUT.read_text(encoding='utf-8')) != payload:
+        raise ValueError('Salvare prima il catalogo web-news.json.')
+    generate(ROOT)
 
 
 def main():

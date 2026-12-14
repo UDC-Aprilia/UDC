@@ -14,4 +14,4 @@ class PrivacyTests(unittest.TestCase):
         self.assertTrue((ROOT / target).read_bytes().startswith(b'%PDF-'))
 
     def test_js_privacy(self):
-        self.assertIn('iniziativa personale di Pietro Fazio', (ROOT / 'js/sito.js').read_text())
+        self.assertIn('iniziativa personale di Pietro Fazio', (ROOT / 'js/pagine.js').read_text())

@@ -1,0 +1,10 @@
+# File locali e artefatti di build
+__pycache__/
+*.py[cod]
+.pytest_cache/
+node_modules/
+_site/
+.DS_Store
+Thumbs.db
+.env
+.env.*

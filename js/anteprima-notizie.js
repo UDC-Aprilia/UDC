@@ -1,4 +1,3 @@
-/* Tre articoli in evidenza in home. Mai spacciare un portale-fonte per una notizia. */
 window.UDC_initHomeTeasers = async function ({ stampa = [] } = {}) {
     const root = document.getElementById('udc-home-teasers');
     if (!root)
@@ -32,6 +31,11 @@ window.UDC_initHomeTeasers = async function ({ stampa = [] } = {}) {
         const href = safeUrl(x.href);
         if (!href)
             return '';
-        return `<article class="udc-teaser-card"><span class="udc-teaser-category">${esc(x.category)}</span><time datetime="${esc(x.date)}">${esc(formatDate(x.date))}</time><h3><a href="${esc(href)}" target="_blank" rel="noopener noreferrer">${esc(x.title)}</a></h3><p>${esc(x.source)}${x.linkKind === 'aggregatore' ? ' · via Google News' : ''}</p><a class="udc-teaser-link" href="${esc(href)}" target="_blank" rel="noopener noreferrer" aria-label="Apri ${esc(x.title)} sul sito originale, in una nuova scheda">Apri l’articolo ↗</a><small>Si apre una nuova scheda; UDC Aprilia resta aperto.</small></article>`;
+        return (
+            `<article class="udc-teaser-card"><span class="udc-teaser-category">${esc(x.category)}</span>` +
+            `<time datetime="${esc(x.date)}">${esc(formatDate(x.date))}</time><h3><a href="${esc(href)}" target="_blank" rel="noopener noreferrer">${esc(x.title)}</a>` +
+            `</h3><p>${esc(x.source)}${x.linkKind === 'aggregatore' ? ' · via Google News' : ''}</p><a class="udc-teaser-link" href="${esc(href)}" target="_blank" rel="noopener noreferrer" aria-label="Apri ${esc(x.title)} sul sito originale, in una nuova scheda">Apri l’articolo ↗</a>` +
+            `<small>Si apre una nuova scheda; UDC Aprilia resta aperto.</small></article>`
+        );
     }).join('');
 };

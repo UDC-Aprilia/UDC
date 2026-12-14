@@ -1,4 +1,3 @@
-/* Attività documentate delle strutture UDC: nessun articolo inventato. */
 window.UDC_initReteUdc = async function () {
     const root = document.getElementById('rete-udc-feed');
     if (!root)
@@ -32,11 +31,21 @@ window.UDC_initReteUdc = async function () {
     root.innerHTML = topics.map(topic => {
         const found = items.filter(topic.test).slice(0, 3);
         const more = safeUrl(topic.more, true), external = more.startsWith('https:');
-        return `<section class="rete-person" id="${esc(topic.id)}" aria-labelledby="rete-${esc(topic.id)}-title">
-      <div class="rete-person-head"><span class="kicker">${esc(topic.role)}</span><h2 id="rete-${esc(topic.id)}-title">${esc(topic.name)}</h2><p>${esc(topic.what)}</p></div>
-      <div class="rete-person-news">${found.length ? found.map(x => `<article class="rete-article"><time datetime="${esc(x.date)}">${esc(formatDate(x.date))}</time><h3><a href="${esc(safeUrl(x.href))}" target="_blank" rel="noopener noreferrer">${esc(x.title)} <span aria-hidden="true">↗</span></a></h3><p>${esc(x.source)}${x.kind === 'aggregatore' ? ' · tramite Google News' : ''}</p></article>`).join('') : '<p class="rete-empty">Nessun articolo recente disponibile nel catalogo per questa voce. Consulta le fonti e riprova dopo il prossimo aggiornamento.</p>'}
-        <a class="rete-more" href="${esc(more)}"${external ? ' target="_blank" rel="noopener noreferrer"' : ''}>${esc(topic.text)} ${external ? '↗' : '→'}</a></div>
-    </section>`;
+        return (
+            `<section class="rete-person" id="${esc(topic.id)}" aria-labelledby="rete-${esc(topic.id)}-title">` +
+            `
+      <div class="rete-person-head"><span class="kicker">${esc(topic.role)}</span><h2 id="rete-${esc(topic.id)}-title">${esc(topic.name)}</h2>` +
+            `<p>${esc(topic.what)}</p></div>
+      <div class="rete-person-news">${found.length ? found.map(x => (
+          `<article class="rete-article"><time datetime="${esc(x.date)}">${esc(formatDate(x.date))}</time>` +
+          `<h3><a href="${esc(safeUrl(x.href))}" target="_blank" rel="noopener noreferrer">${esc(x.title)} <span aria-hidden="true">↗</span>` +
+          `</a></h3><p>${esc(x.source)}${x.kind === 'aggregatore' ? ' · tramite Google News' : ''}</p>` +
+          `</article>`
+      )).join('') : '<p class="rete-empty">Nessun articolo recente disponibile nel catalogo per questa voce. Consulta le fonti e riprova dopo il prossimo aggiornamento.</p>'}
+        <a class="rete-more" href="${esc(more)}"${external ? ' target="_blank" rel="noopener noreferrer"' : ''}>${esc(topic.text)} ${external ? '↗' : '→'}</a>` +
+            `</div>
+    </section>`
+        );
     }).join('');
     const status = document.getElementById('rete-feed-date');
     if (status)
