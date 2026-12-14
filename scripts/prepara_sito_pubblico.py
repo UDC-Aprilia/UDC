@@ -14,6 +14,51 @@ ALLOWED_ROOT_FILES={'CNAME','robots.txt','favicon.ico','site.webmanifest'}
 DATA_FILES={'lettere.json','documenti.json','web-news.json','foto.json','stampa.json','attivita.json'}
 DIRECTORIES={'assets':{'.jpg','.jpeg','.png','.webp','.gif','.svg','.ico','.avif'},'css':{'.css'},'js':{'.js'},'data':{'.json'},'lettere':{'.pdf','.docx'},'documenti':{'.pdf','.docx'},'pubblicazioni':{'.pdf','.jpg','.jpeg','.png'}}
 
+MAINTENANCE_FLAG = ROOT / 'manutenzione.attiva'
+
+MAINTENANCE_HTML = """<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow, noarchive">
+  <meta name="theme-color" content="#102b50">
+  <title>Sito temporaneamente non disponibile</title>
+  <style>
+    *{box-sizing:border-box}
+    body{margin:0;min-height:100vh;min-height:100dvh;display:grid;place-items:center;padding:24px;background:#f4f6f9;color:#102b50;font:16px/1.65 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+    main{width:100%;max-width:620px;background:#fff;border:1px solid #dfe5ec;border-radius:16px;padding:clamp(28px,6vw,60px);text-align:center;box-shadow:0 12px 40px #102b5010}
+    .line{width:48px;height:4px;background:#a6afbb;border-radius:3px;margin:0 auto 28px}
+    h1{font-size:clamp(1.7rem,4vw,2.4rem);line-height:1.2;letter-spacing:-.025em;margin:0 0 20px}
+    p{margin:0;color:#46566b}
+  </style>
+</head>
+<body>
+  <main>
+    <div class="line" aria-hidden="true"></div>
+    <h1>Sito temporaneamente non disponibile</h1>
+    <p>Il sito è momentaneamente sospeso.<br>Ci scusiamo per il disagio.</p>
+  </main>
+</body>
+</html>
+"""
+
+
+def build_maintenance():
+    """Pubblica esclusivamente la pagina di cortesia; nessun contenuto sorgente."""
+    if DEST.exists():
+        shutil.rmtree(DEST)
+    DEST.mkdir()
+    for name in ('index.html', '404.html'):
+        (DEST / name).write_text(MAINTENANCE_HTML, encoding='utf-8')
+    # Consente ai motori di leggere noindex sulle pagine di cortesia.
+    (DEST / 'robots.txt').write_text('User-agent: *\nAllow: /\n', encoding='utf-8')
+    if (ROOT / 'CNAME').is_file():
+        shutil.copy2(ROOT / 'CNAME', DEST / 'CNAME')
+    (DEST / '.nojekyll').touch()
+    print('Modalità manutenzione ATTIVA: pubblicata soltanto la pagina di cortesia.')
+
+
 def editorial_fallback(publications, destination):
     """HTML essenziale per lettori senza JS, derivato dal medesimo catalogo."""
     program = publications['programma']
@@ -54,6 +99,9 @@ def editorial_fallback(publications, destination):
 
 
 def main():
+    if MAINTENANCE_FLAG.exists():
+        build_maintenance()
+        return
     from aggiorna_cartelle import generate
     publications = generate(ROOT)
     from aggiorna_cartelle import CATEGORIES
