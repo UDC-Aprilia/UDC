@@ -130,7 +130,8 @@ try {
                 ([id, count]) => count > (b.access[id] || 0)
             );
             // Soltanto Home e Notizie contengono correzioni cromatiche intenzionali.
-            const accessChanges = process.env.UDC_CORREZIONI_ACCESSIBILITA === '1' &&
+            const accessChanges =
+                process.env.UDC_CORREZIONI_ACCESSIBILITA === '1' &&
                 ['index.html', 'notizie.html'].includes(name);
             const sameText = b.data.text === a.data.text;
             const normalizeLinks = (links, origin) =>

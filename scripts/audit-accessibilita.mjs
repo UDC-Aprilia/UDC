@@ -97,6 +97,9 @@ try {
 console.log('Scenari WCAG analizzati:', report.length);
 if (process.argv.includes('--rigoroso')) {
     assert.equal(report.length, pages.length * sizes.length);
-    assert.equal(report.filter((item) => item.violations.length || item.overflow).length, 0,
-        'Violazioni WCAG automatiche o overflow orizzontale');
+    assert.equal(
+        report.filter((item) => item.violations.length || item.overflow).length,
+        0,
+        'Violazioni WCAG automatiche o overflow orizzontale'
+    );
 }
