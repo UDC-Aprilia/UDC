@@ -132,11 +132,20 @@ function splitLiterals(source){
     }
     return render(ast,null,'');
 }
+// Stabilizza la formattazione: alcune concatenazioni cambiano layout alla seconda passata.
+async function stableFormat(source, file) {
+    for (let pass = 0; pass < 8; pass++) {
+        const next = await prettier.format(source, options);
+        if (next === source) return next;
+        source = next;
+    }
+    throw new Error('Formatter non stabile: ' + file);
+}
 async function formatJs(){
     for(const p of jsFiles.sort()){
         const before=read(p);
         const edited=splitLiterals(before);
-        const formatted=await prettier.format(edited,options);
+        const formatted=await stableFormat(edited,p);
         parser.parse(formatted,{sourceType:'script'});
         write(p,formatted);
         const measure=s=>{const rows=s.trimEnd().split('\n');return {lines:rows.length,long:rows.filter(l=>l.length>120).length,max:Math.max(...rows.map(l=>l.length))};};
@@ -204,7 +213,7 @@ function consolidateCss(){
     await formatJs();
     for (const name of fs.readdirSync('scripts').filter(n => n.endsWith('.mjs'))) {
         const p = 'scripts/' + name;
-        write(p, await prettier.format(read(p), options));
+        write(p, await stableFormat(read(p),p));
     }
     consolidateCss();
     fs.mkdirSync('docs/qualita',{recursive:true});

@@ -74,8 +74,9 @@ try {
             const percent=100*changed/(bp.width*bp.height);
             const regressions=Object.entries(a.access).filter(([id,count])=>count>(b.access[id]||0));
             const sameText=b.data.text===a.data.text;
-            const sameLinks=JSON.stringify(b.data.links)===JSON.stringify(a.data.links);
-            const sameImages=JSON.stringify(b.data.images)===JSON.stringify(a.data.images);
+            const normalizeLinks=(links,origin)=>links.map(link=>link.startsWith(origin+'/')?link.slice(origin.length):link);
+            const sameLinks=JSON.stringify(normalizeLinks(b.data.links,beforeUrl))===JSON.stringify(normalizeLinks(a.data.links,afterUrl));
+            const sameImages=JSON.stringify(normalizeLinks(b.data.images,beforeUrl))===JSON.stringify(normalizeLinks(a.data.images,afterUrl));
             const row={ page:name, width:viewport.width, pixelDiffPercent:Number(percent.toFixed(4)),
                 sameText,sameLinks,sameImages, accessibilityBefore:b.access, accessibilityAfter:a.access,
                 gzipBytesBefore:b.gzip,gzipBytesAfter:a.gzip, uncompressedBefore:b.bytes,uncompressedAfter:a.bytes,

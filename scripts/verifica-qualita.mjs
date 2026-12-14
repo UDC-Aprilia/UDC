@@ -13,7 +13,7 @@ const manifest = 'docs/qualita/ECCEZIONI-RIGHE.json';
 const current = [];
 for (const path of paths) {
     const source = readFileSync(path, 'utf8');
-    assert.equal(await format(source, options), source, 'Formattazione non uniforme: ' + path);
+    assert(await format(source, options) === source, 'Formattazione non uniforme: ' + path);
     for (const [index, line] of source.split('\n').entries()) {
         if (line.length <= 120) continue;
         const reason = /https?:\/\//.test(line)
