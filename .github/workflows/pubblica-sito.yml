@@ -22,12 +22,14 @@ jobs:
           python-version: '3.12'
       - uses: actions/setup-node@v5
         with:
-          node-version: '22'
+          node-version: '24'
       - run: python scripts/prepara_sito_pubblico.py
       - name: Ottimizza il solo artefatto pubblico
         run: |
-          npm install --no-save --no-package-lock --ignore-scripts terser@5.44.1
+          npm ci --ignore-scripts --no-audit
+          npm audit --audit-level=high
           node scripts/ottimizza-pubblicazione.mjs
+          python scripts/ottimizza-immagini.py
           PYTHONPATH=scripts python -c "from pathlib import Path; from versiona_risorse import version_assets; version_assets(Path('_site'))"
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3

@@ -80,3 +80,50 @@ Il contrasto dei testi secondari e le aree interattive del carosello sono stati 
 La riduzione misurata del JavaScript è del 29,8% in byte e dell'8,1% in gzip;
 non si tratta di misure dei tempi di caricamento effettivi degli utenti.
 La soglia indicativa di 120 caratteri resta in vigore, con le eccezioni documentate.
+
+## Fase Premium Elite Excellence
+
+Le dipendenze di sviluppo sono dichiarate in package.json e bloccate in package-lock.json.
+Usare Node.js 24 e npm ci --ignore-scripts --no-audit. Non pubblicare node_modules,
+package.json, il lockfile o i rapporti tecnici. I workflow usano Terser 5.51.4 e
+Lighthouse 13.8.0; l'audit npm del collaudo ha rilevato zero vulnerabilità note.
+Il controllo permanente blocca le vulnerabilità alte o critiche.
+
+La build pubblica ottimizzata riutilizza lo snapshot degli stessi cataloghi JSON,
+generato ad ogni pubblicazione. Le copie restituite ai moduli sono indipendenti.
+La versione sorgente continua a supportare i cataloghi via rete e il funzionamento locale.
+Dopo l'aggiornamento dei cataloghi è necessaria una nuova pubblicazione per vedere
+lo snapshot aggiornato. Non riutilizzare l'artefatto di una build precedente.
+I PNG pubblicati vengono ricompressi senza modificare pixel, filtri o metadati;
+gli originali e gli URL rimangono invariati. JPEG e WebP non sono modificati.
+La sitemap contiene le 17 pagine HTML indicizzabili. privacy.html rimane un
+reindirizzamento al PDF originale, verificato separatamente.
+
+### Risultati del collaudo
+
+Consultare docs/qualita/EXCELLENCE-*.json. Risultati della build del 14 dicembre 2026:
+43 eccezioni al limite di 120 caratteri (prima 77), nessun blocco identico rilevato
+dal controllo euristico, 153 scenari multibrowser, 34 confronti grafici a pixel
+identici, zero violazioni automatiche WCAG e zero errori SEO statici.
+Tre PNG ottimizzati: 3.924.094 -> 3.522.313 byte.
+Lighthouse 13.8.0: 99–100/100 nelle prestazioni delle tre pagine analizzate a
+due profili; accessibilità, SEO e best practices 100/100. Sono test di laboratorio,
+non misure di campo né certificazioni. I risultati di versioni Lighthouse diverse
+non sono direttamente comparabili.
+
+Il workflow Controlli sito verifica formattazione, duplicazioni esatte, sicurezza,
+SEO, immagini, tastiera e tre motori browser. Il collaudo Lighthouse è ripetibile
+con scripts/riassumi-lighthouse.py e i rapporti sono conservati nel repository.
+
+### Verifiche manuali ancora necessarie
+
+- Contrasto: esaminare i 34 gruppi non conclusivi in EXCELLENCE-WCAG.json,
+  considerando sfondi, gradienti, stati interattivi e fotografie.
+- Lettori vocali: verificare NVDA con Firefox e VoiceOver con Safari, leggendo
+  navigazione, titoli, ricerca, carosello, filtri, dialoghi e documenti PDF.
+- Verificare zoom al 200% e al 400%, modalità ad alto contrasto e percorsi
+  completi con tastiera, compresa la restituzione del focus.
+- Core Web Vitals: misurare LCP, INP e CLS al 75° percentile con dati reali
+  sufficienti, distinti per mobile e desktop. TBT non equivale a INP.
+- Rivedere periodicamente la disponibilità e l'attendibilità dei link esterni.
+  Il controllo SEO statico non verifica la raggiungibilità remota.

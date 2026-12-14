@@ -11,7 +11,7 @@ jobs:
       - uses: actions/checkout@v5
       - uses: actions/setup-node@v5
         with:
-          node-version: '22'
+          node-version: '24'
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
@@ -40,12 +40,16 @@ jobs:
           test ! -d _site/sorgenti_non_pubblicati
           rm -rf _site
 
-      - run: npm install --no-save --no-package-lock --ignore-scripts playwright@1.56.1 prettier@3.6.2 terser@5.44.1 axe-core@4.10.3
+      - name: Dipendenze di sviluppo bloccate dal lockfile
+        run: npm ci --ignore-scripts --no-audit
+      - name: Audit sicurezza dipendenze
+        run: npm audit --audit-level=high
       - name: Controllo permanente della leggibilità e degli alias storici
         run: |
           node scripts/verifica-qualita.mjs
           python scripts/verifica-foto.py --check
-      - run: npx playwright install --with-deps chromium
+          python scripts/verifica-duplicati.py
+      - run: npx playwright install --with-deps chromium firefox webkit
       - run: |
           python3 -m http.server 8000 --bind 127.0.0.1 &
           server=$!
@@ -66,6 +70,8 @@ jobs:
           trap restore_flag EXIT
           python scripts/prepara_sito_pubblico.py
           node scripts/ottimizza-pubblicazione.mjs
+          python scripts/ottimizza-immagini.py --report "$RUNNER_TEMP/udc-immagini.json"
+          python scripts/verifica-seo.py "$RUNNER_TEMP/udc-seo.json"
           PYTHONPATH=scripts python -c "from pathlib import Path; from versiona_risorse import version_assets; version_assets(Path('_site'))"
           python -m http.server 8000 --bind 127.0.0.1 --directory _site &
           server=$!
@@ -73,10 +79,15 @@ jobs:
           for i in $(seq 1 20); do curl -fsS http://127.0.0.1:8000/index.html >/dev/null && break; sleep 1; done
           node scripts/browser-check.mjs
           node scripts/audit-accessibilita.mjs http://127.0.0.1:8000 "$RUNNER_TEMP/udc-wcag.json" --rigoroso
-      - name: Rapporto accessibilità
+          node scripts/verifica-multibrowser.mjs http://127.0.0.1:8000 "$RUNNER_TEMP/udc-browser.json"
+      - name: Rapporti qualità Excellence
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: audit-wcag
-          path: ${{ runner.temp }}/udc-wcag.json
+          name: rapporti-excellence
+          path: |
+            ${{ runner.temp }}/udc-wcag.json
+            ${{ runner.temp }}/udc-immagini.json
+            ${{ runner.temp }}/udc-seo.json
+            ${{ runner.temp }}/udc-browser.json
           if-no-files-found: ignore

@@ -1,35 +1,33 @@
 #!/usr/bin/env python3
-"""Rigenera la pagina privacy dal PDF ufficiale in documenti/."""
+"""Verifica il collegamento storico all'informativa ufficiale, senza riscrivere il PDF."""
 from pathlib import Path
-import fitz, html, re
-ROOT=Path(__file__).resolve().parents[1]
-PDF=ROOT/'documenti/Informativa-Privacy-UDC-Aprilia-2026.pdf'
-PAGE=ROOT/'privacy.html'
+from html.parser import HTMLParser
+
+ROOT = Path(__file__).resolve().parents[1]
+TARGET = "documenti/Informativa-Privacy-UDC-Aprilia-2026.pdf"
+
+
+class PrivacyRedirect(HTMLParser):
+    def __init__(self):
+        super().__init__()
+        self.refresh = False
+        self.link = False
+
+    def handle_starttag(self, tag, attrs):
+        values = dict(attrs)
+        if tag == "meta" and values.get("http-equiv", "").lower() == "refresh":
+            self.refresh = values.get("content") == "0;url=" + TARGET
+        if tag == "a" and values.get("href") == TARGET:
+            self.link = True
+
+
 def main():
-    doc=fitz.open(PDF)
-    lines=[]
-    for page in doc:
-        for line in page.get_text(sort=True).splitlines():
-            line=line.strip()
-            if not line or line.startswith('UDC APRILIA |') or 'UDC APRILIA • Informativa' in line:continue
-            lines.append(line)
-    doc.close()
-    text=' '.join(lines)
-    text=re.sub(r'(?<!\w)(\d{1,2}\. [A-ZÀ-Ü])',r'\n\1',text)
-    sections=[]
-    for piece in text.split('\n'):
-        piece=piece.strip()
-        if not piece:continue
-        if re.match(r'^\d{1,2}\. ',piece):
-            heading,_,body=piece.partition('  ')
-            m=re.match(r'^(\d{1,2}\. [^.!?]+?)(?= (?:Il |La |Per |Durante |I |Secondo |L\'|Le |Gli |Ai |Il sito |La presente |Il titolare |La semplice |L\'utilizzo |La corrispondenza |Questa |Non |Secondo ))',piece)
-            if m: heading=m.group(1);body=piece[len(heading):].strip()
-            else:heading=piece[:90];body=piece[90:]
-            sections.append('<h2>'+html.escape(heading)+'</h2><p>'+html.escape(body)+'</p>')
-        else: sections.append('<p>'+html.escape(piece)+'</p>')
-    original=PAGE.read_text(encoding='utf-8')
-    start=original.index('<main id="contenuto-statico">')
-    end=original.index('</main>',start)+len('</main>')
-    body='<main id="contenuto-statico"><h1>Informativa sul trattamento dei dati personali</h1><p>Revisione: 23 novembre 2026 · <a href="documenti/Informativa-Privacy-UDC-Aprilia-2026.pdf" download>Scarica l’informativa completa in PDF</a></p>'+''.join(sections)+'</main>'
-    PAGE.write_text(original[:start]+body+original[end:],encoding='utf-8')
-if __name__=='__main__':main()
+    parser = PrivacyRedirect()
+    parser.feed((ROOT / "privacy.html").read_text(encoding="utf-8"))
+    assert parser.refresh and parser.link, "Collegamento privacy non valido"
+    assert (ROOT / TARGET).read_bytes().startswith(b"%PDF-"), "PDF non valido"
+    print("Informativa privacy: collegamento e firma PDF verificati.")
+
+
+if __name__ == "__main__":
+    main()

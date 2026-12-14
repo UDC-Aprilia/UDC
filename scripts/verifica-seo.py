@@ -75,3 +75,4 @@ report = {
 args.report.write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 print(f"SEO: {len(pages)} pagine; {len(errors)} errori; {len(missing)} riferimenti da verificare.")
 assert not errors, errors
+assert not missing, missing
