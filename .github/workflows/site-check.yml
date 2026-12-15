@@ -12,7 +12,7 @@ jobs:
       - uses: actions/setup-node@v5
         with:
           node-version: '24'
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: '3.12'
       - name: Test Python e policy URL
@@ -23,8 +23,10 @@ jobs:
           python scripts/aggiorna_layout.py --check
           python scripts/crea_copia_locale.py --check
       - name: Verifica versionamento risorse (diagnostica)
-        run: node scripts/version-assets.mjs --check
-        continue-on-error: true
+        run: |
+          if ! node scripts/version-assets.mjs --check; then
+            echo 'Versioni sorgenti da riallineare: la build pubblica le rigenera automaticamente.'
+          fi
       - run: node scripts/check-site.mjs
       - name: Verifica build pubblica filtrata
         run: python3 scripts/prepara_sito_pubblico.py
@@ -73,6 +75,9 @@ jobs:
           python scripts/ottimizza-immagini.py --report "$RUNNER_TEMP/udc-immagini.json"
           python scripts/verifica-seo.py "$RUNNER_TEMP/udc-seo.json"
           PYTHONPATH=scripts python -c "from pathlib import Path; from versiona_risorse import version_assets; version_assets(Path('_site'))"
+          cd _site
+          python ../scripts/versiona_risorse.py --check
+          cd ..
           python -m http.server 8000 --bind 127.0.0.1 --directory _site &
           server=$!
           trap 'kill "$server" 2>/dev/null || true; restore_flag' EXIT
@@ -82,7 +87,7 @@ jobs:
           node scripts/verifica-multibrowser.mjs http://127.0.0.1:8000 "$RUNNER_TEMP/udc-browser.json"
       - name: Rapporti qualità Excellence
         if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v6
         with:
           name: rapporti-excellence
           path: |

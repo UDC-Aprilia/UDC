@@ -16,8 +16,8 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: '3.12'
       - uses: actions/setup-node@v5
@@ -31,8 +31,12 @@ jobs:
           node scripts/ottimizza-pubblicazione.mjs
           python scripts/ottimizza-immagini.py
           PYTHONPATH=scripts python -c "from pathlib import Path; from versiona_risorse import version_assets; version_assets(Path('_site'))"
-      - uses: actions/configure-pages@v5
-      - uses: actions/upload-pages-artifact@v3
+      - name: Verifica versionamento dell’artefatto pubblico
+        run: |
+          cd _site
+          python ../scripts/versiona_risorse.py --check
+      - uses: actions/configure-pages@v6
+      - uses: actions/upload-pages-artifact@v5
         with:
           path: _site
   deploy:
@@ -44,4 +48,4 @@ jobs:
     steps:
       - name: Pubblica
         id: deployment
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5
