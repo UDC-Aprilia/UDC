@@ -168,6 +168,12 @@ try {
         await admin.locator('#cancel').click();
         assert.equal(await admin.locator('#save').isDisabled(), true);
     }
+    await admin.locator('#foto-tab').click();
+    await admin.locator('#foto-workspace').waitFor({ state: 'visible' });
+    await admin.waitForFunction(() => !document.querySelector('#foto-refresh').disabled);
+    assert.ok((await admin.locator('#foto-items .item').count()) > 0);
+    assert.equal(await admin.locator('#redazione-contenuti').isVisible(), false);
+    assert.equal(await admin.locator('#foto-approved').isChecked(), false);
     assert.equal(writes, 0);
     await admin.locator('[data-kind="stampa"]').click();
     await admin.waitForFunction(() => !document.querySelector('#refresh').disabled);

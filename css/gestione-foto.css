@@ -232,7 +232,7 @@ button:disabled {
     border: 1px solid #c9a3a3;
     background: white;
 }
-#upload>button {
+#foto-upload>button {
     margin-top: 16px;
 }
 #status {

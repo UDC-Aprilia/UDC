@@ -12,6 +12,7 @@
   <link href="css/gestione-foto.css?v=830f5b573ef7" rel="stylesheet"/>
   <link href="css/gestione-notizie.css?v=2c74b0c832d8" rel="stylesheet"/>
   <script defer src="js/utilita.js?v=73563a1db1e2"></script>
+  <script defer src="js/gestione-foto.js"></script>
   <script defer="" src="js/gestione-notizie.js?v=aeb3228761cf">
   </script>
  </head>
@@ -24,7 +25,7 @@
       UDC Aprilia
      </strong>
      <small>
-      Redazione · Notizie, attività e documenti
+      Redazione · Contenuti e fotografie
      </small>
     </div>
     <a class="home" href="index.html">
@@ -115,8 +116,10 @@
       </button>
      <button aria-pressed="false" class="tab" data-kind="cultura" type="button">Cultura e biblioteca</button><button aria-pressed="false" class="tab" data-kind="profili" type="button">Organi e profili</button>
      <button aria-pressed="false" class="tab" data-kind="lettere" type="button">Corrispondenza istituzionale</button>
+     <button aria-pressed="false" class="tab" id="foto-tab" type="button">Fotografie e galleria</button>
      </div>
     </section>
+    <div id="redazione-contenuti">
     <section class="panel">
      <div class="section-head">
       <div>
@@ -254,6 +257,68 @@
      <label>Cerca nell’archivio<input id="archive-search" type="search" placeholder="Titolo, data, destinatario"/></label><div class="editor-list" id="listing">
      </div>
     </section>
+    </div>
+    <div id="foto-workspace" class="hidden">
+<section aria-live="polite" class="panel" id="foto-editor">
+    <div class="section-head">
+     <div>
+      <h2>
+       3. Aggiungi fotografie
+      </h2>
+      <p>
+       Seleziona fino a 10 immagini alla volta. Verranno ottimizzate per il web direttamente sul dispositivo.
+      </p>
+     </div>
+     
+    </div>
+    <form id="foto-upload">
+     <label class="drop">
+      <strong>
+       Seleziona le fotografie
+      </strong>
+      <span>
+       JPG, PNG o WebP · anche dal cellulare
+      </span>
+      <input accept="image/jpeg,image/png,image/webp" id="foto-photos" multiple="" required="" type="file"/>
+     </label>
+     <div class="previews" id="foto-previews">
+     </div>
+     <label>
+      Didascalia comune (facoltativa)
+      <input id="foto-caption" maxlength="160" placeholder="Es. Incontro del coordinamento ad Aprilia"/>
+     </label>
+     <label>Data dell'evento (facoltativa)
+      <input id="foto-photo-date" type="date"/>
+     </label>
+     <div class="photo-options">
+      <label><input id="foto-photo-home" type="checkbox" checked/> Mostra nella Home</label>
+      <label><input id="foto-photo-gallery" type="checkbox" checked/> Mostra nella galleria</label>
+     </div>
+     <p class="help">Lascia vuota la data se non è documentata. Deseleziona entrambe le destinazioni per nascondere le foto.</p>
+     <div class="photo-options"><label><input id="foto-approved" type="checkbox" required/> Confermo di avere verificato diritti, autorizzazioni e privacy delle immagini.</label></div>
+     <button id="foto-publish" type="submit">
+      Pubblica fotografie
+     </button>
+    </form>
+   </section>
+   <section class="panel" id="foto-library">
+    <div class="section-head">
+     <div>
+      <h2>
+       4. Fotografie pubblicate
+      </h2>
+      <p>
+       Modifica didascalie, date e destinazioni, sostituisci o rimuovi fotografie. Le immagini rimosse restano nella cronologia GitHub.
+      </p>
+     </div>
+     <button class="secondary" id="foto-refresh" type="button">
+      Aggiorna elenco
+     </button>
+    </div>
+    <div class="items" id="foto-items">
+    </div>
+   </section>
+    </div>
    </div>
    <div aria-live="polite" id="status" role="status">
    </div>
@@ -271,7 +336,7 @@
      Archivio documenti
     </a>
     ·
-    <a href="gestione-foto.html">
+    <a href="gestione-notizie.html?sezione=foto">
      Gestione foto
     </a>
     . Controlla diritti d'autore, autorizzazioni e dati personali prima di pubblicare.

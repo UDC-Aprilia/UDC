@@ -1,18 +1,11 @@
-(() => {
+window.UDCPhotoEditor = (getSession, runBusy, status) => {
     'use strict';
-    const $ = (id) => document.getElementById(id);
-    let session = null,
-        catalog = [],
-        catalogSha = null,
-        busy = false;
-    const status = (text, error = false) => {
-        $('status').textContent = text;
-        $('status').classList.toggle('error', error);
-    };
-    const validName = (s) => /^[a-zA-Z0-9_.-]+$/.test(s) && !s.startsWith('.');
+    const $ = (id) => document.getElementById('foto-' + id);
+    let catalog = [],
+        catalogSha = null;
     const api = (path) =>
         'https://api.github.com/repos/' +
-        `${encodeURIComponent(session.owner)}/${encodeURIComponent(session.repo)}/contents/${path}`;
+        `${encodeURIComponent(getSession().owner)}/${encodeURIComponent(getSession().repo)}/contents/${path}`;
     const { encodeBase64, jsonBase64 } = window.UDCUtils;
 
     async function request(url, method = 'GET', data = null) {
@@ -20,7 +13,7 @@
             method,
             headers: {
                 Accept: 'application/vnd.github+json',
-                Authorization: `Bearer ${session.token}`,
+                Authorization: `Bearer ${getSession().token}`,
                 'X-GitHub-Api-Version': '2022-11-28',
                 ...(data ? { 'Content-Type': 'application/json' } : {})
             },
@@ -51,7 +44,7 @@
     const fileApi = (path) => api(path.split('/').map(encodeURIComponent).join('/'));
     async function readCatalog() {
         const result = await request(
-            fileApi('data/foto.json') + '?ref=' + encodeURIComponent(session.branch)
+            fileApi('data/foto.json') + '?ref=' + encodeURIComponent(getSession().branch)
         );
         if (typeof result.content !== 'string')
             throw new Error('Il catalogo fotografico non è leggibile.');
@@ -73,28 +66,11 @@
             message,
             content: jsonBase64(next),
             sha: catalogSha,
-            branch: session.branch
+            branch: getSession().branch
         });
         catalogSha = result.content.sha;
         catalog = next;
         renderList();
-    }
-    async function runBusy(operation) {
-        if (busy) return;
-        busy = true;
-        document
-            .querySelectorAll('#editor button,#library button')
-            .forEach((b) => (b.disabled = true));
-        try {
-            await operation();
-        } catch (e) {
-            status('Errore: ' + e.message, true);
-        } finally {
-            busy = false;
-            document
-                .querySelectorAll('#editor button,#library button')
-                .forEach((b) => (b.disabled = false));
-        }
     }
     function photoFields(photo) {
         const dateLabel = document.createElement('label');
@@ -207,7 +183,7 @@
             replace.addEventListener('click', () => {
                 const file = replacement.files[0];
                 if (!file) return status('Seleziona prima la nuova immagine.', true);
-                if (!window.confirm('Sostituire la fotografia mantenendo i dati selezionati?'))
+                if (!window.confirm('Confermi sostituzione, diritti e autorizzazioni della foto?'))
                     return;
                 const metadata = { ...fields.values(), titolo: input.value.trim() || photo.titolo };
                 runBusy(async () => {
@@ -229,43 +205,6 @@
             node.append(el);
         }
     }
-    $('connect').addEventListener('click', async () => {
-        const owner = $('owner').value.trim(),
-            repo = $('repo').value.trim(),
-            branch = $('branch').value.trim(),
-            token = $('token').value.trim();
-        if (!validName(owner) || !validName(repo) || !branch || !token) {
-            status('Compila proprietario, repository, branch e token validi.', true);
-            return;
-        }
-        $('connect').disabled = true;
-        session = { owner, repo, branch, token };
-        status('Verifico il collegamento…');
-        try {
-            await readCatalog();
-            $('token').value = ''; // Il token rimane solo nella variabile volatile della scheda.
-            $('login-panel').classList.add('hidden');
-            $('editor').classList.remove('hidden');
-            $('library').classList.remove('hidden');
-            status('Accesso riuscito. Archivio caricato: ' + catalog.length + ' fotografie.');
-        } catch (e) {
-            session = null;
-            status('Impossibile accedere: ' + e.message, true);
-        } finally {
-            $('connect').disabled = false;
-        }
-    });
-    $('logout').addEventListener('click', () => {
-        session = null;
-        catalog = [];
-        catalogSha = null;
-        $('login-panel').classList.remove('hidden');
-        $('editor').classList.add('hidden');
-        $('library').classList.add('hidden');
-        $('token').value = '';
-        $('items').textContent = '';
-        status('Disconnesso. Token eliminato dalla memoria della pagina.');
-    });
     $('refresh').addEventListener('click', () =>
         runBusy(async () => {
             await readCatalog();
@@ -341,12 +280,14 @@
         await request(fileApi('assets/' + basename), 'PUT', {
             message: 'Aggiungi fotografia ' + basename,
             content: encodeBase64(bytes),
-            branch: session.branch
+            branch: getSession().branch
         });
         return basename;
     }
     $('upload').addEventListener('submit', (event) => {
         event.preventDefault();
+        if (!catalogSha) return status('Aggiorna prima l’archivio fotografico.', true);
+        if (!$('approved').checked) return status('Conferma i diritti di pubblicazione.', true);
         const files = [...$('photos').files];
         if (!files.length || files.length > 10) {
             status('Seleziona da 1 a 10 fotografie.', true);
@@ -385,4 +326,20 @@
             );
         });
     });
-})();
+    return {
+        open: async () => {
+            catalogSha = null;
+            catalog = [];
+            renderList();
+            await readCatalog();
+            status('Archivio fotografico caricato: ' + catalog.length + ' fotografie.');
+        },
+        close: () => {
+            catalog = [];
+            catalogSha = null;
+            $('upload').reset();
+            $('previews').textContent = '';
+            $('items').textContent = '';
+        }
+    };
+};

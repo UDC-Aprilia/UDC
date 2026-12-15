@@ -238,7 +238,20 @@
             updatePrivacy();
         }
     }
+    const photos = window.UDCPhotoEditor(() => session, withBusy, status);
+    async function openPhotos() {
+        $('redazione-contenuti').classList.add('hidden');
+        $('foto-workspace').classList.remove('hidden');
+        document.querySelectorAll('.tab').forEach((t) => {
+            const active = t.id === 'foto-tab';
+            t.classList.toggle('active', active);
+            t.setAttribute('aria-pressed', String(active));
+        });
+        await photos.open();
+    }
     function switchKind(next) {
+        $('foto-workspace').classList.add('hidden');
+        $('redazione-contenuti').classList.remove('hidden');
         $('archive-search').value = '';
         kind = next;
         resetForm();
@@ -791,6 +804,8 @@
             $('workspace').classList.remove('hidden');
             updatePrivacy();
             status('Accesso riuscito. Puoi gestire contenuti e documenti.');
+            if (new URLSearchParams(location.search).get('sezione') === 'foto')
+                await withBusy(openPhotos);
         } catch (e) {
             session = null;
             status('Accesso non riuscito: ' + e.message, true);
@@ -799,6 +814,8 @@
         }
     });
     $('logout').addEventListener('click', () => {
+        photos.close();
+        switchKind('stampa');
         session = null;
         catalog = [];
         sha = null;
@@ -807,7 +824,8 @@
         $('token').value = '';
         status('Sessione terminata.');
     });
-    document.querySelectorAll('.tab').forEach((t) =>
+    $('foto-tab').addEventListener('click', () => withBusy(openPhotos));
+    document.querySelectorAll('.tab[data-kind]').forEach((t) =>
         t.addEventListener('click', () =>
             withBusy(async () => {
                 switchKind(t.dataset.kind);
