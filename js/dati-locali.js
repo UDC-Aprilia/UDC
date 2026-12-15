@@ -1411,8 +1411,431 @@ window.UDCLocalData = {
         }
     ],
     "webNews": {
-        "updated_at": "2026-12-14T16:21:51+00:00",
+        "updated_at": "2026-12-15T14:49:09+00:00",
         "items": [
+            {
+                "title": "Biodistretti - Interventi Piani triennali e attività di promozione",
+                "date": "2026-12-15",
+                "source": "Regione Lazio",
+                "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNbTQwWm9fRllwd3Y2ZXFMTEQtOHE2V3RMYmpFTnFTaGNkVWswZXhRbnBjOFV6NVVOLUJKcFFNN0k5dFo2MTJWYkNRQ1BTaVZhSkJvd1VIOHJLY1UtRHJGNzJHRWNaU0Fta29YNEdRamNwZ1JTbFJIZ2ZuWDRZNXBPOFBkenIzQi1QcldhZ1FRMi1MRXotMFZMMUh4Vy0xVUR0aWowNVRXSWh3aHZTTG1mYnRVcw?oc=5",
+                "category": "Regione Lazio",
+                "priority": "regione_lazio",
+                "link_kind": "aggregatore"
+            },
+            {
+                "title": "Feed",
+                "date": "2026-12-15",
+                "source": "Governo.it",
+                "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNaGtiT25rOXM3bUN2MDZvR3FLb3ZoRHlKLXVtcTRwMG5TVFlKQnJlc2FpVU9jNVFpWWFycXMtcWc4NUU2V3RsTTFISEhnT3U1UUthQWkyNE9HNjdfZzNXelEyQ2pHNGhoZXZOc1VKOEVZY3YzWlBONlNxZVRVUk1nMjZuLXk5b3pPTTBjMjJvZVhSN25hWWxiZmdWVm0xNEFNcFA4V202Z2MwV1c1cmN6SA?oc=5",
+                "category": "Italia · notizie nazionali",
+                "priority": "italia",
+                "link_kind": "aggregatore"
+            },
+            {
+                "title": "Fausto Pirandello, l'illusione della libertà - Inaugurazione martedì 15 dicembre - Messaggio di Fontana",
+                "date": "2026-12-15",
+                "source": "Camera.it",
+                "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9zYVYwbHdQeTZWM2FzYWRqbWFSVnAxZko2RU80UFQtMTVHNmdaOUN5RGtRT21GeWV0S2lYM25YMHA1ZGJKYmhVa1VWQ2EyZ3V5aFUzaHQ3NlhaWDVsUWlFbU4wSmktT2I1M3N5TndwUQ?oc=5",
+                "category": "Istituzioni italiane",
+                "priority": "istituzioni",
+                "link_kind": "aggregatore"
+            },
+            {
+                "title": "Comunicati stampa - Ungheria: per i deputati non sussiste più un rischio evidente per i valori UE",
+                "date": "2026-12-15",
+                "source": "Parlamento europeo",
+                "url": "https://www.europarl.europa.eu/news/it/press-room/20261210IPR49333/",
+                "category": "Europa e Unione europea",
+                "priority": "europa",
+                "link_kind": "diretto"
+            },
+            {
+                "title": "Manovra 2027 | Lorenzo Cesa: Segnale positivo la proroga per la stabilizzazione di medici e infermieri, ora risorse",
+                "date": "2026-12-15",
+                "source": "UDC Italia",
+                "url": "https://www.udc-italia.it/manovra-2027-lorenzo-cesa-segnale-positivo-la-proroga-per-la-stabilizzazione-di-medici-e-infermieri-ora-risorse/",
+                "category": "UDC nazionale",
+                "priority": "udc_nazionale",
+                "link_kind": "diretto"
+            },
+            {
+                "title": "Approvata Determinazione Dirigenziale n. G17408 del 04/12/2026 - Costituzione Commissioni Agrarie Regionali",
+                "date": "2026-12-15",
+                "source": "Regione Lazio",
+                "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNdGY1YUF0RExGSEZkQzQwRFZPTzdIYVJFbVd1VWoyT2tWeWxiZkU0RDB3SjhHR1g0SWlMbnJ5ajV1QVRlTGpmdzgtMnR6WjRtVE0yaGtfYUw0bzV3Skp4eGNhRlZRTDRTLWNDOHFvNEdjVVlNRXlGbklwdUNfUEl6YWVDNnZBejRkU29Cc3pOb0FMR3RxNG5BQVJkVEZVM1cxcDdvSEpKdGVkNHA0amhsUzVrYVZtdUprcExpS1hlay14dlEwUDc5QnNsU1R4eDFwVFE?oc=5",
+                "category": "Regione Lazio",
+                "priority": "regione_lazio",
+                "link_kind": "aggregatore"
+            },
+            {
+                "title": "Intesa Italia-Giappone per riaprire l'export di prosciutto crudo",
+                "date": "2026-12-15",
+                "source": "ANSA",
+                "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNMlJSSU9IaVltQW9NaUJxRV9reHVNVVlWaVBITUdLbWNPaGxxTzlSWkExSHJGSUhZS2V2cjNUS2MwcXhZeENpN1NHMFNNb3p4SlcwdXBpV3BuSEZmQU1hTVJrM2Q5RldHM1pGU3Fab05FNzZZZUEyZTc4dWtlN1h3cDBjdTFDdGZWV3JLTGF4NDBQTFRRWTlCd19JVzNEMlJSZDNwNEs4MHJBcUFqaTYxNHFRWFJ0bmNVYldvc3RUaFZNeVc5N29kWVB5SVU2alZXWUNMTVVvZk43eldUVkMzN1BEY1ZtNFFjRDE5ajV4aHBuX3N3eE1ncmh5eUxzSFVTWnJoeEFKcWE?oc=5",
+                "category": "Italia · notizie nazionali",
+                "priority": "italia",
+                "link_kind": "aggregatore"
+            },
+            {
+                "title": "Agenda dei lavori",
+                "date": "2026-12-15",
+                "source": "Camera.it",
+                "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNWmlZd0kxUnhYcU9Cc05QTTVKWWRfRGNZNnBvVjJmQU9zWHE4UXZ0Vl81M2NSMmZnMEgwWFc4YmxIWWxjS2gwMk9WeWdKRzAwMl8zLVE1Um1BcjdQY05Xa2JZVG9fY2U3dWdfcG5pb25fRkFKRVV1V0hOSndTc3RILQ?oc=5",
+                "category": "Istituzioni italiane",
+                "priority": "istituzioni",
+                "link_kind": "aggregatore"
+            },
+            {
+                "title": "Comunicati stampa - Il Premio Sakharov 2026 rende omaggio alla Corte penale internazionale e ai suoi funzionari",
+                "date": "2026-12-15",
+                "source": "Parlamento europeo",
+                "url": "https://www.europarl.europa.eu/news/it/press-room/20261210IPR49327/",
+                "category": "Europa e Unione europea",
+                "priority": "europa",
+                "link_kind": "diretto"
+            },
+            {
+                "title": "Esteri | Antonio De Poli (Udc): Meloni mette Putin davanti alle sue responsabilità",
+                "date": "2026-12-15",
+                "source": "UDC Italia",
+                "url": "https://www.udc-italia.it/esteri-antonio-de-poli-udc-meloni-mette-putin-davanti-alle-sue-responsabilita/",
+                "category": "UDC nazionale",
+                "priority": "udc_nazionale",
+                "link_kind": "diretto"
+            },
+            {
+                "title": "CPI Rieti- Avviso ex art.16 L. 56/87 per n. 1 operaio per il servizio cimiteriale - Comune di Borbona (RI)",
+                "date": "2026-12-15",
+                "source": "Regione Lazio",
+                "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBBaElRWUhlaHJPVHdJbmdpbEtQMWktbzN2ZmwybFJEcmFEazZvLThkRnE2YUNyNk9YaGNUZUw0Tm03NXR6LUhsaldIWV9yN0t6cm5jSXlubFZYaWVlMzFGMXZmeFdWeWtwcDE2X2c2SElEZ0pFUC1Z?oc=5",
+                "category": "Regione Lazio",
+                "priority": "regione_lazio",
+                "link_kind": "aggregatore"
+            },
+            {
+                "title": "Mattarella: 'Le frontiere non si ridisegnano con le armi, è in gioco il futuro dell'Europa'",
+                "date": "2026-12-15",
+                "source": "ANSA",
+                "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPUndyMDV5QlRBQzd5VmZidVBiejBUVWVZbkFhZE9MdFBkTFBmOFpDNzZEX0tzNHlJNFBQR0NrcExCRlpRUkFFR1I4Y0RQQlduelQ5OHZtck1nb0tLLWZRX3E2WGN3T2tNaGJCQVBtY1YzZklvbUtCMG92NFdkeEV4RFJZQlVqY0FyS1JPN3NhNUF1U2tQZVg0LWtTZkVPTmdQYXh3QW9OZ1dtVFUtRk81RV9wVVZVOGxiR3E5RmJBbXRtZ3FGb2xpa1ZhRmViQ09PY01nMFNDTUIzdWhUVlBZZXI5YUw1Z9IB6wFBVV95cUxNbzZOWUw3MmNHb1B0RjIwZ0VsVE0yOVdYSldLR0dob3BoaVZBcGFuZ25tU191QVJkeWdEVjBzN1FoUDdLWWRndHB2Vk5XZmlsNEVzYU1tLVB6THRYd3dKTF9Bdzd4aFJkNmRLN0RQOXlVTDRFSTlDWDkxOWNaSGlMVmxoTzJ4U0RNSzFpVGNyVUFaYS1LbW43QURqQnZKWkpIc05sUk8wbzVNTW1hWDh6c1VCb2hUcmRRcXVFMVQ5TXFYbGFKZTlDX1JkZjhkRWhHS3VGLS1oeEZlcldKYTdWeTJUYllIb3NZSlN3?oc=5",
+                "category": "Italia · notizie nazionali",
+                "priority": "italia",
+                "link_kind": "aggregatore"
+            },
+            {
+                "title": "Atti Parlamentari",
+                "date": "2026-12-15",
+                "source": "Camera.it",
+                "url": "https://news.google.com/rss/articles/CBMi7wJBVV95cUxPNjV4czZrck1DQ0s0b091aG9fX01YWHJsbHdybHJPclFENGhuWjRoaHRyME5GQnlGZTJhSkhwTmZaMlNfdXFtblZxVmp3Y3ZXampuV3lBdy1tOXo4cVIzbS1Hb3Vqa3NxX1IxaEZtZFF4amppNmtTVDRCMGdjN1RPRnFSeEhENjRkOUdicVFEREdYSHBYeVdwQVZRbGlleElfN0RwOU81c21sOHBUWlk1TG8yY0doMHRXUmpKSGhzN1dYSXIyNUl3dnR1dXIxQnBzZDFhaEtlMXNMSjA4RlJYRmtOa0Z4RGdPUGdHMWhoQW1fVDA0NUtwdXJUWDdmelh0ZzVjam1tQzRsLWtvbTRaVDFURjZtaEpoZ1pNYnJlcHpqXzdSTnRtMUJyVjYtMlhteUJQX0ZGSVdtVUdBcy1GNHNfeVpZakp0N1M4eERpUHZ5SzAyMXpkalkzZmw4SzByeGdlVEJweTJLaHJFSjFN?oc=5",
+                "category": "Istituzioni italiane",
+                "priority": "istituzioni",
+                "link_kind": "aggregatore"
+            },
+            {
+                "title": "Comunicati stampa - Semplificare la gestione dei rifiuti di imballaggio per i piccoli produttori",
+                "date": "2026-12-15",
+                "source": "Parlamento europeo",
+                "url": "https://www.europarl.europa.eu/news/it/press-room/20261210IPR49334/",
+                "category": "Europa e Unione europea",
+                "priority": "europa",
+                "link_kind": "diretto"
+            },
+            {
+                "title": "Agricoltura, ambiente - Notizie - Fattorie didattiche, via libera all'unanimità in Commissione: il testo è pronto per l'Aula",
+                "date": "2026-12-15",
+                "source": "Consiglio Regionale del Lazio",
+                "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9lTE5xUHRZMFNqMG90RjlQMW9NWFlIVlFzbkh2UXNfa2FqWi0yd1VfZ1M5bE9waEJiYnNuM2I2Z2xvVGhXR29TNExVcmlHREN5US1xOHRwdmx5QTBmS25xa25zcXQ2SDdvZXd1NEQ4OS02a2sxNzVtWQ?oc=5",
+                "category": "Regione Lazio",
+                "priority": "regione_lazio",
+                "link_kind": "aggregatore"
+            },
+            {
+                "title": "Milena Gentile lascia il Pd, 'non c'è agibilità politica'",
+                "date": "2026-12-15",
+                "source": "ANSA",
+                "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOdkR1SU1tZ2ttX3d6VjRYcm0wUko2Yno1WUk0bTBSMjE4R1lJR3pvMXpWRGhjTUw1OVdZTld0X3BoVDJ4NlR2VVphYlNtRldUakpXdF81cl9yeUEtemNtaVJyVGRoajFHRmd4V09YQ1NXZ3hkRTNmeEEwaHdYSDRSalAwQW9kdFNmaUdlWVZTRkxKSUxEUWRXQl96QjRLSFA3d25nVTcwcjNuamI0LTVFWV9TaTJzQ1hBUmo5R2NCYk5jdV9kZGxad2JWeXNDZHl3cWNscC1yMXRfUdIB3wFBVV95cUxNRnA3V0d0V3FtbTBoelZhS25CblpQVDVBQnR0NEZaa0NCR0p4eXlmcGE5Y3kzdlZGN0FJOEM0WEdGVXh1THpYeHhOempuS0dkLTJlYW1TZlBMWUdWb29iOTA2c2VmYThMRW5tYzZ2UEpoYVljZmU2Z0llVl9FNHFrc0pjRTE5M1dKYXNlZ0w3WHFTVXpaX29iX3lfYi1sNmdIVTlWT0hJenFKOVJfcGlZTUV6U1ZEN29Rd2EyYTByQV9wdmVCR2FhZlVDOGhOd3JYVlNkYjRFSEozRnpUVW5V?oc=5",
+                "category": "Italia · notizie nazionali",
+                "priority": "italia",
+                "link_kind": "aggregatore"
+            },
+            {
+                "title": "Orbite terrestri: vantaggi, rischi, governance - Giornata nazionale dello spazio 2026",
+                "date": "2026-12-15",
+                "source": "Camera.it",
+                "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQeTQ0WERmRXNkbm04djNqZmJkZXBjbEpCRVhXWmJmMjBsSnpMem02Q1N0MGRoTjMwTklaZzNiN0NnRDBKQTM5NDdZVnJidXF1UzlFVlBPaHJvR2hnTUd3TEdyakZNOVZKakxKZnRTQ1RodEhXRUFKdGU1Yk52Q3F1LThON0wxbl9Sdng4TXFHTnZMN0pVelVLclMyVWpSS1FEOGFyYUVkU0RFWUwyZFJDQ3NLVHB5aUw0RnBUSg?oc=5",
+                "category": "Istituzioni italiane",
+                "priority": "istituzioni",
+                "link_kind": "aggregatore"
+            },
+            {
+                "title": "Comunicati stampa - Automotive: nuovi obiettivi sulle emissioni CO2 e incentivi per le auto pulite",
+                "date": "2026-12-15",
+                "source": "Parlamento europeo",
+                "url": "https://www.europarl.europa.eu/news/it/press-room/20261210IPR49328/",
+                "category": "Europa e Unione europea",
+                "priority": "europa",
+                "link_kind": "diretto"
+            },
+            {
+                "title": "Export del Messico verso l'Italia +151% a ottobre e +36,3% in 10 mesi",
+                "date": "2026-12-15",
+                "source": "ANSA",
+                "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxObi1DX3UwZ3lYUDN1YmoxeFBOMnNGdXZsRG0tQjVaLVBGUllfMkpsM09TZk5YaUpPcndLeWxDWHhQOEtpTTJkOHJ0c1JIWWJxSVBKQm12NjAwZFZuTjQ3QkNsa0tmNTJWZ2VOTlJtOHdsRExRZWpQX2wwUzhUa2tkV0NUeG1VX2liVUFyT1MzdTZ2c2gyNUY2V0YzelM3b25EcENNZ25mSXlkWkpDTzFRYjVDVHJRR0t0NGh5bHB5NkgtRFduNkFsZk9SSFBVYkJZbHpfcndnU1ZwbFVHci05cFV2VE1aem9yLXRvd3gzTjFPaklONjVtNzd5ZHZMZ9IBgwJBVV95cUxQMkVDbGxqYnJobnoxLXl0SnlJOEwybEFiLS1VNXhCMmR6M1JNa0NIUEg0ZWZoZUlhd1RwMHh2NjQ1LXBCOE96dC01Q3EzTUF5Tk1NY3Vwek9lTmVGZXk5ZVM5d2RteTFBOHJTOV9CMmUzYmM4V3MtYVBOaTBpSUJsVmdiR1pQODE5cVFod2VDMkpGR2xidWZtcjBmbVNES2VIaDVXWURoMWtLZ3hhNHVQc19fQ2ZxSmFWU2hwZjJEa1lDbkdFd2IxVDdtUjhJbzJoOEdQTEdydE1vZEpIOWJVQ0hhTzFjd3BpZHBCR3c0RzhrbjJmczRuTlZZc2Nvb19DWGtn?oc=5",
+                "category": "Italia · notizie nazionali",
+                "priority": "italia",
+                "link_kind": "aggregatore"
+            },
+            {
+                "title": "Proroga del termine di presentazione di manifestazioni di interesse per la nomina dell'Organismo per la parità",
+                "date": "2026-12-15",
+                "source": "Senato della Repubblica",
+                "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0ya1BuRG9HSFExOFdWUnptaFc0ZERwdUtRSlM5T1EtTzlYVzVJcmJpajd0MjZZSWRibG50VHk2eEtSLVRWT3Y5MTZWM0lMOTRiaVB3WGd3NllUSnEydGx0WlM5SWRfX2wtbllv?oc=5",
+                "category": "Istituzioni italiane",
+                "priority": "istituzioni",
+                "link_kind": "aggregatore"
+            },
+            {
+                "title": "Comunicati stampa - Gli eurodeputati appoggiano Pablo Hernández de Cos come presidente della Banca centrale europea",
+                "date": "2026-12-15",
+                "source": "Parlamento europeo",
+                "url": "https://www.europarl.europa.eu/news/it/press-room/20261210IPR49332/",
+                "category": "Europa e Unione europea",
+                "priority": "europa",
+                "link_kind": "diretto"
+            },
+            {
+                "title": "Lollobrigida, 'se ci sono tagli alla Pac l'Italia non firmerà il bilancio Ue'",
+                "date": "2026-12-15",
+                "source": "ANSA",
+                "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxORk1YbUN5VDRselpkaDhxWTZMbF9SVXUxMWQwN0hPRFBYdTc2bW9UN25VWGJCZnR5UDFkOXdTN0lXWWQ0OHNkQ0RYcUY3S2FoMzM0UXVNdEZxMDVVaWN0OHFORUxjcEdfQ0EyZC1NQ0dkMUVkRjdtejFaRnh3b28tamFfLTB6NlNleHN1Y2NwZi1adEVzcDdaQXdVWHhIakh2dDc4U29iOFdvTlQ5MmJMZ1VpanZUdndMb0ZkYVRjS2xRdk1oQk1tWF9keEVDWU9uOUJ5SDN4cXY0LVctdC1sZ215WTJjV2xEcWNtckE3TTRDTTQtZU9UQm9SQWRoWHZGWUlsZ2g1bkhLaHF1dmwzQTRaRkRfSXhZVldhd05zUXV4VVdSUGhVcktYR25pdUpZR1HSAbcCQVVfeXFMTXUxS2dZX1MxR2pCd3J5QV9jc2xzcmJtY1RVSHZIdXBuUDRvVllrWnFpSU9peGpBWjdoQThjWUdPLVE1S0w2dFRzSVV6cXdYZ3FSNVFPeDZ2SmZyUElpQ2labE10R2dvdTUwNkZfUkxwaHRTaGZUWWk4cnhvenhCdWJmQ0RIUTBWem80LVRDT0VoM3NpQktmZTBKUENsbkVNY2ZUa2daaGlaTGRyQlhqaFRDbHNFVUM2eDNFbmhkVlFBckFhd3RmSmh6WkhwQ05xZ0ZldGo2SUJvTEl0T1VtUy1aUmkyUU9uSDA0MlZ0Zy15cXROcFZqdzkxanhyYjJxamxKSVRwUXN5Qi11SEg0UHFlMDZHd2NmNXUxc2lnNjZSNEw2TE4yUnIyQ09jOUNsRGxnQ3JEM0U?oc=5",
+                "category": "Italia · notizie nazionali",
+                "priority": "italia",
+                "link_kind": "aggregatore"
+            },
+            {
+                "title": "Archivio delle notizie - A.G. 478 - Schema dlgs recante codice per le disabilità: in Commissione 10a",
+                "date": "2026-12-15",
+                "source": "Senato della Repubblica",
+                "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0xVmRHRHZneEtvMGczOTE4LUtXNHVzaEtVWGJhT3FBOE5fcVFQSXlXVkViYjRlNTNiS3FiV3NBVW9RRUNLWTRURHlnNEZxdUwzdHpGWloxaEU5Z3p0SmFkUlNpRDRVUUgwUzFF?oc=5",
+                "category": "Istituzioni italiane",
+                "priority": "istituzioni",
+                "link_kind": "aggregatore"
+            },
+            {
+                "title": "Comunicati stampa - Via libera alle nuove norme per contrastare gli abusi sessuali sui minori",
+                "date": "2026-12-15",
+                "source": "Parlamento europeo",
+                "url": "https://www.europarl.europa.eu/news/it/press-room/20261210IPR49331/",
+                "category": "Europa e Unione europea",
+                "priority": "europa",
+                "link_kind": "diretto"
+            },
+            {
+                "title": "Tripodi, 'diplomazia scientifica è priorità della politica estera'",
+                "date": "2026-12-15",
+                "source": "ANSA",
+                "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOSmtMUUhMbVFCNU04SHpWRVo1SXB4TFoxVE81WEx0a1Nsc0pocjNsdkx6b3BmeHRFS0JrTExUS0hsazh0SlZXSjNwSWFHb1NHc2VoMXZRWjR0WW5pWHJxaGFBYU4zaGFBVkN5bFB6a3V4UUNrRjJXME0zNmNibHo1ZDNpbnllU0tIUk12U1dhdUtxZDJVUUx6NjBzOV9BNlhiZ2FYbXgyVW5TZ0FnMUY1Z2hoZDFWd00yZU1FYjFDeS03Y1hobnZ1M0lrRHVmZ3JnOHV2b2hpQkFUdDJQSUhRNDJmSHA1VXJfWVZQYXJ3VDFYTW1VVEN3V1RfMVNpRHVqNU1DYkpWb2fSAY4CQVVfeXFMT2ZsRm9VWGVUQlVHRlhUN2ptemIxSExnVUVnSkN0TmNRV0s1UjlwX1NlWkd3dnpXeGNZd2E0V0pWRF9JU2VhUWFyUnlJV3hkUkZ6S0V1NVpLZmZ4bElQQ0N6dGZ4NmVKYXZPVERFdDVxZy1LTWVYVk55aWdJRHFyTERqRld4ZkZWWm9JS1lmNlR4V09id3ZkeUFGRTh0UExhZmFsa1p1cXl6WkVGZlN2UlFrdlBFQzN6Qy1tU0hhYVlPOTQ5dXJvenpZNHg1bnRQZUNQRzlubFZHeElaVC1VYkg3NlJuVTB6bjFTczIyeVRqTWZYa1dEOEhVZ3VwejZRV0VwV3Z6T1R2ODg0SExB?oc=5",
+                "category": "Italia · notizie nazionali",
+                "priority": "italia",
+                "link_kind": "aggregatore"
+            },
+            {
+                "title": "Comunicati stampa - Nuove norme UE sui pagamenti per una maggiore tutela contro le frodi",
+                "date": "2026-12-15",
+                "source": "Parlamento europeo",
+                "url": "https://www.europarl.europa.eu/news/it/press-room/20261210IPR49330/",
+                "category": "Europa e Unione europea",
+                "priority": "europa",
+                "link_kind": "diretto"
+            },
+            {
+                "title": "Amb. Brandi, da Singapore grandi opportunità di investimenti in Italia",
+                "date": "2026-12-15",
+                "source": "ANSA",
+                "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxObkoyVW9zMnBZX0pSREJPV2lqVHZFX0tTTkVLR3ZfbFZBQWJHdjJrUVphMHVhMXZuRjRjSzFOOWFvWTlEVTA5T0pBQXV5S1A5UXRiNXV4UUQ0aldFTWZSQVhrT2t1bjJ0M28zLXB1bFdlT1RDOHpXTnRlUHVmRy02Y192bWlQLUt1MlQtZ1RKRGZ4TkJCQU5fUjc3LUFtRUhEbGlZcGNCdGM2cURQVEtQeV9sUVE2SnBaT1JxWGtXQ2NHUGN1NktiNVdhZjFmSHJXRmtKRUo0em9xUkRscGxjNkJNcWl1RTM1U09pLXN4MWhhdWhYRmI1OFdld2NRUy1TaklSOEJySUVDREItSC0tatIBlgJBVV95cUxQZXFzRTJJUjZMMFMyWDUyTkg4QVE0WUZSOTBiamRvMXRqSVpFaXlGUDNhQUNNTVpKVW0xem1wNFlUY01kb1BhcV9sYVB6X05SeGVickNuTGFqbFA0Y2oxaDY0TXBQdFB3NkNvQ1dMaEt0NS1pc0RtVnBJNnJVbXJIem1QWW1jN0RvWXBxbDR5Tzc5QVBFZnc3MmtGZFBOcGwyVlhjbDBtalE5WEkyM056UU1TWXVIUzIyQUpUbUg4WVhoOUVHWmh4a2FLTVRCUGM1b1lQZHhUdllCeXpCMWpEa2VPMzFCekhJdkMtNVBkSlVGS1R5enZsU1ZYYjR2aW1MWEVQR2ZnZlo5UGszTlRNalkzYWZ2QQ?oc=5",
+                "category": "Italia · notizie nazionali",
+                "priority": "italia",
+                "link_kind": "aggregatore"
+            },
+            {
+                "title": "Press release - EP TODAY",
+                "date": "2026-12-15",
+                "source": "Parlamento europeo",
+                "url": "https://www.europarl.europa.eu/news/en/press-room/20261210IPR49322/",
+                "category": "Europa e Unione europea",
+                "priority": "europa",
+                "link_kind": "diretto"
+            },
+            {
+                "title": "Eurispes, 'finanza islamica in forte crescita, Italia rischia di restare esclusa'",
+                "date": "2026-12-15",
+                "source": "ANSA",
+                "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOQ0ZIWUZCMmFlWV9wcVA3RG9oa2RKbDdsalI5cndhVXlJMEQybmFTRlQ3SXdnTW9LQVRiV1NJQmJiY3FEaXdaT3lJU21PTU5jeno5UHdad1lSQ1pvSHlsdGtxSTJvSDVUSk5aMmczQUh5QWJIeWxOdUR4VTlQQURBMFZhWjhNLWtsZlI5cUliMUtpd2ptbmxteFA0R082cndubjlXVzItRUxSWkFxeGp1X1BLdXBNRkJnTHBlUGZCS0wzWjNJaUdldzVDaWE2ZDhpbWZZTmZYeXNXVmF2Vjd4TW1Ld29ib0RidXRQNk04R19ob2o4b0R4dnNRc2MwYjk4?oc=5",
+                "category": "Italia · notizie nazionali",
+                "priority": "italia",
+                "link_kind": "aggregatore"
+            },
+            {
+                "title": "Nuove norme UE sui pagamenti per una maggiore tutela contro le frodi | Attualità | Parlamento europeo",
+                "date": "2026-12-15",
+                "source": "European Parliament",
+                "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOMzRvdmtHMmFOWHZsYlhybHJxUVpBOXBULVVIRFJqTnFPZGJhcmsxaWJHd2w3NXRnc0UzWG14VVB1Q2t4ZmYyellwZUFJeXJEajdONTJHcndCYnB0ZjVmXzBQRkdDT0gzWTlkcnZMRVcyTjZ1cG9pUXFod1ZBbkY1cWQ5Y2kzVlAwdUQzem1COXl0RGhQeGpNRjZfQ3MxbFhzRzFYb2hnZkRuN0NCS1oxTmpDamJkaXExam1YSFVpWm1aYXlwZW04U1Z3UzhIYk5R?oc=5",
+                "category": "Europa e Unione europea",
+                "priority": "europa",
+                "link_kind": "aggregatore"
+            },
+            {
+                "title": "Crescono in Italia raccolta differenziata e riciclo ma anche i rifiuti in discarica",
+                "date": "2026-12-15",
+                "source": "ANSA",
+                "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNdWRXei15aFFfSTRZTEJvSmM2eEtVUHN0UUtWNHBuX25CZFBqdG9aTnVVWmRmaERJZi1WZ2VMZUFQTURTVGFPbldRY1Z6UTl1cW9NM0RmZVBjMm00eG1RVzJBdVhUR2otbkNxYXVORzF6dC1OMWJUV2pFaDRmM3lvdEp0LWZzck91bWdHU1BHSGtpQVMyRUk1NUF4cFJiT2FiaDdPdnBRVzBRUzkzS3RYbzNyMnRqWmxOZlp2aE9MR25CRG91aDFvbEtoVFdlZUwySkwyT1dLSXN3UVBDRjdpSXR3QnI5TmItRXNocnk3OEpWR0RSVXM0OFNtRHNFci1fX0hENjdULUpsUQ?oc=5",
+                "category": "Italia · notizie nazionali",
+                "priority": "italia",
+                "link_kind": "aggregatore"
+            },
+            {
+                "title": "Auto e furgoni aziendali: aumentare la quota di veicoli puliti | Attualità | Parlamento europeo",
+                "date": "2026-12-15",
+                "source": "European Parliament",
+                "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNU3FWWDVpYTctLUpyRmowYkFibTV1bnc0R19naFM5ZDc1WjhUTGhtR3dtclZlSEJxRGdWeWJPSlZCam9OZUJUUFVQMmNMazI5VzRYWmVpckxXbXlqaDM5RkFwYktyQWVtOFlLd3YtRElfTFVmZ1N4YVhMSTZJLW8xMVQyNDMzWmxXNEJZY0V0MlZaZmloM1NrcWpDUGJoQ05FNFVqblhtS0FzOWh6LWhrajI5Ul9WMVYtV3d2dWJORmhSYm1NZGpJ?oc=5",
+                "category": "Europa e Unione europea",
+                "priority": "europa",
+                "link_kind": "aggregatore"
+            },
+            {
+                "title": "Mignano: “La cooperazione italiana sostiene il Sudan e continuerà a farlo”",
+                "date": "2026-12-15",
+                "source": "ANSA",
+                "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNVFRQQ0lJajVqQVRtZmlQTFRmT3ltaHhMQjNmWnhPNWxPU3BrUVNqSmJEY1ZPTUdMSXhnZ3p0ZVNfcVVCYUROSUpZVERYaVVKQVl4ODR0bTh1ZE1lOC1ocDRiaTRQUFdMZnlDWUNFN0p4cTJjQ1ZPNlAtLTE3dWl1VlNXZUJhd20tV0JndF8wME9sWGtIR1RhajlnOVR5RzFraXZrclZtX21ydEVvQnoxSE0wQjZROVhKMExKNlZRUkF0OWo2NXNCYmo4UngxMm9ucVgxc29NRXdLRFhYU0tmTzI4eWJvLXJhX0F3Q1dIcEdDQzh2LWZ2dGtQNGVYUQ?oc=5",
+                "category": "Italia · notizie nazionali",
+                "priority": "italia",
+                "link_kind": "aggregatore"
+            },
+            {
+                "title": "Ungheria: per i deputati non sussiste più un rischio evidente per i valori UE | Attualità | Parlamento europeo",
+                "date": "2026-12-15",
+                "source": "European Parliament",
+                "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQSjJqZ2cxSl9TNVl3WmxLdUcxOXNkMGp0YXdYdUttUzYxTEVodm1sNEZrek5nUFhjdjRvUmYtemdWeElQeTdtUDJZNXFkUEN6Yy14OUlMOUg4cF9MXzdNTlRhVW5tdG9kR01ndUdZdzdZdlc1UGxrU19TVFVFYjVYbWZuZ3Q2cGhzZzVSbHFCelRuWTVndjc5d21xTGVyQmUxODQtdUN4YllVdWo2QzVSMlZBaW9zQWRuTk1xdi1xRXVaMERUenVqT0laOWxaUlNBdDR3LVFPcUp5bkE?oc=5",
+                "category": "Europa e Unione europea",
+                "priority": "europa",
+                "link_kind": "aggregatore"
+            },
+            {
+                "title": "Nelle Marche -3,2% di infortuni tra studenti, in Italia salgono al +4,5%",
+                "date": "2026-12-15",
+                "source": "ANSA",
+                "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOeFBJUW5nUWFWZGFrbjJnVjkxLXlyLXZpU3lNZFNLRGFjMmhqTHAwcGZtVzh0bUpQT0E2ckU2UkgyY1RvVnVtSXZLZG5YOU5JM3owQWxieTVGcDBabG1Pa3RqN3pyY2ZNb0FKY1llcGc1TE5wc09TeHRhSTRIWjNKWXdRTkxjVnI1TEMzWHdfcGtOMkdJVmxVUS1ZbXQxb25WYk4wTk8tSjlHOE9WZndURlYyeHdpUGJsNVU4Y2pMWF94c3Zad2szNF9SRGdOUnlGTUZsN3VJZkJGYTJEV2xndXFBMXhQaTRY?oc=5",
+                "category": "Italia · notizie nazionali",
+                "priority": "italia",
+                "link_kind": "aggregatore"
+            },
+            {
+                "title": "Semplificare la gestione dei rifiuti di imballaggio per i piccoli produttori | Attualità | Parlamento europeo",
+                "date": "2026-12-15",
+                "source": "European Parliament",
+                "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOZXgwNEtPR2YyMHNJZjZpMFNTQlZ2RjVfQXExNmctWUpZZGhLWU4zU2daaHpiYzBpbGJHV2gwMzdZazRNQnBjeTZld3lJaFM1ZGdvSjFIOGJEUnMwcnFvZC0ybE9Oa3Fja2phNzNMb3NsS1BWb3doUGE4SXhKYTdEaEk3WWYxMmVQOUFqMUhLWUlIX3BheGF0N3ZkcDI0N243ZS1Mdy1Lb0k0SzhSVmVnemIxWnZPQWIzLUtRTTVMRHlDeFdTaF8tTFlhN3paX2pIcU9uUE9LTzM2Rlk?oc=5",
+                "category": "Europa e Unione europea",
+                "priority": "europa",
+                "link_kind": "aggregatore"
+            },
+            {
+                "title": "Mattarella, prevenire ogni allargamento dello scontro in Ucraina",
+                "date": "2026-12-15",
+                "source": "ANSA",
+                "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOMENqM2R4WGYwT0ZwWXBSVmhNREVnSEVuOGN5ZzRoVG81dVdrYm1IcV9QTHVGemdRbzgwTFhMNlI0R1kxX0tTTTMxNmo2YkZaUFFSaG16MEFkazd6THVaZVFEWk5QeTRQa1JjWFZES0NocWlzT0lYNFFYZzB3N3l0S3JuTGs1ZXZTdk9BX3ZiNjFUalRTcDU3Y2psNWVFRDBCRHRjXzRnSTljZnVpQkticDNsY1g0SDJhZVRuVGN0X1o3TFhzSVA2dG5GSW83N2VtMF9sdkNDQ2hIZFhFTG5TNWVEeVdMNVdHejJ3SFFTc9IB9AFBVV95cUxPaEtORFNUMFlrd3ZDTWRZdUFSaHczeXZDVWFueEw5SWRqV2hWVUJ1Y2lpN1prX0pPa25mMGFNUzhHYUNabXU4UWtHcjFjRjluQXlXdE00SWlDV2hoTnpUd3dGU2xHMjktWUJBcGxWWGtBMjBSbHVCYU1RNGFwdk43eG5teFA3STVSX2RXME05a2VuUTB6RUZOdjdWcTRFTXpva1J4eTZsSExrWFd1MFRualFGTE15b0V2OXRHQWhISjA4WUxSYUZnSXdlVEo0QU92bEN2MFJxWWtENWZzLTIySnhKVkdIS1MzQUd2eFo5TjNYdHQy?oc=5",
+                "category": "Italia · notizie nazionali",
+                "priority": "italia",
+                "link_kind": "aggregatore"
+            },
+            {
+                "title": "Gli eurodeputati appoggiano Pablo Hernández de Cos come presidente della BCE | Attualità | Parlamento europeo",
+                "date": "2026-12-15",
+                "source": "European Parliament",
+                "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQaXFQRVBSMklseUtUVWxDc2Vqdk8tTFF1X01xMy1RcWw4NnRUT0NhejlCTUNONTBGRTVRMFhETjFpZGsxUGdzMlJDV2FORzNxMTlTMmpxU2NQX1UzZlE0ZGtqWlUtdlp0Z1R5SGttZm15aUhtb0NYN0JfX1o5NHVnUjl6MlNIUUFlNUhvRFRCc3NNQlMwRUQxUi10WmRTYjJfYzYzeFlsWGlFVmVodTZJaU96NlUtaVRfejJPWk9fNjNMZHFRVFZEOVg3TTlFUU15N3NKU09ubEllTUk?oc=5",
+                "category": "Europa e Unione europea",
+                "priority": "europa",
+                "link_kind": "aggregatore"
+            },
+            {
+                "title": "Hungary: MEPs no longer see a clear risk of a serious breach of EU values | Attualità | Parlamento europeo",
+                "date": "2026-12-15",
+                "source": "European Parliament",
+                "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxORkdHblBSd0ZvbHF0VWN3czBTRTQ0WHNic1paYWxySk44MXVpV29KVUFOaHhFVnJyVDJVS1VxU0VjejBNY3U0dWFfOG03Y3U0NV9pRG8wdTNXMlhXU3pOWlZhb2R6QTNDUDFGWkFselp4aGFLX1dWek1jc3gyOVJoVGctZHJFeENGaDFSZVREZks5MXVCZUdNMElxenVDTC1VSWlzWHIwaF9PWUd1VFU2NEllSy0weGlVbUFobDFTclNYdXREVzY2OC1qN2hhQl9wUWxacG5B?oc=5",
+                "category": "Europa e Unione europea",
+                "priority": "europa",
+                "link_kind": "aggregatore"
+            },
+            {
+                "title": "Automotive: nuovi obiettivi sulle emissioni CO2 e incentivi per le auto pulite | Attualità | Parlamento europeo",
+                "date": "2026-12-15",
+                "source": "European Parliament",
+                "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOTE5tWjVCS2ZUTi1JNWFoZlpCbExsMnh3OUdBWC1GOWN6dHg5RjBGaG45cFRRTzFlUnlVQTVKbEFuaURVWERaUG9XamZYOEgzWXIzaU5HbUtzaVowV0kzc3JJUGlEX2ZjeVZ0QmVFZ2hNYWN2RjBJbVRoMUprMFcxdU1vRFJGM0VVeVh2al9PR1NWRi11NFZWUDU0NFBTS3ZKeFNtM3VMbERNdFFhOXpBSklrU19kSmtDd2dqd3dNcW9BdDNib1Bzc21CS0JRdTMxOXV3ZU9yV2d0bWNG?oc=5",
+                "category": "Europa e Unione europea",
+                "priority": "europa",
+                "link_kind": "aggregatore"
+            },
+            {
+                "title": "Via libera alle nuove norme per contrastare gli abusi sessuali sui minori | Attualità | Parlamento europeo",
+                "date": "2026-12-15",
+                "source": "European Parliament",
+                "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNMnN2d2Z3ZjlDOGdSVk9HWFJDU0Zia2pRYXBlWW8yWEFqbDB6eGNFRG9WeVhqQjIycl9PQTJfOEdsVGNsbzc5ZVQyX2ljWktIY2I5MThDR0RBTXNTVEpIX0VxYVNYSWpzVnF3c2hpYVljckczSnQ2ZEFIU29Zc0pkNV8tUC03R0tOcFlOMlJSckhBVDJxM3FEckoxMzQ0Zng3aTVOY25LYnMyazNoS0NVcElwV3VYSm5ET0tJemtDNF9uMl9XWUZtVURad2FmZzdnUFlwMGNTbw?oc=5",
+                "category": "Europa e Unione europea",
+                "priority": "europa",
+                "link_kind": "aggregatore"
+            },
+            {
+                "title": "Il Premio Sakharov 2026 rende omaggio alla CPI e ai suoi funzionari | Attualità | Parlamento europeo",
+                "date": "2026-12-15",
+                "source": "European Parliament",
+                "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNakpSZUdOb0gzLTIyZnc1N0swMjFqci0tQ3daNGdxcTd1ZDRsMEJ5X1hOVlVqTm9nRlFEbWc3WExGbFoxYUl4VVJjdzU0TGFqV2xRSV83NjJqcW5LTGx5VFh3OFg3U2RSUUpwTmctY3FqMnlJeXc2Q1kwMGNMNk1qLU5rLURiMjBUNEU5ZGtDTWpfVUwwd3Mxb0QtUHZrR09SWlBTN3RzSkF3NE0tQWYweFV3MUkwTkNWVzV0eUdwUy04VHhqdTJLS1AyZDQzMGc?oc=5",
+                "category": "Europa e Unione europea",
+                "priority": "europa",
+                "link_kind": "aggregatore"
+            },
+            {
+                "title": "EP TODAY | Attualità | Parlamento europeo",
+                "date": "2026-12-15",
+                "source": "European Parliament",
+                "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNQllrQWpHejFDMWx1M0JZT1AtN1J1SzQ3SnBqZXhQM0dRX3FIU2FLVWdUbzloNmxTWWxleTVtQjdLeXAyeXBXRzJGM0FqZjZMQVZ1b0ItaWw1ZWlJbWg2bTFwLXJTVlJTeWcwWXNncGhRM1dGTm4tYmVaMy1FQmJOeQ?oc=5",
+                "category": "Europa e Unione europea",
+                "priority": "europa",
+                "link_kind": "aggregatore"
+            },
+            {
+                "title": "Council reaffirms importance of EU’s maritime security strategy",
+                "date": "2026-12-15",
+                "source": "Council, European Union",
+                "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNYnJaYWpuWVVKWUNNUG9OM0g3OTh4S1NhUkowWUxYMVNDZUdsUHdudmRybGlJNV9faWp4V2RVVXpyQTdkMndGT3lqdVNvNUxXc2s2MGtQbU9Wa0FhSnhTbE5xU3VZVlRSZDNIbVBnd3NnY1FwaDF0NnZhWVl6VjVQRHB1dHZNcnBiQnR5eDZ1MGQya0c2OVduTG9rX0RydnRmbnkwQVZYRmt2Z3RlVUxHRmFESXI2ZG1LLWJHZi1NWkxkQWJpdXFQQW5MOA?oc=5",
+                "category": "Europa e Unione europea",
+                "priority": "europa",
+                "link_kind": "aggregatore"
+            },
+            {
+                "title": "Enlargement: EU and Montenegro provisionally close accession negotiations on financial services and transport policy",
+                "date": "2026-12-15",
+                "source": "Council, European Union",
+                "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxOYVhCMEpfcE1Hb1N2RUZOdnBINjk5YjE2T1JHa2RBUVBRNVQ2eFVzaEdNenVzYmluUmFjTzBmdENDN3pPTjN0SHZnbnNCZVVlSUlsQ0hMaXlycENUN1FoSmRVNkw5N0p5c1FyTVpSTG5GeXpBaWhjU2tZM2lWNUp6c2Z2azBXZ2FHSUtocEhTdXp0RDhWazE1SS03ZWRiczVoY1kxQzJVZlpHM0tWemw1NW93VWp0TWptWVA4X3dCcnF4c1pfU3NKQV9ybG9RdzBEZGtydWg1dm1PNXExZzZ3UEZnOTFMUVhFZ2dtZl9tMTdLMFU2Q0xKemJzckNwNElPbFFaUllNblZ3N3h2alZXTA?oc=5",
+                "category": "Europa e Unione europea",
+                "priority": "europa",
+                "link_kind": "aggregatore"
+            },
+            {
+                "title": "European Peace Facility: Council adopts assistance measures for Bosnia and Herzegovina, Ghana and Montenegro worth €95 million",
+                "date": "2026-12-15",
+                "source": "Council, European Union",
+                "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxNdkxub2JoQVVIcnZIaGdZdWxLWkp5UUhFNFNWY3lOOVZ4dXB1TWY3ekRXU21QalR3X1B3M1RMU0lzUnhaSEZ5V3dIa1VpcC1rWXQ4amZTWURmTERhYlV6MlBaWWcxSlNZcmRHRUk0emlNNHJUTnM2WDg2bjczRVNqb19lN0hVS3dNdG12VWJPbkhVUlBBVzl5UVhmWTNxYUhPTjBKY2ZST01RNE9WUDF1RmFxMGN6OGxIQkpnZUhITkp1RXVTVEd3RGc2LXhoNnpLakk2U01IUGRRYUFKeThqNlFya2VhZU82RzZxbHpCdU9RSWlPVllDeWxBQlFmMHRHaWQzVGw5RFFwVVgtUWdQYlJYeHNQUVRPUFMw?oc=5",
+                "category": "Europa e Unione europea",
+                "priority": "europa",
+                "link_kind": "aggregatore"
+            },
+            {
+                "title": "Enlargement: EU and Albania provisionally close negotiations on intellectual property law, and fisheries and aquaculture",
+                "date": "2026-12-15",
+                "source": "Council, European Union",
+                "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNUmFzblZCQm5HY19yaS0xM3B3RTB4c2ZNVnJkWTF3cF9yblJvME51S210ZjZGUjdiZVhjY2dWaThIWkVCUWNoQmZGR2s5MktPa1E3S2U3TER1TmlVZXdnM1c5b0ZUTDJ1WTM0V3Nkc3REeUtqaWNWVWxEX0s4U1lTZHlmSDNxMDgxcFh1WmtzMGtRQWwzbTZwYU9ZRXNNX2RUSkY3RFlxdjVURWJKeEQwS3pzZE9SZUxYa3A1S3NtNEpKLWNlLWJJUUtoci1OUk41TW1vQjVYbDc1bXNhV1d3UUUybFQybjVjcEEzSlFqeFlxUUFsajVoWkprYkRsLTQ1ZENhN3VMOHl0dVp0RkNLYTgzOEM?oc=5",
+                "category": "Europa e Unione europea",
+                "priority": "europa",
+                "link_kind": "aggregatore"
+            },
             {
                 "title": "Avviso relativo alla attivazione del nuovo portale di gestione informatizzata dei procedimenti dello Sportello Unico Edilizia (SUE) e del Settore Urbanistica | Città di Aprilia",
                 "date": "2026-12-14",
@@ -1423,40 +1846,13 @@ window.UDCLocalData = {
                 "link_kind": "aggregatore"
             },
             {
-                "title": "Approvato Avviso pubblico Determinazione n. G17666 del 11/12/2026",
+                "title": "Gestione impianti termici – disattivazione portale telematico e nuova procedura dal 1° gennaio 2027",
                 "date": "2026-12-14",
-                "source": "Regione Lazio",
-                "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPWmdpeTE4Q0IwX2YwRVlSRk0yS2oxVEZRRVNlY2RJVkNXTU5iektlYjEwaGs2YzZNMVZHc2lJOHNJSENDeXcyQmkwOTV0WDV0MUhOYTRYcWhuRklXdTBMVmpnR0x6bzJiZkc1Y3FHY0RWR0dEa0k3akZBUzQyUDVsRlJR?oc=5",
-                "category": "Regione Lazio",
-                "priority": "regione_lazio",
+                "source": "Comune di Aprilia",
+                "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOenowMWlhbXo1UE5sUHNLbFNQdE4tcVh6UVkyd0Rva0VNOVdScWdBNnFjWDNHZzlxZHluTXVsUEVEeXVpUHlXMDJXYnJmSnhPb1dEYTdkUl9DTm9uXzc2bFB5dDF3emlxWk5WVXhLX3BhOGhCN0FxTWhkZDRuYUFoRlFRMVdQb2ZOSWZJMzBtQ3JEZktONkJjU2Itc0NqRzNvWEZ1MzA4dzRMQVdwaVVveHVrZXBYdU9GUnBYdzZTRm14UVgw?oc=5",
+                "category": "Città di Aprilia",
+                "priority": "aprilia",
                 "link_kind": "aggregatore"
-            },
-            {
-                "title": "Notizie da Palazzo Chigi",
-                "date": "2026-12-14",
-                "source": "Governo.it",
-                "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQUjdnUXVFZlJPVHZjeEFQMDhscmdiQTFwTmkwdThRY2VOZm5aMGc0RlpMQTY0Qm5xcUdtcktfLTlraW9Xc0sxcHEwTmltWDlpZ1BWMUwtU19TZGUxUVVRVFk5dVZRS1RIeEdZYkJPQWZ1S1YtdXBCbTRTOEJYTUkzbmRiU1ZpbnU3dk1vOURQUWpQVURNWGFLLWNMb0xXYk9remZDMXJJS2pJNjBuekJwVl9rWkRWR0FCZm5SWVVhMXozWHZSc1psYlMxZzY5Zw?oc=5",
-                "category": "Italia · notizie nazionali",
-                "priority": "italia",
-                "link_kind": "aggregatore"
-            },
-            {
-                "title": "Proroga del termine di presentazione di manifestazioni di interesse per la nomina dell'Organismo per la parità",
-                "date": "2026-12-14",
-                "source": "Camera.it",
-                "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9tckJqdHotUnN0WU1UNkxsREQ1YU5NNDh2SHR3U0dmQlBDZVBrWldYQ3BobWpLbkVFOHdwZWdKUnBuVUZOTlIyXzFseTNxeGNJZWpMNG0ybS1iOTVNNHJLOWF0MlNXZ2F3dElSVjh2cw?oc=5",
-                "category": "Istituzioni italiane",
-                "priority": "istituzioni",
-                "link_kind": "aggregatore"
-            },
-            {
-                "title": "Press release - EP TODAY",
-                "date": "2026-12-14",
-                "source": "Parlamento europeo",
-                "url": "https://www.europarl.europa.eu/news/en/press-room/20261210IPR49321/",
-                "category": "Europa e Unione europea",
-                "priority": "europa",
-                "link_kind": "diretto"
             },
             {
                 "title": "Politica | De Poli (Udc): «Il “campo largo” è una coalizione instabile: immaginate un governo ostaggio dei diktat di partito e dei personalismi»",
@@ -1468,12 +1864,12 @@ window.UDCLocalData = {
                 "link_kind": "diretto"
             },
             {
-                "title": "Gestione impianti termici – disattivazione portale telematico e nuova procedura dal 1° gennaio 2027",
+                "title": "Approvato Avviso pubblico Determinazione n. G17666 del 11/12/2026",
                 "date": "2026-12-14",
-                "source": "Comune di Aprilia",
-                "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOenowMWlhbXo1UE5sUHNLbFNQdE4tcVh6UVkyd0Rva0VNOVdScWdBNnFjWDNHZzlxZHluTXVsUEVEeXVpUHlXMDJXYnJmSnhPb1dEYTdkUl9DTm9uXzc2bFB5dDF3emlxWk5WVXhLX3BhOGhCN0FxTWhkZDRuYUFoRlFRMVdQb2ZOSWZJMzBtQ3JEZktONkJjU2Itc0NqRzNvWEZ1MzA4dzRMQVdwaVVveHVrZXBYdU9GUnBYdzZTRm14UVgw?oc=5",
-                "category": "Città di Aprilia",
-                "priority": "aprilia",
+                "source": "Regione Lazio",
+                "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPWmdpeTE4Q0IwX2YwRVlSRk0yS2oxVEZRRVNlY2RJVkNXTU5iektlYjEwaGs2YzZNMVZHc2lJOHNJSENDeXcyQmkwOTV0WDV0MUhOYTRYcWhuRklXdTBMVmpnR0x6bzJiZkc1Y3FHY0RWR0dEa0k3akZBUzQyUDVsRlJR?oc=5",
+                "category": "Regione Lazio",
+                "priority": "regione_lazio",
                 "link_kind": "aggregatore"
             },
             {
@@ -1486,10 +1882,244 @@ window.UDCLocalData = {
                 "link_kind": "aggregatore"
             },
             {
+                "title": "CPI: chiusura pomeridiana al pubblico per i giorni 24 e 31 dicembre 2026",
+                "date": "2026-12-14",
+                "source": "Regione Lazio",
+                "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOTUNEaWpJRjVYYXMyTGc1TTZTR2tBTzlJSnAyYWtMQnRraHdNTVNOeGd1NE5Xc3Z6VXhPMVEyQWtxbHgwb0pyYThXSVlDQ2lVMEVTbTdldmJuTXFkelJSX2pNelBLc0tEYWxBT0tYV29naFlXeEllM292eHliaHNXelAwSUM4VHB2Y1dF?oc=5",
+                "category": "Regione Lazio",
+                "priority": "regione_lazio",
+                "link_kind": "aggregatore"
+            },
+            {
+                "title": "Newsletter dell'Ufficio RUE",
+                "date": "2026-12-14",
+                "source": "Camera.it",
+                "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB4TWZ5dnIwWFh2cVNMNWpKX0RfM2NrVVFwQnJKYVNOQVZ3TWFBR2dHSDdMWUhhTnRNRHRHX0VlVmlSR19wZHY3OVNNNEpUdFc3MjVxeGFhem9hYjNwd0JXRE5HVmp1QVFlaXo4UUZuOA?oc=5",
+                "category": "Istituzioni italiane",
+                "priority": "istituzioni",
+                "link_kind": "aggregatore"
+            },
+            {
+                "title": "Avviso MAB 2025 – Linea B: Acquisti ed Azioni di Ammodernamento Approvate le modalità di rendicontazione per le Biblioteche.",
+                "date": "2026-12-14",
+                "source": "Regione Lazio",
+                "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNUHhqU2hCMkZYY3JsX0VXakZsQ1FqcXVvYXFnU09uem13Yms3TTBISnhOc0s2MnkyVTBzbGcyR0ZTekxobVk3RVhoRkFhbGlna1ZZZDlETTNkazJSb2FjM0NVQnJxclc5U0t4MTNFTzVfN2Y1RGxiNzY5Q2lxd2FkMFh6NFhieU04ZW1EdllRYmVWYXFkUE1wMFZ6TGh5cm5sSmtPd2U5TVZoR2sxSGM0b0hmZE1PajF0MF9nZERJOERBTkFVSzE0?oc=5",
+                "category": "Regione Lazio",
+                "priority": "regione_lazio",
+                "link_kind": "aggregatore"
+            },
+            {
+                "title": "Covid, audizione Guerra - giovedì alle 12 diretta webtv",
+                "date": "2026-12-14",
+                "source": "Camera.it",
+                "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBsbFVRXzNYa3BlVWZla2dCRWJwUGJhM0FPU3JyZ2lSeEd3NEF3Rm9DbGRHelBDem94OUJDN21Hb0xPNU1LQlVBLTVwcGd5bG9ZeTZFckRWWkoyTmoyRF9OcWQwR1U5OGs5dTJlZlg4OA?oc=5",
+                "category": "Istituzioni italiane",
+                "priority": "istituzioni",
+                "link_kind": "aggregatore"
+            },
+            {
+                "title": "Avviso Pubblico per l'avviamento al lavoro delle categorie protette presso datori di lavoro privati per l'ambito territoriale della Provincia di Latina",
+                "date": "2026-12-14",
+                "source": "Regione Lazio",
+                "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPMVlzZUtoaGh5aF9KMlNPM21jTDlQZHM5MU5Za0dIeDFLWmU1dUlyTjEyWWpiN1A3VmlPOTlCbW9XR0R2WERIdWRBTjhMWjRUZmVablltWmpwbC1nZ2lUdGZhWUZkZGh5dW9OenRhc2UwaTNMZ253NW95Zm02QVloX05BcmVVSFFPdDRMd2dLNjhaeWxqX2lvOHNRZw?oc=5",
+                "category": "Regione Lazio",
+                "priority": "regione_lazio",
+                "link_kind": "aggregatore"
+            },
+            {
+                "title": "Audizioni su codice per la disabilità – Martedì e mercoledì diretta webtv",
+                "date": "2026-12-14",
+                "source": "Camera.it",
+                "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBwdGY2MWphS2ViMUJFMGI5RldpZHp6NEt0ZDBmY2R2dWJVNjdQbE8yQUJhN0lwWkRxQm00ZE5tNm5CWjNrLThrMl9Cb0xfWDhjYTRSR2VHOG8yTmgwQ0dXVEd3NEU2ajdHWjI1TlpyRQ?oc=5",
+                "category": "Istituzioni italiane",
+                "priority": "istituzioni",
+                "link_kind": "aggregatore"
+            },
+            {
+                "title": "Audizioni su crisi comparto olivicolo – Martedì alle 12.30 diretta webtv",
+                "date": "2026-12-14",
+                "source": "Camera.it",
+                "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9pWGdzV3dMUUtNRDhqNGQyNkdPTmRGSzBCXzFlMlFrd0Z5eWtYeVlPRWlHbjFCQjA5amsyQWMtZlRmQVNHQS1rVmt0c1dfQUdFRGhDNS1XQl84YzhIbzlKTk5kUWFyMkxkalhYOHVacw?oc=5",
+                "category": "Istituzioni italiane",
+                "priority": "istituzioni",
+                "link_kind": "aggregatore"
+            },
+            {
+                "title": "Assemblea ex parlamentari: omaggio ai soci novantenni - Martedì alle 9.30 diretta webtv - Saluto di Mulè",
+                "date": "2026-12-14",
+                "source": "Camera.it",
+                "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5VajJsaVNQa2lOdWdGWWlEbGdfVXlNcFYyS2FoNW93ZmQwUDdPSFJUOWNXN2VvWWdYNVNoUHBjMFBGd3dzYnZDd1N1aFJSQWZUQTVJU3paWi1MTUl2WWpvTEtGOVBxcUZQNVZrWm5tMA?oc=5",
+                "category": "Istituzioni italiane",
+                "priority": "istituzioni",
+                "link_kind": "aggregatore"
+            },
+            {
+                "title": "L'Europa a Montecitorio. Calendario dal 14 al 20 dicembre",
+                "date": "2026-12-14",
+                "source": "Camera.it",
+                "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1lTTN2ZVVIcGgtTUJhZ3BwMURSQm1MMTdFV3RHdXY0MnRyWGVqaldiT2J5b3V3aXVFa3dvMlBEOFZiTGVQUW8xV21mZkJOek9QMTNMSXh3bEdKVDBWMlUyYWtlaG1meU56dW9UOW1ZWQ?oc=5",
+                "category": "Istituzioni italiane",
+                "priority": "istituzioni",
+                "link_kind": "aggregatore"
+            },
+            {
+                "title": "10 anni di diritto di sapere - Il Foia alla prova dei fatti - Martedì alle 15 diretta webtv - Saluto di Ascani",
+                "date": "2026-12-14",
+                "source": "Camera.it",
+                "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1uVDFaYTBFbUZXWUtPVkxUMmVoZjgxb1phUll6U1FxM1owdWtSd2F3ZHVYYnB6WXc0SWhrcjJVbFBZVVhRRE1YSTlWVFdYMHZGVURaSGxZYXVoRWFPNUN4T3NpbjBrd19PUW5EbURfRQ?oc=5",
+                "category": "Istituzioni italiane",
+                "priority": "istituzioni",
+                "link_kind": "aggregatore"
+            },
+            {
+                "title": "Notizie da Palazzo Chigi",
+                "date": "2026-12-14",
+                "source": "Governo.it",
+                "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQUjdnUXVFZlJPVHZjeEFQMDhscmdiQTFwTmkwdThRY2VOZm5aMGc0RlpMQTY0Qm5xcUdtcktfLTlraW9Xc0sxcHEwTmltWDlpZ1BWMUwtU19TZGUxUVVRVFk5dVZRS1RIeEdZYkJPQWZ1S1YtdXBCbTRTOEJYTUkzbmRiU1ZpbnU3dk1vOURQUWpQVURNWGFLLWNMb0xXYk9remZDMXJJS2pJNjBuekJwVl9rWkRWR0FCZm5SWVVhMXozWHZSc1psYlMxZzY5Zw?oc=5",
+                "category": "Italia · notizie nazionali",
+                "priority": "italia",
+                "link_kind": "aggregatore"
+            },
+            {
+                "title": "Attività produttive, interrogazioni a risposta immediata – Ministero delle Imprese e del Made in Italy",
+                "date": "2026-12-14",
+                "source": "Camera.it",
+                "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA4cHBfOV9DVThkdzhqdjg4clZVdTBYazNQZ3B5cnFIS3RXSGNQS3NnYzBzU01NT2ZUdWR6S1N1Yk4yaDdQbUZEamUtYVpPMS1xY0d0T01pQXJnT3dyVmJPd2tEQlRrUktvcUZYZkJzcw?oc=5",
+                "category": "Istituzioni italiane",
+                "priority": "istituzioni",
+                "link_kind": "aggregatore"
+            },
+            {
                 "title": "Terra dei Fuochi, la conferenza stampa al termine della cabina di regia",
                 "date": "2026-12-14",
                 "source": "Governo.it",
-                "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQY1BCLWN1RktOSUx4aEI3ZTRQMEtmUXlsSzNsTTByQ0JEWTNnbVFjYm1HalhzRGg4TVROd2ZkWGhXSUk5R281cHpkWXJObl9vdTVnZV9kTERVc19QNUs2YS1QVzFORXBSSkkwLTJsSmF0VWNEVzJ5ci1FcGtPWHpQd0JaTVNDVEJfX3E2eFhqLWJ2ZG5wQUNjSUFKb1NwUUFTZTNWZFF0M01zOXhz?oc=5",
+                "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1WcFlfYWIwcHZjNzZrMmJwTDh2alBnbmQyZ2NYRnlfYmJ0NzVxQl9FQUlRQW43S1h1WHRQX0hDS2lfLUx5SmtMTjhFdGo?oc=5",
+                "category": "Italia · notizie nazionali",
+                "priority": "italia",
+                "link_kind": "aggregatore"
+            },
+            {
+                "title": "David Rossi, audizione del giornalista David Taddei - Martedì alle 10.30 diretta webtv",
+                "date": "2026-12-14",
+                "source": "Camera.it",
+                "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9BN0o0MGhISVM4N1Y3V2g4V2pjSURkV0dwSGlVXzZsSG1iYTRtVGMwR2tabENncDdtajNfbWN2LTJIVmo3OGpZRkxITXJuRWt2cXF2YVVrT19TZmlWekI4d3FaUWZoX2RrMURHS0MyZw?oc=5",
+                "category": "Istituzioni italiane",
+                "priority": "istituzioni",
+                "link_kind": "aggregatore"
+            },
+            {
+                "title": "Wwf-Greenpeace-Legambiente, gravissima la politica italiana sull'Ets",
+                "date": "2026-12-14",
+                "source": "ANSA",
+                "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOdHUzR1BVWFdvLTJ3VGp3bHRjWTlKWXdtVFR6NmtJSjhHMlVia1dwT0VaLTUxeVh1cGU4VENIYl9VTUM1MlpjYjE2Z1d4eUlwZmhRYzAtb2lzMGtqbGZ1Tmx3bnlpV1FqM0lHNU1KbWl4c3F3aHlaZjIyNG5uV2xpdTBXdXhHcjJYUGZ3YXY5RFlYc3pjTjVnOFhsNHI0LV8wSTh4YUVmNGFrMEx3VzR4MGc1NHQ4VDd4cEw5ak83ZXl5eUhLZ3ozUnE3aEx4c09PWktfM01STDRSY2xudGJZR05MMWNYc01tTkFHRktVbjBUVGNJRzA0dlNnTGZpREF2QjBfS1dCMNIBhwJBVV95cUxOdHUzR1BVWFdvLTJ3VGp3bHRjWTlKWXdtVFR6NmtJSjhHMlVia1dwT0VaLTUxeVh1cGU4VENIYl9VTUM1MlpjYjE2Z1d4eUlwZmhRYzAtb2lzMGtqbGZ1Tmx3bnlpV1FqM0lHNU1KbWl4c3F3aHlaZjIyNG5uV2xpdTBXdXhHcjJYUGZ3YXY5RFlYc3pjTjVnOFhsNHI0LV8wSTh4YUVmNGFrMEx3VzR4MGc1NHQ4VDd4cEw5ak83ZXl5eUhLZ3ozUnE3aEx4c09PWktfM01STDRSY2xudGJZR05MMWNYc01tTkFHRktVbjBUVGNJRzA0dlNnTGZpREF2QjBfS1dCMA?oc=5",
+                "category": "Italia · notizie nazionali",
+                "priority": "italia",
+                "link_kind": "aggregatore"
+            },
+            {
+                "title": "Infanzia, audizioni Lasorella e TikTok – Martedì alle 13.30 diretta webtv",
+                "date": "2026-12-14",
+                "source": "Camera.it",
+                "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBHdUctWHpDN2VOaW9zX2hjYVBYVzdJY0sxNkVCTUJadjlfUEs1c2lUX2FEZlBwbkt4UWxFT1hTTlBoUkxFYjZpSkFBeU1EejVPX3ZmdkhHVUhkazROTjYweVBhY2FjUEtud2dPTkpkRQ?oc=5",
+                "category": "Istituzioni italiane",
+                "priority": "istituzioni",
+                "link_kind": "aggregatore"
+            },
+            {
+                "title": "Mafia: commercialista indagata è stata vicepresidente Forza Italia in Sicilia",
+                "date": "2026-12-14",
+                "source": "ANSA",
+                "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPZmVEMEw4bkRBSHYtMmtzR241S0JjRjB6UURScW5haE0zMTM5ME5YUmVrcmc3SjZKRjdmUXQzWG9XLVU0eldxcThVOUl6VWlBcnZ6M2Q4al9IdmJ0MWc5WGlmd3QwZm9fT3I2U2VYYnhjQlR0SWg0bUFMajVWNjR3WTdYdDI2eVFfQ0VtZFN4cHphU01kN1ZUa204RDcwV2dKbEdSY3l4dXVLYm5mbjVMM3dULU41Uy16ek5XZkpudElyUWdTOHF3dENXMC1GazE0N2VheUJhUEJBQkxrbTUyUVJIR2x6RWFzb1Y5X0V4azZncGczQVNENtIB_gFBVV95cUxQVGYxOF9iam4xVjRybmFIZTl0M3ZuWURNQi1ycVpGQ05fdktabFZDa2I5X2cyRmo3cjd4U1RtVjB5emR0NnRJaXhSSDlYRlVwUU1PdHNWaFlDVjdHMFZIekhQamNuUTJUWUtUeHJxOGp3WmhZWjdzLVY5dW9VOXFhb2ZZU2w0MFJ5c3MySlpER1NvRzBBcDFBVVVfUUQ4YUFIb2M0S2NOT2dnNm1WLWFiYjYxdkZqSmd0clZ3ZUI3VVVGdU42RldSM3MzZWJXZVF1eWpwbkNad3J5aVBmLUVpWEpjLWlEMm04clE4anUtaUFRU0l3c3JWbm5IYmQ0UQ?oc=5",
+                "category": "Italia · notizie nazionali",
+                "priority": "italia",
+                "link_kind": "aggregatore"
+            },
+            {
+                "title": "Audizioni Commissione Femminicidio - Martedì, mercoledì e giovedì diretta webtv",
+                "date": "2026-12-14",
+                "source": "Camera.it",
+                "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1GNDAyMm9BTkpGdGY0cjduX0N4bmlRVUJuUl91U3o0aHprM0Y4dVIyell4WV9XMlFWWE1OSUFOdlZuM1ZOajZhRm9XTkdqaEZQenNrTEs3UXoycDY0WE53RXNRRXdxNE16QTdJLTNkTQ?oc=5",
+                "category": "Istituzioni italiane",
+                "priority": "istituzioni",
+                "link_kind": "aggregatore"
+            },
+            {
+                "title": "Giovani creator, impegno su guerre e diritti 'ma la politica li ascolti'",
+                "date": "2026-12-14",
+                "source": "ANSA",
+                "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNd21odGdmeEpSdFB6Vm5KMHJzUV9FdnJQREhNNzlIb0IzLU42b2ZubHB4aDRuNzhxTmxpOGhqT0tlRlZlMjc1a3M2ZmMyVkx5R2VRUjV1cGctNHMtWVR0VFlTb0hpR19ZWU83UXVJZzdmR3pvVDQwSW1LWTF3eHBDcTlsYjJqajRkaFJNRUlGOHQ5Z2tHaEVfaW0xOUVZVlBlMWgybzR1UWdDUTNRSi1KNTlTRTBNalF6dDc3RUV5bDk3aDAyaGJDekVkS29pT1diVWJsVTRlMGJ4V2Y0WXYwWENBai1JQTBxcEJ1ckVRS3fSAfYBQVVfeXFMT0VORUZEb1lia0k2YkZ6dlNrbjIyVVk3LVRRcjNiWmpYdWJucnNaQTIwVkdBSzMwMEhoTnMxU0p2MG9TWTNzbGJQcTljbDZEWHkwcnpyc0xRdDJhRWliQXE0cDlkSmNFOENWdkhYWnNFc0tCR0p4bzlYY05UcV9LQkxvdlhrRFdmQXdNb1UtSDdpVHVOaDIwT1g2MWJ6NTdjZ09jbWg4LUdpOXc3RmhUallBYTMyRzZNUFpQcGdPYmUyRlk3ZWRFUVNKREdNWWp0RmRsM2plSVV3VDhKN3FCVE0xQVhuNF9vQ0E4WVY2SzRqdzlUdmN3?oc=5",
+                "category": "Italia · notizie nazionali",
+                "priority": "italia",
+                "link_kind": "aggregatore"
+            },
+            {
+                "title": "Premio Laurentum per le Arti - Martedì alle 17 diretta webtv - Saluto di Fontana",
+                "date": "2026-12-14",
+                "source": "Camera.it",
+                "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5GSmZkUm5CM2NWUW43ZG8xWVZiZkFHTllxLWM3M0k5S0x2RTY2TE9tR1BiMTg0WDBGMXJYbEhEaEFSQXhVMkhLaW9OYjRGVm15eHFRUmFEN3VPVWpSY0hJLWNPTjczM0djd1ExMUhYbw?oc=5",
+                "category": "Istituzioni italiane",
+                "priority": "istituzioni",
+                "link_kind": "aggregatore"
+            },
+            {
+                "title": "Consiglio regionale, la settimana politica all'Emiciclo",
+                "date": "2026-12-14",
+                "source": "ANSA",
+                "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQZXhDTGRhamhPcUFVbUNidG1qbFlCZ3NTU1pTQ05keEswTkNNY1Z4ZEdMcktOdmNwU3dFV29OQzNkV3VIakVTZEVoZGJWUEgxeU9rSnRad3I4Y29HYmRkUEZRajRmWVNrd0prbjR2V2FfNzNwV1ZsNUh4RGRGNUFaWUlmSnpTbkhydmN4WmNjazN3M2VEcno3TXVhWTd5YzJpa0ZNVmJFa05sLUk0LTJwZFp3aGhaWWt3a0dKUjMzamZHUDFKMmRiUk1BWFNpcUlNMzg0QmdBRjF4OHhiOVZSTVp0bDd2ZTTSAewBQVVfeXFMTmI5V2xQUk5tazBCZ0tEOUsxRTlvZmRKcTNQNUdnTExkVm5TNEFlWUttaFNzOEtDbGJ2akZibHZpam1PZ3puRW9NMy1BNmZTU3h5a1JjcnBkSm1uQ2N5NTJ1NVB6NEhHaVFrS2l1akF2R1pmanpRSGdqT0RhQ01kNGFjZmVDaWxteThUTXc2NnRIcU01Y2c1cVBRQkpuR0tCOS1hTmRqVlRDbTkyU1FhaWVOS0lKX3ZKVXBrSnQybmNlX2p1X1hCMDNqd0o1VC01ZENuWXM2VW9BVWlJWVFONm5jWWJRbVFtR0hDRlI?oc=5",
+                "category": "Italia · notizie nazionali",
+                "priority": "italia",
+                "link_kind": "aggregatore"
+            },
+            {
+                "title": "Audizioni su codice amministrazione digitale – Martedì alle 11.15 diretta webtv",
+                "date": "2026-12-14",
+                "source": "Camera.it",
+                "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBtVEliQWxJSDBTRW9kVzItTElSUlFqWjZ5WTJaYlBIU1VQUUFSUFRKOEtjOXhsYmZHNjlvYlZNVEt4RkdQN0Jzb2FBZUlmc3Mxc1NMNkRjWHpkNExMUkc4QUxLdmhxQk1oRnB4RVFRNA?oc=5",
+                "category": "Istituzioni italiane",
+                "priority": "istituzioni",
+                "link_kind": "aggregatore"
+            },
+            {
+                "title": "Perché i giovani non scelgono l'Italia",
+                "date": "2026-12-14",
+                "source": "ANSA",
+                "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNaFdERDVPZzF0VHBhcFM4U3YxV2h4RVJ3TVlvRTFUU0RSQkhKeGJ6NmdndkY2RV9BMS1uVEZjUmttaE5JZ0hiakhhLWxaNkdMdTZLY0s1SnhpUHM5YTNPR0hxcjRfTzA3aEViUlJDWkpHZHRxU3RUb3R4ZnJoZ2JqMjRlWVQ2SFpjWWZuQVZoMjNVN0htSDRMcFN1a1NMOVRMUi03S2tVTlEwak8ySnprS0t2OU1HM1p6a015bW5waE9FeXhDUWdzbDFqbTF0bXBmTnNiUWxfQWVZZnfSAeABQVVfeXFMTnVaR1ljb3NDb1BhZmp2czY5ZURSTEwwNnU3Y2NLLXVIRHNXNkxyenp6T1hlXzN4U0d6aDBhZFUtdjdULVNhWDFWamhOY2lfaXphSmUwTl9EYjZYQk9DZ3ZuVG1fT3pOMTUwWjZ4MFE3SS03TEliUkdEbkdwOWFqd2NpSklNdkVZajVrV0FMMWlveEJneUgxQ3NqdFhQWmplRmczVGplaERiM2lSQ0luVmdtOE9fQ2duWkk0YmVkbUR6NFdLSEFESldxa1VaemFoQ0VjZWMxcGNmbHZnUXBkeks?oc=5",
+                "category": "Italia · notizie nazionali",
+                "priority": "italia",
+                "link_kind": "aggregatore"
+            },
+            {
+                "title": "Audizioni su responsabilità amministrativa persone giuridiche - Martedì e mercoledì diretta webtv",
+                "date": "2026-12-14",
+                "source": "Camera.it",
+                "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5wR3Away12UFplOExabWNNZXlSNUROZnVibk9WZzIwWURuNXltUkluTFZPUG9peGpFV3RpS3hfSUh3V2hOdk9iTDBmdGpNVUVIeGE5dzl6SExVeUJNNjZPMUdsTHVxcHFJLXdnbmo3Yw?oc=5",
+                "category": "Istituzioni italiane",
+                "priority": "istituzioni",
+                "link_kind": "aggregatore"
+            },
+            {
+                "title": "Free-Italia Solare, 'bene rinvio Arera della metanizzazione della Sardegna'",
+                "date": "2026-12-14",
+                "source": "ANSA",
+                "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQb2QtclZ0elR5dGJlRlFzcVU2cVd2eDlzckstWXVnamRldnk4a0xTVk1jNW5TNWcyWVpvVmw3YmhXWFRDMHBGTlNnOUVJQjFOdkVoeEg3eG5qTnJMcHc0aU41UGotNkRoVHdZRnlhVkJoeXJVeVZ3WUtPMWdxTW1BTng4c2RBdzlDcG1VczNwbV9oZXVVV1FwTkRBR0JlNEQ0NEtUajFha01IQUUtTEZxb1J2UnBYVTBNS25MbkRYTWU0NVNEZGc0U09paVU2UnY2VXltNm1ORERqOEpjNGRYMlYyTTd3YURPWk9EZmRvNFpBZWFv0gH6AUFVX3lxTE54V0lNekdVT3AzTklEWGVST0txNmM2SFphY3MyWVppeWpPYVlBdjltUFd1LTdPQmN4bElaNE9mSVZaaVhrVUZWTHppNDlpVWtmcnpCemN4blpPMVJia09GZ09Yck51UVdBRUxuOEJHS2k2VWg3SXE2R19DWUMwOUxuZEhxUEhCdHd0UXBSWWM3aTZxeFJBNHl2N2xiU2xpUDM0eS1lUEduVEdFdGtHeGVNdjJFanZkbU5rNU5saG5UTHRIVHhGYlA5LTVXa21SWkl6ODJKUmV2MUVwbl9vMHBuRnhlNDZicXAyTmZwamRnODVFbE15dkxSelE?oc=5",
+                "category": "Italia · notizie nazionali",
+                "priority": "italia",
+                "link_kind": "aggregatore"
+            },
+            {
+                "title": "mobile.camera.it",
+                "date": "2026-12-14",
+                "source": "Camera.it",
+                "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOcE40NTJvUzZBNVNEa2JVNUE3VDB5Sy1ta1J1eFJwbTRxQmJLa1BQRzdSYVp5QUp6eEJJNG9IQTJ4OEtTWFdOOXJCNHlqS1dtUFhtdUpWZzJ5UG9uLVllT1ZNWF9zZ3dMbDZHcncwVEJfVWJpd2pSRURvak1OUlJoZFRfYWxXdmlkTS1qRVM0ektXU3dpb1V2NFdZaGxKdVNhV3dfMDUwSkFNcGstQUxqRTdCLURRdWFVLUlTejlSdVpZSlRHTmJ3eGpOYjI1YU5ZWVd1eGZURUYwYXBzTWxrck5LbWw2SHhxYUIweExLYzBGU19YZ0NZUTEweXM3OXlwUE95UjhzZm9vTjQ?oc=5",
+                "category": "Istituzioni italiane",
+                "priority": "istituzioni",
+                "link_kind": "aggregatore"
+            },
+            {
+                "title": "Louis Tomlinson in Italia per due concerti nell'estate 2027",
+                "date": "2026-12-14",
+                "source": "ANSA",
+                "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOeExicDVIaVlOazBNT09hZ1VwT2dlbUFxOTNiaW1iWDJXQ2N4OUFEaHk5a0hraUczZVNvaGVNdUR5ZU1NdmVJMXFmVkJORWlXYnV0RHB4b0pZZThkMm9KZnQzQkxJUFcxRG1IQ2FSNmlxV29BSWRqejgtelMzLTRRTVRETVBDLXZZbFZ0MFd6RGlVNHJGc2x1X1NzaW9pckxXV0hkVkx1Zll6eDR5bnQwa2x0VzRHVmdjMzZNRzZCV25IdFNhY0NNSkZadXRXY09LM05oZDVzYnRVOW1xT1g3UnZxUkRUX280TW40eHFKRWHSAfYBQVVfeXFMTWNzU3hUb3hXUlZuVFBwRk9pbFpvUjhwQ0ZSOFpQUzN4RlJ6cnBKX0JuWDlYTmdRMmQ1dmlicmJ5WWJMWnBIenFDd0xyM3c4WTlSSFMzdGxNT2NYazVjWXpoWUZBVE9jXzJZTGlMcF9fTERYQXNMaW83ZmN0WDJVT1VrSkRRV0hpZmpkanJ0X3RocHBNbzBiQ1FubjBVNVd0dHR2OGlLaTR4VjFfZE12MVlZWkNHLU1ici1ON1BkUkstM1pLbFZMMjM0NTlSSnZMQlM2YkdjZXFUQ3dIVkhVZnZBOXM2WUZ5X0llS2k4bHdQdjlSYmJB?oc=5",
                 "category": "Italia · notizie nazionali",
                 "priority": "italia",
                 "link_kind": "aggregatore"
@@ -1504,291 +2134,12 @@ window.UDCLocalData = {
                 "link_kind": "aggregatore"
             },
             {
-                "title": "Press release - Press briefing on this week’s plenary session",
-                "date": "2026-12-14",
-                "source": "Parlamento europeo",
-                "url": "https://www.europarl.europa.eu/news/en/press-room/20261210IPR49320/",
-                "category": "Europa e Unione europea",
-                "priority": "europa",
-                "link_kind": "diretto"
-            },
-            {
-                "title": "CPI: chiusura pomeridiana al pubblico per i giorni 24 e 31 dicembre 2026",
-                "date": "2026-12-14",
-                "source": "Regione Lazio",
-                "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOTUNEaWpJRjVYYXMyTGc1TTZTR2tBTzlJSnAyYWtMQnRraHdNTVNOeGd1NE5Xc3Z6VXhPMVEyQWtxbHgwb0pyYThXSVlDQ2lVMEVTbTdldmJuTXFkelJSX2pNelBLc0tEYWxBT0tYV29naFlXeEllM292eHliaHNXelAwSUM4VHB2Y1dF?oc=5",
-                "category": "Regione Lazio",
-                "priority": "regione_lazio",
-                "link_kind": "aggregatore"
-            },
-            {
-                "title": "Giovani creator, impegno su guerre e diritti 'ma la politica li ascolti'",
-                "date": "2026-12-14",
-                "source": "ANSA",
-                "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNd21odGdmeEpSdFB6Vm5KMHJzUV9FdnJQREhNNzlIb0IzLU42b2ZubHB4aDRuNzhxTmxpOGhqT0tlRlZlMjc1a3M2ZmMyVkx5R2VRUjV1cGctNHMtWVR0VFlTb0hpR19ZWU83UXVJZzdmR3pvVDQwSW1LWTF3eHBDcTlsYjJqajRkaFJNRUlGOHQ5Z2tHaEVfaW0xOUVZVlBlMWgybzR1UWdDUTNRSi1KNTlTRTBNalF6dDc3RUV5bDk3aDAyaGJDekVkS29pT1diVWJsVTRlMGJ4V2Y0WXYwWENBai1JQTBxcEJ1ckVRS3fSAfYBQVVfeXFMT0VORUZEb1lia0k2YkZ6dlNrbjIyVVk3LVRRcjNiWmpYdWJucnNaQTIwVkdBSzMwMEhoTnMxU0p2MG9TWTNzbGJQcTljbDZEWHkwcnpyc0xRdDJhRWliQXE0cDlkSmNFOENWdkhYWnNFc0tCR0p4bzlYY05UcV9LQkxvdlhrRFdmQXdNb1UtSDdpVHVOaDIwT1g2MWJ6NTdjZ09jbWg4LUdpOXc3RmhUallBYTMyRzZNUFpQcGdPYmUyRlk3ZWRFUVNKREdNWWp0RmRsM2plSVV3VDhKN3FCVE0xQVhuNF9vQ0E4WVY2SzRqdzlUdmN3?oc=5",
-                "category": "Italia · notizie nazionali",
-                "priority": "italia",
-                "link_kind": "aggregatore"
-            },
-            {
-                "title": "XIX Legislatura - Commissioni - Convocazioni",
-                "date": "2026-12-14",
-                "source": "Camera.it",
-                "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQNG1SMTFabURXdGV2ZUNmdndHYXV6djljYUtRTV83ZjRmREtrSzBLbjFtQkstcy0tN0ZHU1BzOFdYTnRVdlZDVTdEOHR2LXpQSWFCWWd2azdRVF9VWWlfWC1SUTlmQjVkVUhwNUlXeldNeFAzUm9WZkhVWEVMVzh4T04wODQycDBPV0xkRGl4U2ZZUmZuQjlvZGhKNXUyZHplQWtZd2QyOWxnN3ZYTFFUdnBB?oc=5",
-                "category": "Istituzioni italiane",
-                "priority": "istituzioni",
-                "link_kind": "aggregatore"
-            },
-            {
-                "title": "Russian hybrid threats: EU lists eight individuals and three entities over information manipulation and interference (FIMI)",
-                "date": "2026-12-14",
-                "source": "Council, European Union",
-                "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPeUdMUTktNW4zaV9OUzRzUGdBSnRNdzI2T3JSMVQ0TmpJUDN6b0lIMXAtX3ZMSHBKUi1VYjVBSDB6ZTRyU2tQUXFyeWRCTlZXdVE1NnZsekVxTHM3ZmZENzJ5eWRHbXJWQ25iYjA2NDhlUGRZMk1EUFlycmFWZUJ6Z25DMGtzWHRhS3h5d01lVHJtMXAtOFNfcnpaOGlhcXVLVU1BSjUxLTd0QjRIUndvVlhLTXNZNGFUT3RTejhIZlhBbFk4U3ZZbzRvczZwLTlxMFpkU2dWZUJwRk5FZ0FFSThadnYtTkdiRFZ2dnBBeG55X21va283M3FpdnM3NW5SVTl3RkR5NTV4SEV1TkZGbW5peXlrQ1E?oc=5",
-                "category": "Europa e Unione europea",
-                "priority": "europa",
-                "link_kind": "aggregatore"
-            },
-            {
-                "title": "Avviso MAB 2025 – Linea B: Acquisti ed Azioni di Ammodernamento Approvate le modalità di rendicontazione per le Biblioteche.",
-                "date": "2026-12-14",
-                "source": "Regione Lazio",
-                "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNUHhqU2hCMkZYY3JsX0VXakZsQ1FqcXVvYXFnU09uem13Yms3TTBISnhOc0s2MnkyVTBzbGcyR0ZTekxobVk3RVhoRkFhbGlna1ZZZDlETTNkazJSb2FjM0NVQnJxclc5U0t4MTNFTzVfN2Y1RGxiNzY5Q2lxd2FkMFh6NFhieU04ZW1EdllRYmVWYXFkUE1wMFZ6TGh5cm5sSmtPd2U5TVZoR2sxSGM0b0hmZE1PajF0MF9nZERJOERBTkFVSzE0?oc=5",
-                "category": "Regione Lazio",
-                "priority": "regione_lazio",
-                "link_kind": "aggregatore"
-            },
-            {
-                "title": "Consiglio regionale, la settimana politica all'Emiciclo",
-                "date": "2026-12-14",
-                "source": "ANSA",
-                "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQZXhDTGRhamhPcUFVbUNidG1qbFlCZ3NTU1pTQ05keEswTkNNY1Z4ZEdMcktOdmNwU3dFV29OQzNkV3VIakVTZEVoZGJWUEgxeU9rSnRad3I4Y29HYmRkUEZRajRmWVNrd0prbjR2V2FfNzNwV1ZsNUh4RGRGNUFaWUlmSnpTbkhydmN4WmNjazN3M2VEcno3TXVhWTd5YzJpa0ZNVmJFa05sLUk0LTJwZFp3aGhaWWt3a0dKUjMzamZHUDFKMmRiUk1BWFNpcUlNMzg0QmdBRjF4OHhiOVZSTVp0bDd2ZTTSAewBQVVfeXFMTmI5V2xQUk5tazBCZ0tEOUsxRTlvZmRKcTNQNUdnTExkVm5TNEFlWUttaFNzOEtDbGJ2akZibHZpam1PZ3puRW9NMy1BNmZTU3h5a1JjcnBkSm1uQ2N5NTJ1NVB6NEhHaVFrS2l1akF2R1pmanpRSGdqT0RhQ01kNGFjZmVDaWxteThUTXc2NnRIcU01Y2c1cVBRQkpuR0tCOS1hTmRqVlRDbTkyU1FhaWVOS0lKX3ZKVXBrSnQybmNlX2p1X1hCMDNqd0o1VC01ZENuWXM2VW9BVWlJWVFONm5jWWJRbVFtR0hDRlI?oc=5",
-                "category": "Italia · notizie nazionali",
-                "priority": "italia",
-                "link_kind": "aggregatore"
-            },
-            {
-                "title": "Agenda dei lavori",
-                "date": "2026-12-14",
-                "source": "Camera.it",
-                "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOYjY1Z3B0aVNpZnMxbW9NV0xNUHlkVGlkREpGanZ3UDdIV2R6OERDNkhCNVNHSktISnJBSjh5bGpVZ0Q1UDhYTXZ4YjhqNmpKbEVhcEZsWDA4UzQzRWkzYlhJZl9DZ2tYLW9IM2dQUk9QNndOQXE1dFZ0bkdLNjB2bXJTZw?oc=5",
-                "category": "Istituzioni italiane",
-                "priority": "istituzioni",
-                "link_kind": "aggregatore"
-            },
-            {
-                "title": "Statement by the High Representative on behalf of the EU on Russia’s intensifying hybrid activity against the EU and its member states",
-                "date": "2026-12-14",
-                "source": "Council, European Union",
-                "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxQV3RUQ2owYUJHSTBfN1hUb1B0Yi05WkNHVWJzMEtYT1h5dTBkQmFSQ3ltVWlJbnF1YzVseWtVYTBfeXFIODJFVHozcUNNN1FCREJvTHZ6aV9Qd3R2ZFNPZkpvMXZtZFFYcHloMVlqc2xVOHd5ek02bXhZUEJOMDEyemhNaDlNLW15elppdnlWSUZzTU92OGp5Q01RNXZhbkdVZE1TcW9kSnpiM0ZmaUMxVEtWNWpaWkxDc0luamJOWTNBeEtSWFJvU1JjVUhuSmhxbC1lQnV0Rl8zVmRtd3Q1YmZVSGNqem4tYnc0Z2pMYzhxU3pUTFNfYmU1Zl9ybXlCc3pfZVhEaXF3MWx2RzNwR0Y4V19Ick1DZHQ2UEE2OFQ2TXphd21SSm93?oc=5",
-                "category": "Europa e Unione europea",
-                "priority": "europa",
-                "link_kind": "aggregatore"
-            },
-            {
-                "title": "Avviso Pubblico per l'avviamento al lavoro delle categorie protette presso datori di lavoro privati per l'ambito territoriale della Provincia di Latina",
-                "date": "2026-12-14",
-                "source": "Regione Lazio",
-                "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPMVlzZUtoaGh5aF9KMlNPM21jTDlQZHM5MU5Za0dIeDFLWmU1dUlyTjEyWWpiN1A3VmlPOTlCbW9XR0R2WERIdWRBTjhMWjRUZmVablltWmpwbC1nZ2lUdGZhWUZkZGh5dW9OenRhc2UwaTNMZ253NW95Zm02QVloX05BcmVVSFFPdDRMd2dLNjhaeWxqX2lvOHNRZw?oc=5",
-                "category": "Regione Lazio",
-                "priority": "regione_lazio",
-                "link_kind": "aggregatore"
-            },
-            {
-                "title": "Perché i giovani non scelgono l'Italia",
-                "date": "2026-12-14",
-                "source": "ANSA",
-                "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNaFdERDVPZzF0VHBhcFM4U3YxV2h4RVJ3TVlvRTFUU0RSQkhKeGJ6NmdndkY2RV9BMS1uVEZjUmttaE5JZ0hiakhhLWxaNkdMdTZLY0s1SnhpUHM5YTNPR0hxcjRfTzA3aEViUlJDWkpHZHRxU3RUb3R4ZnJoZ2JqMjRlWVQ2SFpjWWZuQVZoMjNVN0htSDRMcFN1a1NMOVRMUi03S2tVTlEwak8ySnprS0t2OU1HM1p6a015bW5waE9FeXhDUWdzbDFqbTF0bXBmTnNiUWxfQWVZZnfSAeABQVVfeXFMTnVaR1ljb3NDb1BhZmp2czY5ZURSTEwwNnU3Y2NLLXVIRHNXNkxyenp6T1hlXzN4U0d6aDBhZFUtdjdULVNhWDFWamhOY2lfaXphSmUwTl9EYjZYQk9DZ3ZuVG1fT3pOMTUwWjZ4MFE3SS03TEliUkdEbkdwOWFqd2NpSklNdkVZajVrV0FMMWlveEJneUgxQ3NqdFhQWmplRmczVGplaERiM2lSQ0luVmdtOE9fQ2duWkk0YmVkbUR6NFdLSEFESldxa1VaemFoQ0VjZWMxcGNmbHZnUXBkeks?oc=5",
-                "category": "Italia · notizie nazionali",
-                "priority": "italia",
-                "link_kind": "aggregatore"
-            },
-            {
-                "title": "Archivio delle notizie - D-l n. 190/2026 - Decreto cortei: in Commissione 2a",
-                "date": "2026-12-14",
-                "source": "Senato della Repubblica",
-                "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE95WTdNa3NHUjhZMlJlemdxSFd2RXpEcms4M3lzRk54V0VEckdXdHJVYjBNYTRPQ1g2QlduX3FxVTlMUTREQTJHR2p1alh6RFJrZ0t3NmppNHVGUE9lbEVYVDM2NUpHZ3gyUVNZ?oc=5",
-                "category": "Istituzioni italiane",
-                "priority": "istituzioni",
-                "link_kind": "aggregatore"
-            },
-            {
-                "title": "Human rights and democracy: Council endorses EU Action Plan for 2028-2034",
-                "date": "2026-12-14",
-                "source": "Council, European Union",
-                "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPOVkwNmJSUlBHb2w3U1B2WW10UmpCdGZsTGV1WFlEUEJNZUNVZEdiZ0VONlNNUl9SeVpZdWdwT0JkMVVGaGpCaTBxNENvUG5XdjR3V2VHS25vRmMwZEhmTnNNWUlwUFhwU3FqNzNhQXJHQUM4Zko4b1ZaUWVKbjlMcWg2eTlfdVlqQnhKaE1pQ0VFdDlDaGpDVzVWV3RJMldka3JGZ3BIdWJ4UjJtblU5Z1o3LXpVQ0g0ZUs1bTY1LWFYejdxVHI2UXFuMm00QmJYX2RpQjlUZw?oc=5",
-                "category": "Europa e Unione europea",
-                "priority": "europa",
-                "link_kind": "aggregatore"
-            },
-            {
-                "title": "Mondiali U17: Infantino 'si è rotta la maledizione, Italia è campione'",
-                "date": "2026-12-14",
-                "source": "ANSA",
-                "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOYXZldm9udDFYSFFZamVJRXRiZDNZaERTYUx6d2c4MG1LVjRfVnFIVmxXM2RZcHN0Ukg0TjRWemVoQkJlSjlGcHZjYUEtWGNWVGRVUlplcEpwUGtpelhYWlpxUmk2N2JmajZaM0FfdDVzVmpJUWdkM0pBTzFfcldkSzV2M3ZuUkxVU05rdDBMZHlfQllRY3ZjRWpJMXYwbUZ6T3ZZTExEUHRBcmpLNW9kMFdhWkc0Zk9kT2dBNHdXQ1d0amhvRnJXXzJTcjEweklCUVNjNXE5NXMwX1Fwc0RucDJrOXlvemZWTzFvOS1oeWdkc2N1bFFTbtIB_gFBVV95cUxNQ2NoVXFSQ0NXZzdyN01YdnZIX0hneEdqNk52TjZhTGMzcG5Ib2FZMXZvVWkxeWNqRmpiTnJkd09wZE1mMVQ3bzRNUUpobTNza19PZFpOalRlNUR4d29keUpPX183VnFId0dWMDc5aGVhMjE5bVhobWZxdTBrdWRrVzZFVGlTcDlNYm45ekhsTW01R2YyTHJ1aGVtZ3Z4X3hjd0JJSlNIRjZDV0Y1OFpGLXVkX29XT1FmZjdoMTB4UmJ1MVBJcFlhMFNZMWcyS0VxZTFlZW5xaHRHQ1M3ZC15c2JhVWZleEdXWkkzRVhxRlR6RXVTVnR6TnVUZGtEQQ?oc=5",
-                "category": "Italia · notizie nazionali",
-                "priority": "italia",
-                "link_kind": "aggregatore"
-            },
-            {
-                "title": "Council establishes new sanctions regime to combat human trafficking, migrant smuggling, drug trafficking and other actions originating outside the EU that pose a security threat to the EU",
-                "date": "2026-12-14",
-                "source": "Council, European Union",
-                "url": "https://news.google.com/rss/articles/CBMi7wJBVV95cUxPQ2xkVlZzNl8yNFFKN3JZcEYwOXZ1WndqdnF4bmhiZVdHUnhWenVxMFA0TEVQSVhqdk4xM2VkbWt2dXphOE56cjZ3cV9FZVJJQS1kVlNCVkdFN05PbEs2d1V6d2h1YjJmN05LR3h4RkJmODQ3cDhsM2hjdzlhdXdxTmNsQ09MNDRHRFlLdWg0ODFTaWVURkFOOEtlZGtESnNDT0dPQ2szTnVKd3FUWmdYaTlkbVltSVdqWm1lQ0p1cV9YNXgwMlpCbHB1SXM1TC1YVW91VUxhdVcyTEg4M0FrTXBkNUlhVFRwdl83Y3BwN0xmaTI4bms3VWVsYkdCQU5HVDEyaXhwY1VYcTBwcGlZeXVJY2tldmRlaTBtQUVTWWdXOFRpNzIxamw5YUlHdnp3MHAxRHcxeWdabXpOWlpOMUtKSHpzQ056N2NRU0lneWVTNy1lbzY4VzNKNUVucVB1V3J4am1CS1NNS1RzdHZF?oc=5",
-                "category": "Europa e Unione europea",
-                "priority": "europa",
-                "link_kind": "aggregatore"
-            },
-            {
-                "title": "In Italia una grande infiorata diffusa dedicata al riconoscimento dell'Unesco",
-                "date": "2026-12-14",
-                "source": "ANSA",
-                "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOSzFvVmdFY3JqaWRUNmpQX2dheUpqOVhEOHlNeW90dV9ucFRxYzA2RlFCcTJjeUQyMnJaRkMwTkpaWEZjSU1ybjhTeTJOQXdNcktiM01nUzhDZTN0eHg1bHRELWFQdFlPOWUwdDV2b1BMaVlWN0NwZ3I5Sm9GZWtNeEFWX0lMSmtaaFdrRl9rd01LeXpQaHlZc3VnU3QxQzd1anAwQ05uQk1MSFhJQkROamFoRG1EUURxc0lZYzhyRGlDa254am5mX04xVnl2RkNvN1JoeWZoNG9zVXAzTllPdVQtSER0V3B0bFFXaExNWXVoa1VkVlpmZ2F1a29XYTgxb3EySHBB0gGLAkFVX3lxTE1IcmVCWktuWHluQUhqam8xaVNPS21GaFJvcVczNEdrWkVqeU5uMkg1ajJwWm1VUVRGRUwtTldTQ3lTM3J4djR5QV9VdkhJbkE1T2NfaEdnWkV3UVBBTVh4MGpRdXZwQTlhNGpzTTJSTVp4VU1jcHBBX2NVQVRsVlJ0M2dzakRkdTZVVTlGc0p3S1UyNEJUTkhQRW1rMDlvZlhvQXdzdnpHdEZQV1BYSlFTS2FndDZmWnpIWUZ4Y0pDR1RwbldJOUlxeElqZ0l2UzROZE0xVTdTOUstbGlpakdPM2k4Z1c0RDdZQkZVR05mVnRnZkdtWmNpNkVpakZRU0hSakZ5Vmx6NndlZw?oc=5",
-                "category": "Italia · notizie nazionali",
-                "priority": "italia",
-                "link_kind": "aggregatore"
-            },
-            {
-                "title": "Joint read-out from President António Costa and President Ursula von der Leyen following their meeting with President Xi Jinping, Miami, 13 December 2026",
-                "date": "2026-12-14",
-                "source": "Council, European Union",
-                "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxOSWFCanctRWlrVjZhd2gtOE04SUtpUnp0N25jT1pFSnI4TXItcU95SmlZcDRNNFZZM2pxdnZieDVKVWFhal9OVEhUUTZxa2JVQ3czVnR6VU9mR0xNOUQxQjNPRlFPbVEyZ3RhZGpfcHA2cTJuMV8tSFpJTVdIOWRhUEhpTWFTYk9YZ0pnRFJJWHRtaHY5QS0xYk04djRTY0dRTE5tZ1lJc3h5MnF5TENsUEgyektlNWtlRlZpbUQwWmhPWkFyS3RJOVZwZG5tVV9POEdJZ0FQUUlWcTdvYllUZGRSMHktdDVjMkpNSksxRHFpQ3pFczc2dmYzRkRYUjlPUm91LW10elNZWlUzcHRGLVZtOVFDY1NrMVVIOWZQMXRmTkdfOU5jb0dWOWJjSnFKRllKSElUREZIeDVUcFNDcQ?oc=5",
-                "category": "Europa e Unione europea",
-                "priority": "europa",
-                "link_kind": "aggregatore"
-            },
-            {
-                "title": "Free-Italia Solare, 'bene rinvio Arera della metanizzazione della Sardegna'",
-                "date": "2026-12-14",
-                "source": "ANSA",
-                "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQb2QtclZ0elR5dGJlRlFzcVU2cVd2eDlzckstWXVnamRldnk4a0xTVk1jNW5TNWcyWVpvVmw3YmhXWFRDMHBGTlNnOUVJQjFOdkVoeEg3eG5qTnJMcHc0aU41UGotNkRoVHdZRnlhVkJoeXJVeVZ3WUtPMWdxTW1BTng4c2RBdzlDcG1VczNwbV9oZXVVV1FwTkRBR0JlNEQ0NEtUajFha01IQUUtTEZxb1J2UnBYVTBNS25MbkRYTWU0NVNEZGc0U09paVU2UnY2VXltNm1ORERqOEpjNGRYMlYyTTd3YURPWk9EZmRvNFpBZWFv?oc=5",
-                "category": "Italia · notizie nazionali",
-                "priority": "italia",
-                "link_kind": "aggregatore"
-            },
-            {
-                "title": "Cyber-attacks: Council lists four Iranian individuals and entity over recent hacks against France and the EU",
-                "date": "2026-12-14",
-                "source": "Council, European Union",
-                "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOTncxTkFUQzQ1S2lPeVVJRDN6cTBzUm03QV9OWUpTMjM2N2prSklWRnNTeWJpeENhcE5kUnNwRElSQno1bkdRbU9WRzRkcnRNQ1FfNUZRVmxvS2FFdGk5MTVWYXFEQ3l6alJ4UzdzVnpxbFItc1BhbDAwaTd0cGJSVUI0M1NacXAyZVNSbVBsQWNZQlNfc3FmdThFcWZ5ajhOMzJGdElRMlU1ajg4MDBzbTZ5dU1DN1lNOU1LektWYk10RXhzT3ZWdUM0VUNNbXdfbGtTVThpeTREVy11LW9QeEhRMXFUVEVIb0dsU25pZ1V0RWI2dTlCdHBFbWk3a3o5SGd5ZXRB?oc=5",
-                "category": "Europa e Unione europea",
-                "priority": "europa",
-                "link_kind": "aggregatore"
-            },
-            {
-                "title": "Coppa Italia: Manganiello arbitra Napoli-Fiorentina, Bologna-Palermo ad Arena",
-                "date": "2026-12-14",
-                "source": "ANSA",
-                "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNVlFwR3djbm9velA3N3dDbzFiRzZxaWlwUkpzQ2NlLTlqbVdDU0RQN2JGS3R5NTlucUlCN3R5MEdLb2tLeFBvTC1TQ014RWk3RTF2b0IyV0dMNmhwM1NXTV9zNWxTY1ZoMjY5VmJvdlpZWG9ZTkxWSXFqVFVwSDl3U0VRdjE4STByMnhXWEItRExuR0JlXzNJcHVFLUxMV1o5S2p5VnZTZzZsQWxmTVZCSEhFWDY1RUk5OHVwaG1TbEFvc3h4RjBDLW9abEdIZmVmZjZSMzNsQlNHN2l3RXZjV3dnRGVpcVNfdU5UWTlDak1ENEQ1N0JEWnduWmRVbkt4ZTFVQtIBigJBVV95cUxOSFltbDY5Y0ljZE9DOU8xaWJ3TnU2RUE3UmxqNThQVmY0NUVrbDhRQ0FZX1J2YVpfOHJlbEtOdUZMUWZrN2F3SWdLcVlFZ0g1dl9iTkxlRnZVNGtScTAtNGhqRWY1dV9kT2JDRFVjOG9TMlhuS01Ld3F4aHctdUhGSnFrTlp3dmJOREJaTG1GQjBwZ0wwWHRPc2hTY0ROWjNHZV9XS3BDazQzS25VTEVySDJoYnpua3o2MG9sMDdaYlpMVEF2R0ZmaTkzcWJzd3V5ZjgxUHFJdWhWVWxMVDBLTmpFNG9oTGZtQ2pJX2E1NmNGZE9EVmtVdndkUU1YQ3gteUR5Rm1MTS1yQQ?oc=5",
-                "category": "Italia · notizie nazionali",
-                "priority": "italia",
-                "link_kind": "aggregatore"
-            },
-            {
-                "title": "Pizzaballa visita le chiese assaltate in Cisgiordania",
-                "date": "2026-12-14",
-                "source": "ANSA",
-                "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOZ3VEaVpSelVNc0RMTTJlQ19RWmd5ZWhuTEJvNS1ZZ2ZBVVd0d2ctNVc1dnN6UFN3RnNUWTNqY2lIMy1Pa0FNSEs2Y05XQm8xX0k3ZmxiclJSalIxVFh0Qk5pVUMtcWx1MDNBcWhtR3RHb3Q4eGtoaVoyUGMwU3NjazRwdlVuWGpmNDRLdzFyUWttZFBfMEljOW5kNjlUZ1FzVHdZeURhZzQzNHUtTlg0ZE4yT0xjOWFqNEV4dldfdjlmSTVMRG43MV9STXhEd1R4bGxHcWQwTW1XZUhWUjMzTVpkUVlUMTNyOFFROFlHUDFvMjBnNnfSAfsBQVVfeXFMT242c1hEUFVzS3lBYVozbXFMUDJVTWRXcmRpam5ITDBMcmw1UEczTHRBM2lSUDlqbDZFcWR4SWQ3ZE1Ed3Z6SWFnTVZmM0ZNZHJpbDQ1eTZxZ2UyZ29jY2I5aHdUZ0h5enMyWjhaeDl6eUJXTkFTRmZIYkxpOThfbktZeE1kNUpIYkkybkdZMlJVZHdJYjh0NjBfQ0VQUXlOUDhSQlR0OVdNU2JTdHhqMDNkLU1MRVJOSjM5b3JhRlpkc21BQWNMbTdEcGZhd05zLVNSSGJ6QnVTdWpacTdXVmtEM3BFZ2VaalZUS2JQcHNKa2lUMmVjN3JXZEE?oc=5",
-                "category": "Italia · notizie nazionali",
-                "priority": "italia",
-                "link_kind": "aggregatore"
-            },
-            {
-                "title": "Pallanuoto: Genova ospiterà la Final Four di Coppa Italia",
-                "date": "2026-12-14",
-                "source": "ANSA",
-                "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQaTJQb0toTmdNUWU2bHFOVXF6aHhuUk0xb2FQNmR4QXdzUmJIb0tJb0NseS1GV2JSam9vQUFXZFVvV1BMYUpybmduYVZMWFJRUmZBWEN2OW11UTZMWElQbThPZ3VBUl84RUR5My01TGV3dXJsNlNUV3RJaUVsTy1oLUFnNUJ1VWxzMTJHWTByY0dHNnBkaFgwVXh0TFlocXlxVWszVmtYX0ROZDFEcTZDbThEaWZjVmpxUFYwODFJQzU3SnkwWjV4R0FlMjVZWVZpbHc4bzNROFFUa3VPRkHSAeMBQVVfeXFMTWh1ZndCU1RmcWZwZ0pja2lRdkxlNlplZFl4LTlFd0gtVFpaaVJ2QkJ3ckthaVpteXd3WXFaaktpdkkyTUZSVFFCd014Ulp3b1hMX243QjR6eWhwSXpFZ3dCTWxZdFUxdnlqWjRKT0Jnc0R6ZDhRNF93S2s2MC1qSk5kd2dTLWc0c2ZscG9RZVBTU19qUFdPampMYWFCaUhmWUFvTVFrWFVfS2d0SThyek9FZjNSX3E3UmpaY2k0aDhXNXhxVVZQbjhvdkVKRjhLZVBXMFlQSzBFRTJ3LTJYeEp2b1k?oc=5",
-                "category": "Italia · notizie nazionali",
-                "priority": "italia",
-                "link_kind": "aggregatore"
-            },
-            {
-                "title": "Camera commercio nord Sardegna prima in Italia per internazionalizzazione",
-                "date": "2026-12-14",
-                "source": "ANSA",
-                "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQSC1VUThPTUtrTU0zSElhVi1xamllUVkwS3ZQaWZHLWtBNG16R1dsVld1VEdfMHdQbkVXb2pYdmM0cjhhY1NMWVNYNjl2V3NzVWs5emdFREZPbV81SnhUOXZodlJpX2JpSzZVeHFfLS0xVVdBR2pYV3JQVmo1d3REV1lYMnFGN1JOcnh4VTNSbE9pX250NmlNWUU3WS1oODVtX21nWUxTNDVUU0JTQTl4WmRVMTJheUx0RFFtNW9Va0gzQnc4d2NmYXhNVUdmSGNESFdZUE9iV0lzQnctWFFtbzYwNDhuTldjdWZucHJRZTdwUlE2TUHSAfsBQVVfeXFMT2o3bmh6ZnVUMUVfUnp1NFZVT0U0WnBxZFNscUhIdFRWMTRyeVdwR2xEaGRJR214MFlFNDRYNi1wNnpLcWRSaERsdjhDbmNTQzRlbnY5RWx2SFZuZWpUWTBXcU9tLVhtNl9hUXhtWUxJbUgxSVVhOFpMQ2kyX3IxbnRaeDNaMy1ZUGxfSzBTZDVqajJieUpUanhQc0JTM3RzdFl4dlppbjhKVV9VV3V4QjVoT29sT182MHVoVnJCMl9wX25KQzh4T1AwQnM5Q3RwTkZxR0d6R2RaWjBadWFZSVJONUp5NkdtRlZLUVhPSi02aEhjdXBhaGppdnc?oc=5",
-                "category": "Italia · notizie nazionali",
-                "priority": "italia",
-                "link_kind": "aggregatore"
-            },
-            {
                 "title": "Festa Nazionale UDC 2026 | 12 – 13 settembre – Roma",
                 "date": "2026-12-13",
                 "source": "UDC Italia",
                 "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE0wVFdzWmtEN29jdk9hWEtDa3ZvUWM1UThNRFhxMnR5aGlkMzZQaGljcldEWVFaeWZlbmQtcTJIZFR3QXh1aHhhR0E0SkFRdzVqNjJKY0ZXanNFWWo2NU9qNVFDbHQ3YjZRcTctd0hTY0tMY3J0NGlJSUNkVEM?oc=5",
                 "category": "UDC nazionale",
                 "priority": "udc_nazionale",
-                "link_kind": "aggregatore"
-            },
-            {
-                "title": "Orsini: 'Sugli Ets bene l'Italia, il meccanismo va rivisto in profondità'",
-                "date": "2026-12-13",
-                "source": "ANSA",
-                "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOZVBqRjdQemllVjJhYmhqc3NDQ0YxXzUxY2wybDdSWUo2dEdBZ0xZQTh5RHp1N0hzamx5Z2xTYXNmSFpnbm91M2RPR01VOU53MkF5c05nbWFmX2lFSjUyaEdwX0xxUldVaFF3blBtSGc3N1pNWm5mQTZ5Um9CcWJUMDNvNElrdGVYZ1NlUERWZmExNVh3NEZsLVpRTjJSdWlnWW1HWU91aWhLT2Vqb05wcklhWnd0dWtZU3FueHh3SFg5b0o0d3A5UVNBV29VTGk2T1VhaUM1d05kczBhMy1iT0Jma2E1NzB1TkhaY2lmQjBZQ1RQY1HSAfsBQVVfeXFMTjVxb1RDWGJhVzBpb0VxaU9QVXJ6cW1nREtKTTIzZGJqQ3FnelBCSGplXzhoYklrN0ZKWGhDME1RZjRNLWVNdmJhUDRmdlRnVVRVNGdhTTJSakNyN0ZuT0E3N21TcWxtcVZNQmZtSHdxeU1MYlAyY3JXX2hxd3JKVHhnRk5VdkZGTXByN3ltT3BtX0tYSzNKZk5pb2ZZclhPM0U0all6X2R6SEdwVENrUjRocFpaVWkxVmc5V3ltb3YyT3F1dzZMREpXbkRMaF8xZXFoRk5Sd0FzQ2NoR2pnOHBkY3ptRHNNZTQxdUViVF9rdkh3ZHdoTC14Wms?oc=5",
-                "category": "Italia · notizie nazionali",
-                "priority": "italia",
-                "link_kind": "aggregatore"
-            },
-            {
-                "title": "++ Trump, vedrò molti leader, anche Italia e Francia ++",
-                "date": "2026-12-13",
-                "source": "ANSA",
-                "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNVVZkYXFjU3ltVjZxRjNLeEFNZHYyMkhObFZwaHEtaG82Qzc4c3pFdnhrVTJLTkwtM2c2RXY3VTBsa2RuaUhobGJQUEN5UHRKSERYTVdxQUFmV3FKczV5RkZHRDhlOWZHVjM1TFkyVnlIZXJCWXZMNWw4Y2d0cS16eXVoNGY5Z2V3RXVqUzI4V2ZEUUdjcGlXQjJFT2dGNTFQVXBOSmhJS3BBSktRaVF2T2U2TmpUUHdUZnMzcXlHb3FTbGhib3c2T2drQ1JpREJCWWVraHhNdTI2U28?oc=5",
-                "category": "Italia · notizie nazionali",
-                "priority": "italia",
-                "link_kind": "aggregatore"
-            },
-            {
-                "title": "Conte-Schlein,un vertice per chiarirsi su programma e prospettive",
-                "date": "2026-12-13",
-                "source": "ANSA",
-                "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOd2Y5YWRBMG9IV29JY3JrNVRydnF6OFdiRG1mdlFibFVtWjRpVWxFWkNQXzFPNEI3dlB3WWs4WVZCM1B6U3k3dDREVTlLYlF5dXozdEhRVklUTVNuemZJZ1o3Z01ZUHlQSG43aDBBTElPUmNZZGIzbFg0NkZNN0RZaVp6MWhxTmxjX0J4ZkhoQnhua1Y0R05wMmtnbkoyOWNqVGZSQVRmaTl5ZWlqZTg2eUdVcnEzcTlPbElfd3VsQ0VGcmM0WkNZay1JVXRpRkViVXZVdGlkMlVvdnk3bnBGMzlIejBvQjVfS2VF0gHwAUFVX3lxTE9BX2V6TTlhaG85SkEwb0lyMDBxRURIbGNDVUNQTEE5TG5hdFlzQ0t0TlJDSHA5UlJwWTFEN2FBSDdGMEoxaTRSZ2owdlNkOFNvWThhU0F6Q0tXSkVyT3htUWVPWEVPNzVySFBtT0VWM1dDT1hUWE9hY0tERzdKV3lMUFFlY2V4NnFoTW1ZbTd6QlZvMWRKMjRCR1FZdzJ5b201TktSRk55VE9jQ0Zrd2pOeGlCY21KZ2MxalYxVENtemZUV2ZrOTVWMUhHelJIQ00wRFJocjBDWVVuTnZ0aEZub0FJTDd1WldFWkMxOWdjMg?oc=5",
-                "category": "Italia · notizie nazionali",
-                "priority": "italia",
-                "link_kind": "aggregatore"
-            },
-            {
-                "title": "Dopo Calabresi su Piazza Fontana, Claudia Pinelli 'indignata'",
-                "date": "2026-12-13",
-                "source": "ANSA",
-                "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPSGU1ZzVfWVViZmZaYjhjQndKN29SWGhiY0JocVEwQkxNN3c1cXhham5YWGJOQmJtOW5QaWxuREE2SWJZUGc5b0tyUGNUUG94Z3JOUHF1V1Z2NWpDS2NQekxPZlJucGZEbjEzdkhsRnh0RlNHQXVVd0tTeU05a0V5bFRfQmx6RWFtaGFPcGdUeUcxLW1WN2lMUENSWHBQY1BCd3I3bUJ5WmdyQmF6czMwbzI2MlBiVVVBX0dhV3psbGFZMzFTWW5rX1ZNMUZYVFFwemRObjgtRTJieEhHN2RrcTM4T1BZTGRlYVBUa3ItVzRqZDFlWVBuQW9NazFRdjVj0gGGAkFVX3lxTE8zVUE5UEV5N1AxZEh0c2ltaEJOdjdOTG1HUEZ5bXZxYmRLckZ6V0J1UlRheFhidkpmb2N5UVFXY1d1amVUSzV5UUhlSkpZRXlMRTIyR0xSZnF5dzVtdzFyWVh4VndWaHdmZmZ0OGpldFlsb2NoRTFwZFlwZUlWc05OZVIzWDJ6UWxfRm5hWFprTmRnNjhlX3dWRkFrbFRMcHFYYVpNbHg2VWVwZ2tNdVNQV0dmZnJXR0JQYnNDR2cyTjVaeFhUdWQxdEZubHRRaWlyRVRIU0dJREExRjhiZUZYZ0xPUXR6T1RjbzYzTDVaYXRQZmRvQUZlS2lzMGY3aDlGUDRqVEE?oc=5",
-                "category": "Italia · notizie nazionali",
-                "priority": "italia",
-                "link_kind": "aggregatore"
-            },
-            {
-                "title": "Abodi 'giovane Italia conquista il mondo, facciamola crescere bene anche in Serie A'",
-                "date": "2026-12-13",
-                "source": "ANSA",
-                "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQQ21wTzNNNEM1dm9FOWdrRTFBQ2NTa1hBdXhYRnNjLVVOWmJReHhHSjF1Y1RseFMydnRuZUVDdXl4WElWalF4VHFaeDMxeXExSFhwV182YUJmMTluZ3JTSHloZHNFdFlxcVBMYzlETUtTNGtpSnhyRDFRc1B1cmhjMVQ2eXN3Z295ZHRIZ0FCSWVnT3Q0bzB6SmtDUzlna0hrWlZIRkhvU3FBaFVFbXBZTGlNYURvQXdOdHdjdGpMTmxDMkRPM1VKM185b2pwcjVPN3lGRFE2Wk8zN0NEOXVuenpCeVk3amtOczFuUjFDOGVGMnhYdmZyTlVMSHlBbVF3WEtTenBYTU9Sd9IBjwJBVV95cUxQQV90bGlUT2tFTnVzbllBZVpzajR3N2d4SW9ZbUxBZkRQM0RNVTllck9fNlE2eGc2bE9lTU5jTWg1OGhpaXFObEYydnR6QnI3STU2NUJpWm0zV1JyZ29vV01uN1N6V2xHUmFFdC1sQk1kUFVHZnBIN2ItNzVuSmlVcW9uRGViTk9NZndsZVFvVTRoRFMwUUtleHR6YmduVnlYcFozcklha0VGS1JEaTQ3UkhWVlhnMTVOdDdoLWZ0eVY0SEw1NjBDdnB5RnF5ODFPY09EQV80dlg1ZzZpd2ZSTmNNaEFRQTNRYzQ1LTJMWE9NRnVIQlY2cnpNT3l3b244V1Y5dDBJT0wyRVV0bWs0?oc=5",
-                "category": "Italia · notizie nazionali",
-                "priority": "italia",
-                "link_kind": "aggregatore"
-            },
-            {
-                "title": "Castelli magici, ville sontuose, uffici dismessi, il fascino dell'Italia Abbandonata",
-                "date": "2026-12-13",
-                "source": "ANSA",
-                "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxOcG9oaGxaUFRLM2podWN5dFIyQ2J3QzJoRnNOZF9Mb0U5Q2dXSTJSNnBMMjB1R0tSb0lJUGRhRzRRZkxDMUtYR3NSUzJfVDdockc3M3dUM0xZVlFfNlI3TWktUlFwczlHaE9KSEZMYTV5S05HOFVkNFBFRUZjWVhxcHViRWNHTzBzR182dGZXR2ozQXpJRTVJT2UxdUZiTzdIY09JTXZHcEUxd1p2Q25TdkpERDBOUy1rWnNhUFNzTmNnWHNXQ1YzRGxTSmUtRjNUVm9fc3FJZ00xY01RWWoxUVRTZnVObXRSOFRLMTBNTThGb3dlWWRya05xMEc5UDViRmowai0yaWpjRHMwVkxjMy0tUjJSREpPZDhmankzT07SAaYCQVVfeXFMT3F3OV9FVDdmVWVwTml1QThoaFI0TkNEN2VNaEVmT1hFSUNJNEtKQk5RVmVaQ3pnbWc0b1FTNTZSTEloUy03dTBrSEIzWG9wWlZFS3BMSWZLalc2Z2JuWjRsTGFWRGw3cmh2ZmVIekpCdzlWc0tJa28tQUJtb0hVRHFXZEhCUzFKb184bUlhRlV1V1VZTWVvSDVKWmVSVF9sZVIxZ1lmb2hWUWZHVDR2QjZaTTlCeWwxUWRCVHVfc0QzVDkwZ3lycUs1SVRJSzdzTVI5cG50SWg1NjlwZG13VHpRNUNTRlU1XzNXTlRvaTBJSHNhT2c0cUN5NDB6MjA0UVpTX1dvR01ZOHJGcHUyY2JqWmhhbHZkS3Y3czN5WDlaZXUxOVJB?oc=5",
-                "category": "Italia · notizie nazionali",
-                "priority": "italia",
-                "link_kind": "aggregatore"
-            },
-            {
-                "title": "L'Italia U.17 batte la Spagna, per la prima volta é campione del mondo",
-                "date": "2026-12-13",
-                "source": "ANSA",
-                "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPdGhwUVg3aGM1TFZTbjNDbEVNN2U2NDEtUUZnUUNNeTFFMTB2RDRvdkdvQzBFZmtvelpidFh1QzkwWjRWdnNJTEdJaC1lVGdKUmdfOUgtZXBxMFBzRHl5bXFKVGNiOGl5SWNzVHhzaVRMaDAxRms4aW52VkhGYWJ3VDJTZmFkN3JqLW1uMlhIeWctTUFpdm9WeUVNd3IyZWZJNFI0YUExTGNTaUZxTHdwbWFVQzM1dy1XeTQyTWtwVGhsQTdLNXVwOXZsSjhHQ2ZtcmUyTHdRbExYTW5wcWlHMnVNVE53TXhOdmRRTFR1Qmt1X3RwTDZkdHNLSdIBgAJBVV95cUxNVXF0b2F0SmptLTZmUGlxajlfbk9KZUlZTXBEZTZDUHdqaXlwcVNZMk5mbEVHOWFDTG9MT0pvcDU0ME1VNWgxUzhvRTZqN1ppRndjRm5yODgteVNLUWVNRERyMEE4VDduanVFTVdpV0ZRZjFVU2I0T1J5cXVleTJISkJkN2RJS05MT1hRSnRDdUQ4YkNRRkt6c09ON3BsOUJaTEZIQWxQeng0dUFRSUxXT0RuZ0k1c0hmbWNWNzk5QjVGdjBwLW5hLWpCelZqNzNGWjJyMU9ER2xrLUpsUjNrZ2YyY0dscVoyWXdsdmUwN1dDbXdMZ2V0N0EyY2hOa25j?oc=5",
-                "category": "Italia · notizie nazionali",
-                "priority": "italia",
-                "link_kind": "aggregatore"
-            },
-            {
-                "title": "++ Italia U.17 batte la Spagna, per la prima volta é campione del mondo ++",
-                "date": "2026-12-13",
-                "source": "ANSA",
-                "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOaFBYZ29DTmVya1hKUUsydlk4WmlxY3RKME9uSTdLa2k3Ujd6RFM3OV8wMl9XNi1qNzQtSlJmd1FGeGZOUGxNd3A5UXZIYnAtcUZGcGRDaDhGeFBqREhYTDdMazM4a3VsdmVweG5pN2VOdy0yYS1HVkhCVXhuX1FxZ3E4ZEtoN3d4OWtKcm9JeE84bVJieG4xVmViaDNsQ1lvZlVwNmthY3BaaW9nT1FGTW0xaDU1Yk1nbFFDT1B6WG0xSEM2LTZaVWVMZHZKdjIxc05XS0Q4Y293RUcyZVZva1ZRTm9mU0thakZVS2swZkY?oc=5",
-                "category": "Italia · notizie nazionali",
-                "priority": "italia",
                 "link_kind": "aggregatore"
             },
             {
@@ -1799,78 +2150,6 @@ window.UDCLocalData = {
                 "category": "UDC nazionale",
                 "priority": "udc_nazionale",
                 "link_kind": "diretto"
-            },
-            {
-                "title": "Istituita la figura del direttore socioassistenziale nelle ASL",
-                "date": "2026-12-12",
-                "source": "Regione Lazio",
-                "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPVmUxYlVLcHZUY3F4ckpGWXRNd1JIWExJd2luZ0JNSnIyRlhmYi1yRUFNTFhXS05DcWdJaTZPanZoQkdpOGw5TVY2OWh6QVByekVVd0JXVjZycXlCYWZSM0JkR090SUlMSU1Nd1NoZzQ4M0NONEhHUW5oR3ptczZOWVBwd1dQTjJxZHVJRXM3cw?oc=5",
-                "category": "Regione Lazio",
-                "priority": "regione_lazio",
-                "link_kind": "aggregatore"
-            },
-            {
-                "title": "LAVORI PREPARATORI DEI PROGETTI DI LEGGE",
-                "date": "2026-12-12",
-                "source": "Camera.it",
-                "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1FYVJneWNiZ0dHM1Q2T1VBb3dlWU9jaGFHcjZjZ241cUZ4ZWxXaXNrX3pwY3V3WldiSkZWeWFLZ2VDcGpOWlRtdXpjdHE0ZzEtTW9TVC1tN0hzOXVxZWFZNU9vZjJJMk80NWFMcUxXc1NkVE0?oc=5",
-                "category": "Istituzioni italiane",
-                "priority": "istituzioni",
-                "link_kind": "aggregatore"
-            },
-            {
-                "title": "XIX Legislatura - Lavori - Resoconti Assemblea - Dettaglio sedute",
-                "date": "2026-12-12",
-                "source": "Camera.it",
-                "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOV05GNzNTU2JUd1h2aUdzTl9Wc1dYQ1lWS2dvNW5ta2NuVERIcV9ocUxqSkMwdGdaanJLRmhleUZneTlRTjFJSVlqSktGeF9aSW9lU3hzQWs1UlVsSkh5M01iMktlTFh5QldfMlMzT1FIY1NBTG1WS1NlVkFaSkdjSndvcVBWYTNfQ0U3UlFhZE1nS3lZVFRSTkhYNGNXTk5kR0ZMRnE4VjRsNzNGWnJyLVhfbXhWbGFiSVlrYVFBVEN0S1pSNjZhWXZ5blh3aHM1aHhNb25R?oc=5",
-                "category": "Istituzioni italiane",
-                "priority": "istituzioni",
-                "link_kind": "aggregatore"
-            },
-            {
-                "title": "XIX Legislatura - Lavori - Atti del Governo sottoposti a parere",
-                "date": "2026-12-12",
-                "source": "Camera.it",
-                "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPVUxjZ0FrZENxYVRjVGFhcEJUT3FsWlJUOTY4UHhib2xvc2JjaEczSER6M00zTnZ4STkzRDNpQlFVUWlBVWZua2JaMVRPbU9hUzBFZ042RU9rQURsUnJJc1NrSnM4eGI0aDRMdjZvWjk4dm90UWQwMThNa0xPbmFRQWlodzlzTkdXX2huS1NVMEhYUVNuektTNlZxVUpYZmV4LWZOVXVfcnlIRGU4MWpTTHNLN0R4TEgtZmc2VnZOWEhORVBZYTk1NklvZ01VQ0JpYTdBamwtQQ?oc=5",
-                "category": "Istituzioni italiane",
-                "priority": "istituzioni",
-                "link_kind": "aggregatore"
-            },
-            {
-                "title": "Attività del Senato dal 7 al 13 dicembre 2026",
-                "date": "2026-12-12",
-                "source": "Senato della Repubblica",
-                "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBuQVpFQUFXNjBUZWZNUi1ycU1rSzlPZS1WbmhzWGQ3dGFRcjg3NHFuc2lGbVJ1cmNmeGc2akFERnNGUldHem14WkJ2SEM3TnZkck5iNndlUktxYVVWUWVFdXRKRHduZUN5RXhOUzhCOTVJdUV3OXNSLVppZDE?oc=5",
-                "category": "Istituzioni italiane",
-                "priority": "istituzioni",
-                "link_kind": "aggregatore"
-            },
-            {
-                "title": "Comunicati stampa e dichiarazioni",
-                "date": "2026-12-12",
-                "source": "Council, European Union",
-                "url": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxQNmZhY2JlTzdvUDV0bjFTcDZUandCdGJrSjREU1VkenJYSG9GVThQUk9wMGgteElhdzVHUDdLYTE5azRjRzJHazdRdEpLc1JKS21OZDRTNTJNWVBxRnBtUWR3QlN4VHpBaVNmQmtIUDRpT1EtRGZBRXNDeE9hT1ItdDR1OXh1Q3l3ZmlfR1FKZG4wMmoxbnIzT3JhRDl3OVNYSGQ3RG5Fd2pIaEdvRGlmOFJocHJvbFlSbUE0ZVU4Z3psWUVVazZEYjdnNVJnbDYydTQtSlJ5TUREc3I0SHR6c3o0NEJ6dGE1Y2V3N1V6ekgxai00Z1lPUjF3dnlGbnhuNW90UzBUNkQ5cEk1aVd3aEVVOXlma3ByckhaRVVweGt0aS1iY3hmNVppOTVZTlR1cmZrTU9aU1JaWjVNcG95TVcyUFFpZ1NKdVpnMGhPblJIYTdaV0RRNW9xbWI?oc=5",
-                "category": "Europa e Unione europea",
-                "priority": "europa",
-                "link_kind": "aggregatore"
-            },
-            {
-                "title": "Fonti Chigi, 'soddisfazione per lo stop su Ets, decisivo il coordinamento dell'Italia'",
-                "date": "2026-12-12",
-                "source": "ANSA",
-                "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNVzlkWEJkM3BoYm1qV25zaUFaN25lMFZveEhmLWtzdzc1QzhsNWxpRDBEUVloUjk3SkNYZkstbzlWandKVzhEVzJBQXlwZ1Z2Q3JFMUhZX3c1bVRRYkdnX2pOdG10V0JKUWlZLXVQSU5obkduODJ3b2E2eGZvQkRjSmJ1dGhGTnNhQk1La0JqdXJkYkw5ZnAydTFJb01IS0tLQjZmMHpoZWpHVHRmQ01wM2V0LW1lcTJGdWlLZzh0Mm9CSjRlNmg3ZFdQWFdLS1ZXUUxGXy04QTU0VUd2OUlSSGE3R0xGQmJsWWdDU2pXVGlMbWpNdFBmUnlUQ1R3TEJSeVlGdG90QdIBjAJBVV95cUxPajJPTThjMVViRVpYS0NhVHIzRkFQOElXZWVVWVJOTGk5eGJBV0VoSE5qeEtZenpEY1N3MTdkbVZYZ3dPMzZGaVJqeXBCRWhvTmlJbklnRXVPSmZVRFlpWkdjSk9ENktla0J3dmQwdzRON3B1V0xabGpfWG41Ykg1OVM4N3lRM054c201UXlsZVlVWjNJc2JycTBFc3VyNkZCRENjQTZmaklrSUVUS1J0dTRqbzQ5U0lUNGh2VERXUTdoSlNUaVA0VkxLTUJSWS11N09BYUh4aUZzMk1IcFppSFQtUlczcDhwRjNPLWFlNDR5OUhKQkYyVUFUU0FmTjBuZ3d6UlVkOFFOZTdE?oc=5",
-                "category": "Italia · notizie nazionali",
-                "priority": "italia",
-                "link_kind": "aggregatore"
-            },
-            {
-                "title": "Lo scoglio Kiev ferma il tavolo del centrosinistra, primarie in bilico",
-                "date": "2026-12-12",
-                "source": "ANSA",
-                "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQM19LUTFIV1B1bWVwb0VNeHNUVjVHaFNQbW9xanBTYVVrOUlBaVBmUFNra215eTVZN25KUFF2eDlDd2tGN1Q0X01MNlZOWFJkTnQyM1BiU3VZZl9mUDFpbWpCazZtRjY4SEUweUJrVjQ2dXkzVHlpUnpyMDdwblNIY0dwMWpIZnRVcnhrVW03TzdkMTBRZF93NVRpTWRySTVISWFjblVBUy14czl0OFJENGs1a2htbkVHQk5EMTJQanUzVG85QnBNS011b3Myc3NxMVE4ZUNZUFU3elo4Z3paMHNaaGlDUnY2YmJmWUpmbnZZNlFjZVdsRUpsQ1VUbU82RUhKeDhaRldWVFXSAZACQVVfeXFMTUN1NlcxLVZZUFVodmRvcDVLUkIwcEFydG9Hc3B6Vks5aEJVTVpHRG1sMmxzR2FJTDBGVjVWekVOeDV1a3ZfRnZXaGNLTXZXejBvLUF1NXMyU0JLNm92T2J3aHZrSWszcnVtTFZMV2pUYXh0blRQdDg5YmVuMjc3Zkg0a1IyTlhaRlI5REZHemJ6Y1hwVXNaWm44U093bm5nMlFFTTVzb2NDNEp6WGx3akVZa1JnSWJQYzk2LWo2RWU5YTh0YXlCUzQxaWZoSGdjcmlJRDNERmZGZzVoblZKZkdhakhRX2tWV2R0LU9qNkV5ZzRVMnQ3bU9DcWF2Tm8xSXJtSGdzejdEQWZwYnQ3UzY?oc=5",
-                "category": "Italia · notizie nazionali",
-                "priority": "italia",
-                "link_kind": "aggregatore"
             },
             {
                 "title": "Il segretario nazionale Udc sen. questore Antonio De Poli ospite a Un Giorno da Pecora",
@@ -1897,249 +2176,6 @@ window.UDCLocalData = {
                 "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPNUpfT0MyVzhmZlF6OG9USXphS19jY2tfQmxXWHNhTExjRWoycXlDejlMSUI0Wi16azh2VmJwc0lfX1VZcUNXeDRPQkp1U0l1eVUtclRKOV91ZlMxS1NQUFJKVUphSV9FTmVhTGNnbkk2VjJoR3dYVDh4S1hISWdHWjhHUmpwc1FweW5zNnhnVmx0SV9JMnFwaWZrRVp1V2xyYTNNYk5qOHphb0lUUE1oWU5NaVhKY3Z0X0QtVUJEZlFZRy1yQms2aDVXc3lBdHl1V3dJ?oc=5",
                 "category": "Regione Lazio",
                 "priority": "regione_lazio",
-                "link_kind": "aggregatore"
-            },
-            {
-                "title": "Fiuggi, il Centro per l’Impiego incontra le imprese: una tavola rotonda per guardare oltre la stagione",
-                "date": "2026-12-11",
-                "source": "Regione Lazio",
-                "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOU29sN1E0S2tzNU5HNWF4blp5ZkZucHIwREdIWDB2a25XNG5EcXV1bWhIbjNjMWxla085cjh6WVpYbjA2eVhUVFljSkppRHJOSXAyMDNESkhYZ0xBcEx6Vjd5RU1pc1FYYlZjNlRTTDQ4TjF0amlxbmFTSWFlLWZhV1FjWFJmeEwwU2hFTS1oSm42YkdscnNfMTZZczdfZF9LUjUtMjBEcUY1TjE0Z01RY0YwRlpWRW1NYnJQemxVTEFJQQ?oc=5",
-                "category": "Regione Lazio",
-                "priority": "regione_lazio",
-                "link_kind": "aggregatore"
-            },
-            {
-                "title": "Decreto autotrasporto, agricoltura e pesca",
-                "date": "2026-12-11",
-                "source": "Camera.it",
-                "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9wdnI3Wmg5SUpxTkQwc2R6dllyRV9FMXJIVnNnNUFqdW5JR2NsbGM4ZHVyeXY1R1RJNVloZEQzSEczOXhzX3pKa0NmSnpnRzYtM195Uk8xWDM2NWQxbXR6ZmpIRE0tb3J0dF9sWGN2Zw?oc=5",
-                "category": "Istituzioni italiane",
-                "priority": "istituzioni",
-                "link_kind": "aggregatore"
-            },
-            {
-                "title": "Media advisory - Foreign Affairs Council of 14 December 2026",
-                "date": "2026-12-11",
-                "source": "Council, European Union",
-                "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOMGFBb213dWsyWFd5UW9DSnpOTDdlZVFBZUV1V0p0aHJ2a28wREQyQmVMNlAzTUVwalVaejhlWWxqWl9iZ3h4Mk1ZQW5UbmhqQWdIaFhmY1dacEltX2ZEaXgwbDNvSGJZSWUyZXVycmxpZTB5cDU1S19jdG0xRGtLWktoM3F6cWZzNkVSTnVzVzhfdXM5dUFVQjZtY0lfQ2ZUYVdzb3BnNFBVMkx6cDF0ZXMzLUY2dFhYc3YtNllZRkIzWGdP?oc=5",
-                "category": "Europa e Unione europea",
-                "priority": "europa",
-                "link_kind": "aggregatore"
-            },
-            {
-                "title": "Pancreas: sfide e prospettive - Lunedì alle 14 diretta webtv – Saluto di Fontana",
-                "date": "2026-12-11",
-                "source": "Camera.it",
-                "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1oVnhKM21uc2xGNURTRkFRRVdmdzFPbUJ4dkI5azNFWXlCN0NieW5HQUM4T3hvamhLNkZWU21zMENUd0lxN2toNFNXY19yb21EbnBtRHBralN5ZUo5b2lSZ1dUQWo1MVotWUZKVGgzMA?oc=5",
-                "category": "Istituzioni italiane",
-                "priority": "istituzioni",
-                "link_kind": "aggregatore"
-            },
-            {
-                "title": "Regolamento sui medicinali critici: il Consiglio adotta nuove norme per ovviare alle carenze",
-                "date": "2026-12-11",
-                "source": "Council, European Union",
-                "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQbjAwTVhDa2RDZGdUMlR1ZFdJVThfUnFjZ1ByT1JFODctWXZubExhN2dqWGxzYmRCWmpoSEJMZUprQ3VVNXZReUVCTUxoSVdsc2Vwa0g5bWE5ZkYxZUpWcnZiY0hLaDRQa2ZKU1hIY0tFUTFHOEo5bGtIVG9VaThRZFcyTWEtVVVsN0JlVTZjaE9WTDZPWmhyaUtMQXBVVXp4cFQzMEwtYzY2R2F0c1BhTzBHRmJCM1pIU0pGSFdCR0lRRmFXSVktY0V1a1VGUkU4?oc=5",
-                "category": "Europa e Unione europea",
-                "priority": "europa",
-                "link_kind": "aggregatore"
-            },
-            {
-                "title": "Orbite terrestri: vantaggi, rischi, governance - Giornata nazionale dello spazio 2026 - Lunedì alle 9.30 diretta webtv e canale satellitare - Saluto di Fontana",
-                "date": "2026-12-11",
-                "source": "Camera.it",
-                "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE10ZEh4allYQkt4UnFfb016Q0JjR1FBLXQtZlpwTkpDMnkwRGoxelJCMk1pVTd0Ukhhd2w4cFBuWldwamZ4T2tBbDZfT0tzOXhZaUdJR1ZSemEwbWcwRlN6X2oydlVZamJtSHZ1MzQ5cw?oc=5",
-                "category": "Istituzioni italiane",
-                "priority": "istituzioni",
-                "link_kind": "aggregatore"
-            },
-            {
-                "title": "Ukraine Facility: Council approves a tenth payment of just under €3 billion to support Kyiv’s recovery and modernisation",
-                "date": "2026-12-11",
-                "source": "Council, European Union",
-                "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQeE0xaTYtd1VJaW1ma3VRR25WWlVHeHhpOEpMeThLcGQxRUt2ODFVQlI5aFdHQV9NRXp2V3hDbVNVSjNDMHc2VXJzZlR4YmhuUTBTRzhwMEE1cE0zX21QLXZSLXZhVWM1bkN3YnpvMW5QZllxVlRFZTIyNjZUVDBGaDQyX1NrZ1pQR0NyaHpHTU9POTNXQUxMZ1pvUHNmemVES2J0dmF6VkVZTm1uUXJDeEZUM055R0JySmlaSU5JNGxvcmNmNDhyVW9JZkR3MlJJTThmbElHZDdQNDZadzhJUmgtb2dkYl9BMXIzRFB3cGllOWVtMWh0a3hydWQ1bUVoMzNKNVlMbDBYUGhyOXU4eEJsbXk?oc=5",
-                "category": "Europa e Unione europea",
-                "priority": "europa",
-                "link_kind": "aggregatore"
-            },
-            {
-                "title": "Comunicazioni Meloni, approvata risoluzione di maggioranza - Approvato decreto sicurezza",
-                "date": "2026-12-11",
-                "source": "Camera.it",
-                "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1lWEE2ZTFWbXFTaHI0ckxJM1lUalFoZExYcnpCWlM2d2tSclQxVWV2czFDWklsUnE5UXRWWmZfZGVnOHE3X3M1WW95ZkpibVRjUXJWcWRNeFVVN1JpXzh1dTJqbDZlRDJ4NmZhaTlOQQ?oc=5",
-                "category": "Istituzioni italiane",
-                "priority": "istituzioni",
-                "link_kind": "aggregatore"
-            },
-            {
-                "title": "European Business Wallets: Council and Parliament strike deal on digital tools to simplify interactions with public authorities",
-                "date": "2026-12-11",
-                "source": "Council, European Union",
-                "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPZkJ1dFA3ZmdGRlVSWHozZzVBam5PWkx5UnNYRWZiZE5rd0dMUnc5azdQejJnLXZNNl8tZjZWZEE4d2EtWEJINmtfNXM5X2FLMkRDbVhwY0pBemdfQlpOOVZfTl9Wc1RhX29aVk85b2pnVDd0Z0lheHZGRkUzR3ZZaDZ3Z0JkN0VEN21BM1gwblNCbW9kT1JnWDVqRDNaQjl0anlpM2pGOS05T29GSnFOMnlSclRINUVjMFNwN0dWLWJJYmZucThQWllwRVcza2tIdV9aakVrZnp2WGdnbG5DalRYVEl0aW5NT2gwczZDbmZRVWVDVi00dHRrWFRGLVZENzRjT2g3Z01tQk1oMDR4R1k2NUZuaGdfQ0JJTnFuZw?oc=5",
-                "category": "Europa e Unione europea",
-                "priority": "europa",
-                "link_kind": "aggregatore"
-            },
-            {
-                "title": "Montecitorio7 Leg 19 n. 185",
-                "date": "2026-12-11",
-                "source": "Camera.it",
-                "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5aSDVlUUpZNDFJMzQta0ZkdW1iZUlJYU1YVjZCU0ppZXhzNE1oUU9YNVB6T0Npa09vZ3Jqb3R4M0hZTlI4SkEzVk5KYVlUZFZnMmp6Qi1lLXQxM1hUZUl0OU92SmNTVXZCOV96SFdFMA?oc=5",
-                "category": "Istituzioni italiane",
-                "priority": "istituzioni",
-                "link_kind": "aggregatore"
-            },
-            {
-                "title": "Taxation: Council agrees to strengthen and simplify tax cooperation between EU member states",
-                "date": "2026-12-11",
-                "source": "Council, European Union",
-                "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxObG9GVmRZTzhFMDhRM1V1SVJrS25pVlNvWDB3bDNaN2ozV0RDaUFabjdKekpIUmJhc0tGN2t5c2hiVXEtWVRaNm9vdEhPTERzYmlJVDJEWkpEc1R2N0M1OGh5VmtoR1YzUlhLVjFTQWdmcE82VzdLV1I4UHEtd2pNTHlsZWdwQUxjWEpKRWY2ZzJtOWxST3pMdlEtRzkwR0VZYzFtak1ob1YxbnRMS0FLdkZXM0t5aGlrMUU4ZURfd1Yyb1U1TTlMbkc2WDRmbFM2SjA2MDYwX2ZPV1dod1ZmaWFPSXJ0S3JVejlTZ0xZaU0?oc=5",
-                "category": "Europa e Unione europea",
-                "priority": "europa",
-                "link_kind": "aggregatore"
-            },
-            {
-                "title": "XIX Legislatura - Lavori - Resoconti delle Giunte e Commissioni",
-                "date": "2026-12-11",
-                "source": "Camera.it",
-                "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQeFp0SHQ2RzRTR1JVWW5YaDhEVXd6VTg1eExvdkJNM1VuN2dhTUJqYlAtVHQ2SzIxa2RHa2RRYjBnVDFYeDRBNFhZbnJFOXUyZGdlZU9kaDhIZWc2djhPd25JWXR2UHgtcVI4SUVXVkU0MHBSZlV4YkZxNEQ0S0Y5Y29wR01QRWZqS2hnalp0T3UxdVFIX0I0dmRWVG1QMnE2MHY0cHUwUUxfa1J5SWZSSlNfV2U1enZtYVVUbXlzRkpjVHdSX0Roa1pVWXZ5SmJIem5wWUdWQy1GT3F4WTBNZ0tJdktlVXY1NzFmZF82OHhfa3JwQ0pIdWRKRWhueU1ZeFFQczZ4YVZ0RVU?oc=5",
-                "category": "Istituzioni italiane",
-                "priority": "istituzioni",
-                "link_kind": "aggregatore"
-            },
-            {
-                "title": "Democratic Republic of the Congo: Council updates and renews the EU autonomous restrictive measures regime",
-                "date": "2026-12-11",
-                "source": "Council, European Union",
-                "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQVG41T2FBUFlVbmVLZ0czLVZ5VWtRMHRQSUhtcVVUc05zR2daYjRLUWgteE9tMFItYTNBQXJxYkQtMlgzS0JDb3p3clEzb1lDNVVrUEhEdkZxWWVsQTI2Wks3a3gyOFVCQUVHZTUySlNLZHN1amRaT005Smk4TTN1TFJzdHhLZDNPX0RIZjJvVDVDT0lTUmdnMEV4MURkR1ZpamdpLUE0TjYxOW1ZU1BtZ0ZNbVpjLTJwOGtLWC1QQjFUSlJxbEZRbzFBNHMwaldJU1J5bWJMVjRLNUh3VjZ2U2VZQWhldzFDcnRlaVZJaE9LODRDRWhQczFDVUlaaUJnVnVR?oc=5",
-                "category": "Europa e Unione europea",
-                "priority": "europa",
-                "link_kind": "aggregatore"
-            },
-            {
-                "title": "PNRR - Lo stato di attuazione per il conseguimento della Decima rata",
-                "date": "2026-12-11",
-                "source": "Camera.it",
-                "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPRFBzT05Oci1pOXB3UlFxRm9YQXNueUlYOVdfY0ppZnpmNVhqQW9HdEJ0em82QUp2ZHlFMTBFcVU5NE8wWTFHUTNsdnpYQlJFbENFcGJGZ1dxV2MyOTNyaHRvWDhlTzEzNXNhRXlkNXVmVlNXMTF6WGs1enZ1QTVWcTlhRzVOWFJrUHBqRjNZa0JJdHlKRDRiZkt6X082elBtaG5FdnhnUWFENnlxcENsbDB3?oc=5",
-                "category": "Istituzioni italiane",
-                "priority": "istituzioni",
-                "link_kind": "aggregatore"
-            },
-            {
-                "title": "Simplification: Council greenlights new laws to support growing businesses and fast-track digitalisation",
-                "date": "2026-12-11",
-                "source": "Council, European Union",
-                "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxON09nMUZMb0p2Q1dmNGxTbjgzT2V2MVc3bzNLalQybjZmc1I2SkhrZVVNTExxZWlUMEs5SFBEX3VRRVNhZ0dXbXBMRmRtMHVWUFZ5MzF6NThUa1ZqajllcTdsSU11VXpieDMzUGFfWGtIVXhTSnJhekZpTFIwSW9tWDFwMW5MYWlSUXg3N0VTNTFuYm9JTzlPM3YzTElXdHkyQUFEYUplU0xnd2h5YkgzSDhjWWZBSUR6ejlreW9oZHFsOVJqUlpySDFFLVhIV1htT2hYMmlvOEhrczkwdDQzXzliQlM2SGNWTHFuMWNZWDIzYW9wZlUtOXE1RmJWRXpz?oc=5",
-                "category": "Europa e Unione europea",
-                "priority": "europa",
-                "link_kind": "aggregatore"
-            },
-            {
-                "title": "Archivio delle notizie - A.G. 479 - Schema DPR alta formazione artistica, musicale e coreutica: in Commissione 7a",
-                "date": "2026-12-11",
-                "source": "Senato della Repubblica",
-                "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB2QjkxS01yNTJiZGFBVUhzR1NtY1N0TUJGSTBoTGZTeGhfZjdLSWpIcUxYVFgyUFZCbTBxQXh5VVNpOFJxZ3ZLLW5kdjV1VEg0bzlPN0FUNzlUTk1Cbko3NjNFb05LQ3psVVZr?oc=5",
-                "category": "Istituzioni italiane",
-                "priority": "istituzioni",
-                "link_kind": "aggregatore"
-            },
-            {
-                "title": "Stability and growth pact: Council adopts decisions regarding Bulgaria and Hungary under the excessive deficit procedure",
-                "date": "2026-12-11",
-                "source": "Council, European Union",
-                "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOeW1FVjc0TmZ2dE9Bd2VSejFVMHBkSHdET2p1SmZKZXI0STBfNHk0Mzl4Q3JmYVNTUWV3YmxmRWYtRV80enRxeHlVaGYwbElzSmFqeHduOG0yT1FOUFRjY05KUlZSbkhBaWFYM0h3anJyMkFTelh6RXJDcHM0RXVQQUNiZ1FmZ2FTbXo1OEFrdXlycDYwQ1NDajhNRktiV1VkRTdVajQtbU03aDB4dU4zRTlDLXdfUFpaRmRJbUNyeTNqVVQ0OXlfZ1JsQ1M2YjlJQkdIS2ZCdW9KR0FzbzdDTnNUc0FabXZMN2JhUlNCLUlyYlBqQld0RHZVb3M0ZzhKQnNyTnVyeGJ2UVhlMmFFa1dibDJRUQ?oc=5",
-                "category": "Europa e Unione europea",
-                "priority": "europa",
-                "link_kind": "aggregatore"
-            },
-            {
-                "title": "Archivio delle notizie - A. G. 480 - Schema dlgs sulla concessione di spazi e aree pubblici di interesse culturale o paesaggistico: in Commissioni riunite 7a e 9a",
-                "date": "2026-12-11",
-                "source": "Senato della Repubblica",
-                "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5wdk5PODNyVjJVNVlTYnN4Q0c2cmJhT0FncVlTaklIc1RTT0ZfUmFocDZoSllLdlNlcUNXLVVRNHdFb2pTWUsxa1J3Y3BveGthMC0yckJkcUpoLXB1cHVnU1l2dENQV2U5TjJN?oc=5",
-                "category": "Istituzioni italiane",
-                "priority": "istituzioni",
-                "link_kind": "aggregatore"
-            },
-            {
-                "title": "Prossimamente: 14 - 27 dicembre 2026",
-                "date": "2026-12-11",
-                "source": "Council, European Union",
-                "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNYXBwZ2JHUWpibmI0MGxSR05mZHdkbkpsT0E1Mkt1RVlFZ2pTc2FQbUU1UWVfMUwxVG5QckZuUnF5THZicWFLVlNpazFSSHpNelJXMEwyU2sxX0VpVUdJY2J1RDdIWmRmYU5mWEFSVUNFUXBvc1ZZdGRwN2lacXM0ZnJHeHNIQW1rVXk3dFh3?oc=5",
-                "category": "Europa e Unione europea",
-                "priority": "europa",
-                "link_kind": "aggregatore"
-            },
-            {
-                "title": "Archivio delle notizie",
-                "date": "2026-12-11",
-                "source": "Senato della Repubblica",
-                "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPVXQ3X3pZZ0xCSTBkbWJPZHZqd3VhQkd2XzFpb2o2WkNNZEtVU0ZEc3hyQXZJMzRMRHZFQ01kLTlWZjlKZm5JZlMydlc5SEczcVYtTFpMckZTZzRraDgyS2VqMVM1eGpEd1FlMnFSTUZBaFM1UHZlUi1kTnZvSTh1Zk5Fbw?oc=5",
-                "category": "Istituzioni italiane",
-                "priority": "istituzioni",
-                "link_kind": "aggregatore"
-            },
-            {
-                "title": "Taxation: Council agrees new rules for tobacco and nicotine products",
-                "date": "2026-12-11",
-                "source": "Council, European Union",
-                "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPMktNNjZDRmhrTkpmS2dTUlg4ejAwekZQSzYwQzNrMm8wTFVMeXpFRmlsV2ZtNWxLamtHMDByNHZKay13T1dHSkVXVHdiUkxQcGJTWmljR2R3d3VTbFlGWlpIU3oxVE4xSGtsRmw4WDVxMWFLY3lpd1VhQnlzaThfWHVSTTN0eEVOUzFjdFRwTmE2V1VHM01jS3E1OEUxSkxDc0R1dlNFbVR1RWRpOEF1d3oycEp3YkdVQWI1T1llb3RvQ2Rsa2JkTmRmYTc2R1lL?oc=5",
-                "category": "Europa e Unione europea",
-                "priority": "europa",
-                "link_kind": "aggregatore"
-            },
-            {
-                "title": "Doc. CCXII, n. 4: audizioni in Commissioni congiunte 3a Senato e IV Camera",
-                "date": "2026-12-11",
-                "source": "Senato della Repubblica",
-                "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBvc3VlRnlVRm1vMlVFNXdhY1hCRGhCWUt6a2o1YkJrV3BDMFFUU0ZvZjF6NkNTNDJTUldyRUVVTkpmQmVNX3labXAyaHVleTNLZVFGNXo5SXUwMHZ6MVlPVUxacVdlZy04U2E0?oc=5",
-                "category": "Istituzioni italiane",
-                "priority": "istituzioni",
-                "link_kind": "aggregatore"
-            },
-            {
-                "title": "Weekly schedule of President António Costa",
-                "date": "2026-12-11",
-                "source": "Council, European Union",
-                "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNc2JtWkJEaW9rMlRpNlVlc0xqS25EUC1iQ0dnUEdRbkdpQTk1Y3NBei1SeWxDdWt2OEZKR3pua29nS2M0X3p3WGRRM09rT0lvUkNVM2g3TVBORXY3UWRob2dCMWJmU0RnQ296UHktMHRmSDd5bEY0RUlNUUtzTTQxVm1zZ0FuSWNSNzVTbUE2T0hoZ3RMT0tFYkFzTlE2TUlWZVo4NjhiWXdxMUpaRk04?oc=5",
-                "category": "Europa e Unione europea",
-                "priority": "europa",
-                "link_kind": "aggregatore"
-            },
-            {
-                "title": "Archivio delle notizie - Lavori parlamentari in Assemblea",
-                "date": "2026-12-11",
-                "source": "Senato della Repubblica",
-                "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBuRGFFUllSWFpBZzY1dVJ6SklweHJxcUhnNGVVNmtwT0tpYzAxS29tVGo5eTlZU01rT1FZYmxpVlBNVFY0ckRSZUZQQ2NGeC1vMVpVdllQOENxVE1hcnhYVlVsbWhGS1ZNcUE?oc=5",
-                "category": "Istituzioni italiane",
-                "priority": "istituzioni",
-                "link_kind": "aggregatore"
-            },
-            {
-                "title": "Archivio delle notizie - Audizioni in Commissione di inchiesta SARS-COV-2",
-                "date": "2026-12-11",
-                "source": "Senato della Repubblica",
-                "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBxejR6Yk9JRmpXcURjOFJyOXhVMUVoT05IX2kwV2ZwTzg5emRmQnlxckFNaXJUcG1hV2Zlamp0TEZOZldpMWItZkZOSzlpOU90bnpMaGRPZ3ZVdDJaRzlOaFdVWnJpWlRKbWc?oc=5",
-                "category": "Istituzioni italiane",
-                "priority": "istituzioni",
-                "link_kind": "aggregatore"
-            },
-            {
-                "title": "Avvisi",
-                "date": "2026-12-10",
-                "source": "Comune di Aprilia",
-                "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5DN1liODVQVXU4UndNalpxWGJBSmdXcDZhdFRabThWMDVFSkE1TW9mckVCcU9FMXdLUTdqczR1RjBibWNIOE9XWHBqZHlkdk9mN3ZYbTM1Mm53N1dkcU12R29GUTBRQQ?oc=5",
-                "category": "Città di Aprilia",
-                "priority": "aprilia",
-                "link_kind": "aggregatore"
-            },
-            {
-                "title": "Avviso agli operatori dello spettacolo viaggiante e dei circhi equestri",
-                "date": "2026-12-10",
-                "source": "Comune di Aprilia",
-                "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOVWllX3Z3a3VTd3VrUGFaMGhySTV3ei1icTB3U1l4bWZIWTNCNjVqU09ZeHM0RFFzNTJEc3ppNHY1LWJKaW5raU9aQ1hadjlLOHlwQXJVOWsyLXA2UmpyQWFKS3VYdFlCLTE2Z1J2X1hJUnBpd251eF9HYW16Z195OGNwTGF4RzZIbHpRc0t1UXpFRGZYYjFxU0NYenVZNW9uS1pCajRiakRXN1U5d2VieA?oc=5",
-                "category": "Città di Aprilia",
-                "priority": "aprilia",
                 "link_kind": "aggregatore"
             },
             {
@@ -2188,22 +2224,31 @@ window.UDCLocalData = {
                 "link_kind": "aggregatore"
             },
             {
-                "title": "Press release - Press briefing on next week’s plenary session",
+                "title": "Giornata Internazionale della Montagna",
                 "date": "2026-12-10",
-                "source": "Parlamento europeo",
-                "url": "https://www.europarl.europa.eu/news/en/press-room/20261210IPR49319/",
-                "category": "Europa e Unione europea",
-                "priority": "europa",
-                "link_kind": "diretto"
+                "source": "Consiglio Regionale del Lazio",
+                "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPMC1yeV94LVR6b3pFNDhxUU5WZWkxcVBfdEFfSFhua2MycUoycU1oMEhWa3BQRVEwa2MwUUI1Q3ZFNE0tdlg4czRudTc0T0d5MGkzNU0xWjZqSWxlUm9nRUpjWlM5OC00UVBIY3ZaSG1XVWdhREkzNEZPM01BVEdneU1OeHlDMGo2c1BxTQ?oc=5",
+                "category": "Regione Lazio",
+                "priority": "regione_lazio",
+                "link_kind": "aggregatore"
             },
             {
-                "title": "Press release - Deal to secure military mobility in the EU",
-                "date": "2026-12-10",
-                "source": "Parlamento europeo",
-                "url": "https://www.europarl.europa.eu/news/en/press-room/20261204IPR49241/",
-                "category": "Europa e Unione europea",
-                "priority": "europa",
-                "link_kind": "diretto"
+                "title": "Interruzione idrica mercoledì 9 dicembre 2026.",
+                "date": "2026-12-09",
+                "source": "Comune di Aprilia",
+                "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQN1U1RFI3aHd0X0Zoc3lMbWpCUk5zel80UDIxakRLVVRyNWQ2ekdLQjFaTHFLZmdkYWFtYlV1ZEdlTHRBN2w5YUZUYjlzVE9FLWR1RExkcmNpMEZackVhRWZma25Wd2NwZVJ4MnlJZmlMb25rWmk2M1dwNzZPXzF6QW5sREM4andzZmZaYU9B?oc=5",
+                "category": "Città di Aprilia",
+                "priority": "aprilia",
+                "link_kind": "aggregatore"
+            },
+            {
+                "title": "Rilascio autorizzazione per installazioni temporanee degli spettacoli viaggianti",
+                "date": "2026-12-09",
+                "source": "Comune di Aprilia",
+                "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQUE1UYk9FSG04TmdkQmZZeUJrdGdlVVB4cWNLUUJNejdNN1ZROFpUS1d6cmFubXZuNC1fUWNERmdHbGVJSUlOeHI2V2x0clNMZXdwZW15Q1RMQ0FpTzlMc0M4aWJGQ2RUWGxlbFRJSUhzcGlOQmU3N0ZfQVdYZmJtb0JOc0h2aXNYMTdwMDNFN1ctN1hfdWxOUVp0M2ljVkNTZ2dINUtIQmlsamo1VFdraXYzUENLVHFh?oc=5",
+                "category": "Città di Aprilia",
+                "priority": "aprilia",
+                "link_kind": "aggregatore"
             },
             {
                 "title": "Udc | Antonio De Poli: «Contro jihadismo e fanatismo islamico una battaglia di civiltà. Difendiamo le radici cristiane, la nostra libertà e i diritti delle donne»",
@@ -2218,10 +2263,19 @@ window.UDCLocalData = {
                 "title": "Aggressione Romano | De Poli (Udc): solidarietà e vicinanza a Saverio, auguri di pronta guarigione",
                 "date": "2026-12-09",
                 "source": "UDC Italia",
-                "url": "https://www.udc-italia.it/aggressione-romano-de-poli-udc-solidarieta-e-vicinanza-a-saverio-auguri-di-pronta-guarigione/",
+                "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxONHR6RF9zNE1jVlRBbDY5ZEExN1NORW50ZG5WS3UwbG9JdE5fM0Q4V2JIcU9BNGhsZ1ZBOWIzdzk5Vngwb1VYUlZseEx3QlRNMUR5OUxzX094M1ZKTjBHUVhHeldsMWhkd2wtZUJsRm4wNEdqQnBuT1Q5ZlhRMmp0Y0lQTm9VajZkVHlBSEhsRU1vZUdqVHVFR1Q4UDhSaXhZdTJ1QjBlS2k3cnJIV0UxdWRDeS1RSFR1bVNJ?oc=5",
                 "category": "UDC nazionale",
                 "priority": "udc_nazionale",
-                "link_kind": "diretto"
+                "link_kind": "aggregatore"
+            },
+            {
+                "title": "Manovra 2027 | Lorenzo Cesa propone 10 milioni l’anno per le vittime del terrorismo",
+                "date": "2026-12-09",
+                "source": "UDC Italia",
+                "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSVZndUZpMG8yTEpveUFKRlFSQlpkRk94TGxnSFhBUFRXNXdDZU5CNFo4MXVTRlI2X2g4b2FlcjJybExtRHBOSEg0Rm82RzBvYzVVNmZlR2tkdzhPMjlwWVdxOUpiTEtndFJ6cEQxdW9rb1Z2cXRVRmlzc090M2RzUUhnSEdoZ2dDSzVtUExNdnN3NjltcXR1RGNBTEFYR2lEUXRGQlZvTDlyeWM?oc=5",
+                "category": "UDC nazionale",
+                "priority": "udc_nazionale",
+                "link_kind": "aggregatore"
             },
             {
                 "title": "Tassa Automobilistica 2027 – Informativa ai cittadini",
@@ -2231,15 +2285,6 @@ window.UDCLocalData = {
                 "category": "Regione Lazio",
                 "priority": "regione_lazio",
                 "link_kind": "aggregatore"
-            },
-            {
-                "title": "Manovra 2027 | Lorenzo Cesa propone 10 milioni l’anno per le vittime del terrorismo",
-                "date": "2026-12-09",
-                "source": "UDC Italia",
-                "url": "https://www.udc-italia.it/manovra-2027-lorenzo-cesa-propone-10-milioni-lanno-per-le-vittime-del-terrorismo/",
-                "category": "UDC nazionale",
-                "priority": "udc_nazionale",
-                "link_kind": "diretto"
             },
             {
                 "title": "Festival di Musica Sacra della Regione Lazio, al via la seconda edizione",
@@ -2264,6 +2309,15 @@ window.UDCLocalData = {
                 "date": "2026-12-09",
                 "source": "Regione Lazio",
                 "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNSVhuRlBuVl82SW1GZ0h5VUtVaDN5OG5yaUliTllialNHenZaZ3RpeF9leF9aUUV1Njh1WGhyVnVsZ0pVRklUeWZzbjYzeFE4R29VZ0w4SFIxSnRlTTVqMFg2X1lUSVBYTFUzVDh4Q0VrZWFwV0VMTUhodGxkNFpjT0FuT0xlaVNGNS14V3ZNWjRvaEtoQ2NvdkZCeGdGTVJ5WWhwWVZFWHJQcWEweDVYVlpDcHRNXzhtS0dhVkYtcFJwanh3elRLYldPZ0gwQk9yUFY1SkVYeUZwdlhaci1pbUZ3?oc=5",
+                "category": "Regione Lazio",
+                "priority": "regione_lazio",
+                "link_kind": "aggregatore"
+            },
+            {
+                "title": "Giornata mondiale dei Diritti Umani",
+                "date": "2026-12-09",
+                "source": "Consiglio Regionale del Lazio",
+                "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5ibThfT1QwU1prczhiU1hDUlhNNTFpT2FfckdCX2R1czZ0ZVZQbjFKbGR3WlJOTkNQUzhGcXBQczdneG1YU1hGakFPVXZpdDlmTkJXOTNGS2NqVWR4NTV0Umt6dXE0aExmY0dlVUc2UlF6UQ?oc=5",
                 "category": "Regione Lazio",
                 "priority": "regione_lazio",
                 "link_kind": "aggregatore"
@@ -2323,6 +2377,15 @@ window.UDCLocalData = {
                 "link_kind": "aggregatore"
             },
             {
+                "title": "Manovra 2027 | Lorenzo Cesa: Bene i fondi per la difesa in cybersicurezza e il Semestre UE, l’Italia protagonista in Europa",
+                "date": "2026-12-04",
+                "source": "UDC Italia",
+                "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPcGlfOU5oUWloOFJkdVFuNWltdFh1ZVFIR1dUYS1QOHpwcVVGU2NUQldoVFZnWVR6dFlKcG4temdhVFRjS1pYYXJLRWZtTzdBYVQ3M2gwVjI0ZWdYV1pYdTdCWWluUDMzQ1JQaU9naDJaVWcwY3N2NG9xTlJZeWhValBKMFVmQzBsWXcyeXJaVFk5S2pvcllXUy1HRjVfVHk5alRsNEwyZlR4WWdqZWdyZF9qbGtlWUt2eTdpUmxxaklVYUdkbWhCYnNFaVZ4eEZ0ZjFIeWx3RUJhejZvN1E?oc=5",
+                "category": "UDC nazionale",
+                "priority": "udc_nazionale",
+                "link_kind": "aggregatore"
+            },
+            {
                 "title": "Avviso agli utenti UMA del Lazio",
                 "date": "2026-12-04",
                 "source": "Regione Lazio",
@@ -2338,15 +2401,6 @@ window.UDCLocalData = {
                 "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ZaTd1b05jaWd4aXJvTDVlWE9BeDVYS2xFRnM5UEVGSlVUd2Z3ZXVySXFUZHluSldici1MSndCMVlvRXZmbmk4bnhUSDlNWVl2Z0d5MHVTemxqdzh4LXlHWkVLUF9kdEI2TzlCeUdYSmxUdjdUaEY2VE5QQ1FBSnc?oc=5",
                 "category": "Regione Lazio",
                 "priority": "regione_lazio",
-                "link_kind": "aggregatore"
-            },
-            {
-                "title": "Manovra 2027 | Lorenzo Cesa: Bene i fondi per la difesa in cybersicurezza e il Semestre UE, l’Italia protagonista in Europa",
-                "date": "2026-12-04",
-                "source": "UDC Italia",
-                "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPcGlfOU5oUWloOFJkdVFuNWltdFh1ZVFIR1dUYS1QOHpwcVVGU2NUQldoVFZnWVR6dFlKcG4temdhVFRjS1pYYXJLRWZtTzdBYVQ3M2gwVjI0ZWdYV1pYdTdCWWluUDMzQ1JQaU9naDJaVWcwY3N2NG9xTlJZeWhValBKMFVmQzBsWXcyeXJaVFk5S2pvcllXUy1HRjVfVHk5alRsNEwyZlR4WWdqZWdyZF9qbGtlWUt2eTdpUmxxaklVYUdkbWhCYnNFaVZ4eEZ0ZjFIeWx3RUJhejZvN1E?oc=5",
-                "category": "UDC nazionale",
-                "priority": "udc_nazionale",
                 "link_kind": "aggregatore"
             },
             {
@@ -2377,30 +2431,12 @@ window.UDCLocalData = {
                 "link_kind": "aggregatore"
             },
             {
-                "title": "Buoni servizio, pubblicato il bando per la non autosufficienza 2027",
-                "date": "2026-12-03",
-                "source": "Regione Lazio",
-                "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1QYXdmX3NweXVHYkhXRk1mZmdiR20tNkdvREN0MWV5STZocm13ZFhYZnZndUthV3ZoZnczSjZXcVMwNzd2SnBQMGl0dlFmdWJPR2c2SzFtWHg2SDdFRFBNTy1aZlJrWG95SDJDU1I2MjBlSFNRQkE?oc=5",
-                "category": "Regione Lazio",
-                "priority": "regione_lazio",
-                "link_kind": "aggregatore"
-            },
-            {
                 "title": "Dl Sicurezza | Antonio De Poli (Udc), bene stretta sui social per minori, ora Parlamento approvi ddl",
                 "date": "2026-12-03",
                 "source": "UDC Italia",
                 "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxObk4tS3d1RkJ3V3pOdHgxZFNIYU80ZnhwdU10X1VhanVlbVFFeXBwcGRiMlRJT0ZXY2RmbEpZbXVqVE1uUFlfQlBFVk51U05NN2ZnSzYyTXU5d3UxRVpZN1k1cm9zRVBRSXk0d2tFSVAwY3Q4US1ELXBVS3U4Y3JHejFMaUVPazhidVpnTGZYeHJDZ2pBR0dSbmtNWFhRRm1yUFFzVUt4eVMwSkpTemJZT18zbzlPVFQ5QUJjdmdR?oc=5",
                 "category": "UDC nazionale",
                 "priority": "udc_nazionale",
-                "link_kind": "aggregatore"
-            },
-            {
-                "title": "Fiera nazionale della piccola e media editoria Più Libri Più Liberi Si parte!",
-                "date": "2026-12-03",
-                "source": "Regione Lazio",
-                "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTkpPMzU0M1Z1b25mV1hRQk04VzdqTDN4NE5mSjNxRXBtWU1nMFE5dndKVngyQkFyeXROcDJmVzFfbUdwcXYxVmhGaXppY0RkM1ozVnNkY2FHZURIN200SW1ueFpTVjJvRXN6eXVoTG1yVlNmNllYWGg1Nl9zSERiRWxQdHYxREE3bUdYSzVtWDBQNlNpR0VlRVZuNmtnX0U5SFZ1T1daU19hSmY0TkE?oc=5",
-                "category": "Regione Lazio",
-                "priority": "regione_lazio",
                 "link_kind": "aggregatore"
             },
             {
@@ -2413,46 +2449,10 @@ window.UDCLocalData = {
                 "link_kind": "aggregatore"
             },
             {
-                "title": "Droni per trasporto sanitario, primo volo notturno a Roma tra due ospedali",
+                "title": "Buoni servizio, pubblicato il bando per la non autosufficienza 2027",
                 "date": "2026-12-03",
                 "source": "Regione Lazio",
-                "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBudlBreXZ5RTR4OUkzVVIwNElRREwyNDBwbDVUSDFGckt4bndxcm9GM0RwaDhFS3hQaWlIaWFKUl9qRHRqNV9NVmJaS2JtbHZwZGRwR1Y4c2N4bFdoNldMT3FaeW80bmZfY1pjeHBvVk1wdFRBYTY2U0dBTQ?oc=5",
-                "category": "Regione Lazio",
-                "priority": "regione_lazio",
-                "link_kind": "aggregatore"
-            },
-            {
-                "title": "Avviso pubblico n. 3 operai specializzati autisti di ambulanza - SILD Viterbo",
-                "date": "2026-12-03",
-                "source": "Regione Lazio",
-                "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOTkpsQklhNEpYbjJPTkZseEd4WkRmaTJlbGhWOWdJUFM3Vk1hR1FMMVI2Yy1MNWRfMTE1YTZpeEhCaUpmUTd6MzNVcHNsQzlEVFJidUpLZ3VGYzR0QTdCNElsNzg3ajdiSEs0N3dXbUJhUGVqbUVpbzFZNVB5bS1jYnBodm5LMHJKZ0FreWNJSF9TT2VPcGc?oc=5",
-                "category": "Regione Lazio",
-                "priority": "regione_lazio",
-                "link_kind": "aggregatore"
-            },
-            {
-                "title": "Cisgiordania | Antonio De Poli (Udc): basta attacchi ai cristiani, difendere la libertà religiosa",
-                "date": "2026-12-02",
-                "source": "UDC Italia",
-                "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQWDFuOEM2a3ExOVJFdDJNWHF0U3JmaGhxQ05uN29Bd3BKZjRObTMxRFB1TDVhdDBJOGdIeEFBVzdnMFg4NzNrTUVONWVYeVBoQTFKcTJoeF9BWXlGLS00T0dHWjNnZ3JsamtnWW1aZjkzekZUYlFfSzNsQW5NeXN6dVktVXBPOWFzbkluak9qZDV5N0JqUU5IT0ZLcVZic050UjJoYkVXX015VE5VenJxNkYyb2RBa1lnR1E?oc=5",
-                "category": "UDC nazionale",
-                "priority": "udc_nazionale",
-                "link_kind": "aggregatore"
-            },
-            {
-                "title": "Social e minori | Antonio De Poli: bene governo sui limiti di accesso, serve anche educaizone digitale",
-                "date": "2026-12-02",
-                "source": "UDC Italia",
-                "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNY2lFMVBSQkU4X09oSmdrX0U3YjRqZlhnbzN5THM0NWtReUFRdHlxSlEwbkFlcllrWkZnZ3VkenMtSnl0QWMyWGNCM2F1MXd5eHAxX0xUT2VfbGhrMDJTYUFsT0ZtcGpVNTItcmNKUGd4dXRHQktfd1hfZ2NMMUt3eDA3TDBlYmxWTGV6ZFlYUWdwN1dOUTlOSmJLVHFxckl1dFJtZzdVQXQ2U09abmgwUlh1QlRhTkktSXJWTTN2MTBXUFk?oc=5",
-                "category": "UDC nazionale",
-                "priority": "udc_nazionale",
-                "link_kind": "aggregatore"
-            },
-            {
-                "title": "Apicoltura: Pubblicato Regolamento regionale n. 24 del 2 dicembre 2026",
-                "date": "2026-12-02",
-                "source": "Regione Lazio",
-                "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPRzhwMkxVYlZQTTlHc2NEbzZPeTZjbVNLWTF0NUpuaFR6Zi1hSkVlQlpSczcyWWsyTXpraUZaNUlqdThhSGNJZW5OeU50TXByeW9KOGcwVGwyX1diWU9ZTkxQVl9QT05BSUZQWmtaYWdXa0NMdHNkQmtVbGhQN1dlSTBsV2hFbkhuLWR2OGxlYUxsM3E4Q0pnWnYzU3czZnRfQkNHQnJVS0g2dnR1VEFHTQ?oc=5",
+                "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1QYXdmX3NweXVHYkhXRk1mZmdiR20tNkdvREN0MWV5STZocm13ZFhYZnZndUthV3ZoZnczSjZXcVMwNzd2SnBQMGl0dlFmdWJPR2c2SzFtWHg2SDdFRFBNTy1aZlJrWG95SDJDU1I2MjBlSFNRQkE?oc=5",
                 "category": "Regione Lazio",
                 "priority": "regione_lazio",
                 "link_kind": "aggregatore"
