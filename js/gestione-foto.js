@@ -116,9 +116,15 @@
         };
         const home = checkbox('Mostra nella Home', photo.home !== false);
         const gallery = checkbox('Mostra nella galleria', photo.galleria !== false);
-        return { dateLabel, options, values: () => ({
-            data: date.value, home: home.checked, galleria: gallery.checked
-        }) };
+        return {
+            dateLabel,
+            options,
+            values: () => ({
+                data: date.value,
+                home: home.checked,
+                galleria: gallery.checked
+            })
+        };
     }
     function renderList() {
         const node = $('items');
@@ -160,7 +166,11 @@
                 runBusy(async () => {
                     const next = catalog.map((p) =>
                         p.file === photo.file
-                            ? { ...p, ...fields.values(), titolo: input.value.trim() || 'Fotografia UDC Aprilia' }
+                            ? {
+                                  ...p,
+                                  ...fields.values(),
+                                  titolo: input.value.trim() || 'Fotografia UDC Aprilia'
+                              }
                             : p
                     );
                     await saveCatalog(next, 'Aggiorna dati fotografia');
@@ -197,15 +207,20 @@
             replace.addEventListener('click', () => {
                 const file = replacement.files[0];
                 if (!file) return status('Seleziona prima la nuova immagine.', true);
-                if (!window.confirm('Sostituire la fotografia mantenendo i dati selezionati?')) return;
+                if (!window.confirm('Sostituire la fotografia mantenendo i dati selezionati?'))
+                    return;
                 const metadata = { ...fields.values(), titolo: input.value.trim() || photo.titolo };
                 runBusy(async () => {
                     const basename = await uploadImage(file);
                     await readCatalog();
                     if (!catalog.some((p) => p.file === photo.file))
                         throw new Error('Foto originale non più presente nel catalogo.');
-                    await saveCatalog(catalog.map((p) => p.file === photo.file
-                        ? { ...p, ...metadata, file: basename } : p), 'Sostituisci fotografia');
+                    await saveCatalog(
+                        catalog.map((p) =>
+                            p.file === photo.file ? { ...p, ...metadata, file: basename } : p
+                        ),
+                        'Sostituisci fotografia'
+                    );
                     status('Fotografia sostituita. Il file precedente resta nel repository.');
                 });
             });
@@ -337,8 +352,11 @@
             status('Seleziona da 1 a 10 fotografie.', true);
             return;
         }
-        const metadata = { data: $('photo-date').value, home: $('photo-home').checked,
-            galleria: $('photo-gallery').checked };
+        const metadata = {
+            data: $('photo-date').value,
+            home: $('photo-home').checked,
+            galleria: $('photo-gallery').checked
+        };
         runBusy(async () => {
             // Per evitare di perdere file caricati in caso di errore, aggiorna il catalogo
             // dopo ogni singolo upload, poi rilegge il SHA aggiornato.

@@ -916,7 +916,9 @@
             return 'senza-data';
         return years.includes(archiveParams.get('anno'))
             ? archiveParams.get('anno')
-            : all ? 'tutte' : archiveCurrentYear;
+            : all
+              ? 'tutte'
+              : archiveCurrentYear;
     };
     const archiveMonth = /^(0[1-9]|1[0-2])$/.test(archiveParams.get('mese') || '')
         ? archiveParams.get('mese')
@@ -929,7 +931,7 @@
                     ? !archiveMonth || archiveDate(x).slice(5, 7) === archiveMonth
                     : y === 'senza-data'
                       ? !archiveDate(x)
-                    : archiveDate(x).startsWith(y + (archiveMonth ? '-' + archiveMonth : ''))
+                      : archiveDate(x).startsWith(y + (archiveMonth ? '-' + archiveMonth : ''))
             )
             .sort((a, b) => archiveDate(b).localeCompare(archiveDate(a)));
     };
@@ -955,12 +957,14 @@
                         '"' +
                         (y === selected ? ' selected' : '') +
                         '>' +
-                        (y === 'tutte' ? 'Tutte le fotografie' : y === 'senza-data'
-                            ? 'Senza data'
-                            : y +
-                              (y === archiveCurrentYear
-                                  ? ' · Anno in corso'
-                                  : ' · Archivio storico')) +
+                        (y === 'tutte'
+                            ? 'Tutte le fotografie'
+                            : y === 'senza-data'
+                              ? 'Senza data'
+                              : y +
+                                (y === archiveCurrentYear
+                                    ? ' · Anno in corso'
+                                    : ' · Archivio storico')) +
                         '</option>'
                 )
                 .join('') +

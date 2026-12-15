@@ -91,8 +91,7 @@ try {
                       }).format(new Date())
                   )
         );
-        if (path === 'foto.html')
-            assert.ok((await archive.locator('.gallery figure').count()) > 0);
+        if (path === 'foto.html') assert.ok((await archive.locator('.gallery figure').count()) > 0);
         await archive.locator('select[name="mese"]').selectOption('09');
         await archive.locator('form.archive-filter button[type=submit]').click();
         await archive.waitForURL(/mese=09/);
