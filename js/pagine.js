@@ -550,9 +550,9 @@ window.UDCBuildPages = function (dependencies) {
             `<section class="section section-white">` +
             ('<div class="container"><span class="kicker">Archivio fotografico</span><h2>' +
                 'Momenti e incontri</h2>') +
-            ('<p class="section-lead">Consulta le fotografie per anno e mese. Le immagini ' +
+            ('<p class="section-lead">Consulta tutte le fotografie oppure filtra per anno e mese. Le immagini ' +
                 'prive di data documentata sono nella sezione Senza data.</p>' +
-                `${archiveControls(fotoArchivio)}` +
+                `${archiveControls(fotoArchivio, true)}` +
                 `${
                     selectedPhotos.length
                         ? '<div class="gallery">' +

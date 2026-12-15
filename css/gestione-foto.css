@@ -289,3 +289,7 @@ footer p {
         grid-template-columns: 1fr;
     }
 }
+
+.photo-options { display: grid; gap: 6px; margin: 12px 0; }
+.photo-options input[type=checkbox] { width: auto; margin: 0 6px 0 0; padding: 0; }
+.item input[type=file] { max-width: 100%; font-size: .85rem; }

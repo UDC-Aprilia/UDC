@@ -96,6 +96,30 @@
                 .forEach((b) => (b.disabled = false));
         }
     }
+    function photoFields(photo) {
+        const dateLabel = document.createElement('label');
+        dateLabel.textContent = "Data dell'evento";
+        const date = document.createElement('input');
+        date.type = 'date';
+        date.value = photo.data || '';
+        dateLabel.append(date);
+        const options = document.createElement('div');
+        options.className = 'photo-options';
+        const checkbox = (text, checked) => {
+            const label = document.createElement('label');
+            const control = document.createElement('input');
+            control.type = 'checkbox';
+            control.checked = checked;
+            label.append(control, text);
+            options.append(label);
+            return control;
+        };
+        const home = checkbox('Mostra nella Home', photo.home !== false);
+        const gallery = checkbox('Mostra nella galleria', photo.galleria !== false);
+        return { dateLabel, options, values: () => ({
+            data: date.value, home: home.checked, galleria: gallery.checked
+        }) };
+    }
     function renderList() {
         const node = $('items');
         node.textContent = '';
@@ -118,6 +142,15 @@
             input.maxLength = 160;
             label.append(input);
             el.append(label);
+            const fields = photoFields(photo);
+            el.append(fields.dateLabel, fields.options);
+            const replacementLabel = document.createElement('label');
+            replacementLabel.textContent = 'Nuova immagine per sostituzione';
+            const replacement = document.createElement('input');
+            replacement.type = 'file';
+            replacement.accept = 'image/jpeg,image/png,image/webp';
+            replacementLabel.append(replacement);
+            el.append(replacementLabel);
             const bar = document.createElement('div');
             bar.className = 'buttons';
             const save = document.createElement('button');
@@ -127,12 +160,12 @@
                 runBusy(async () => {
                     const next = catalog.map((p) =>
                         p.file === photo.file
-                            ? { ...p, titolo: input.value.trim() || 'Fotografia UDC Aprilia' }
+                            ? { ...p, ...fields.values(), titolo: input.value.trim() || 'Fotografia UDC Aprilia' }
                             : p
                     );
-                    await saveCatalog(next, 'Aggiorna didascalia fotografia');
+                    await saveCatalog(next, 'Aggiorna dati fotografia');
                     status(
-                        'Didascalia aggiornata. Sarà visibile dopo la pubblicazione GitHub Pages.'
+                        'Dati fotografia aggiornati. Saranno visibili dopo la pubblicazione GitHub Pages.'
                     );
                 })
             );
@@ -157,7 +190,26 @@
                     );
                 });
             });
-            bar.append(save, remove);
+            const replace = document.createElement('button');
+            replace.type = 'button';
+            replace.className = 'secondary';
+            replace.textContent = 'Sostituisci';
+            replace.addEventListener('click', () => {
+                const file = replacement.files[0];
+                if (!file) return status('Seleziona prima la nuova immagine.', true);
+                if (!window.confirm('Sostituire la fotografia mantenendo i dati selezionati?')) return;
+                const metadata = { ...fields.values(), titolo: input.value.trim() || photo.titolo };
+                runBusy(async () => {
+                    const basename = await uploadImage(file);
+                    await readCatalog();
+                    if (!catalog.some((p) => p.file === photo.file))
+                        throw new Error('Foto originale non più presente nel catalogo.');
+                    await saveCatalog(catalog.map((p) => p.file === photo.file
+                        ? { ...p, ...metadata, file: basename } : p), 'Sostituisci fotografia');
+                    status('Fotografia sostituita. Il file precedente resta nel repository.');
+                });
+            });
+            bar.append(save, replace, remove);
             el.append(bar);
             node.append(el);
         }
@@ -260,6 +312,24 @@
             };
             img.src = object;
         });
+    async function uploadImage(file) {
+        const bytes = await optimize(file);
+        const basename =
+            'foto-' +
+            new Date()
+                .toISOString()
+                .replace(/[-:.TZ]/g, '')
+                .slice(0, 14) +
+            '-' +
+            Math.random().toString(36).slice(2, 9) +
+            '.jpg';
+        await request(fileApi('assets/' + basename), 'PUT', {
+            message: 'Aggiungi fotografia ' + basename,
+            content: encodeBase64(bytes),
+            branch: session.branch
+        });
+        return basename;
+    }
     $('upload').addEventListener('submit', (event) => {
         event.preventDefault();
         const files = [...$('photos').files];
@@ -267,27 +337,15 @@
             status('Seleziona da 1 a 10 fotografie.', true);
             return;
         }
+        const metadata = { data: $('photo-date').value, home: $('photo-home').checked,
+            galleria: $('photo-gallery').checked };
         runBusy(async () => {
             // Per evitare di perdere file caricati in caso di errore, aggiorna il catalogo
             // dopo ogni singolo upload, poi rilegge il SHA aggiornato.
             for (let i = 0; i < files.length; i++) {
                 const file = files[i];
                 status(`Caricamento ${i + 1}/${files.length}: ${file.name}`);
-                const bytes = await optimize(file);
-                const basename =
-                    'foto-' +
-                    new Date()
-                        .toISOString()
-                        .replace(/[-:.TZ]/g, '')
-                        .slice(0, 14) +
-                    '-' +
-                    Math.random().toString(36).slice(2, 9) +
-                    '.jpg';
-                await request(fileApi('assets/' + basename), 'PUT', {
-                    message: 'Aggiungi fotografia ' + basename,
-                    content: encodeBase64(bytes),
-                    branch: session.branch
-                });
+                const basename = await uploadImage(file);
                 await readCatalog();
                 const title =
                     $('caption').value.trim() ||
@@ -297,8 +355,8 @@
                         .slice(0, 160) ||
                     'Fotografia UDC Aprilia';
                 await saveCatalog(
-                    [...catalog, { file: basename, titolo: title }],
-                    'Pubblica nuova fotografia in galleria'
+                    [...catalog, { file: basename, titolo: title, ...metadata }],
+                    'Pubblica nuova fotografia'
                 );
             }
             $('upload').reset();

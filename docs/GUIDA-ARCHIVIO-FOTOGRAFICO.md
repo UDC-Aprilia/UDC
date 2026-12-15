@@ -1,0 +1,3 @@
+# Gestione fotografica
+
+Archivio unico `data/foto.json`. Le proprietà facoltative `data` (AAAA-MM-GG o vuoto), `home` e `galleria` (booleani) sono modificabili da `gestione-foto.html`. Le proprietà assenti mantengono entrambe le destinazioni attive. Entrambe false nascondono la foto dalle sezioni e dalla ricerca; il file resta pubblico nel repository. La galleria mostra tutte le fotografie per impostazione predefinita, con filtri anno/mese e Senza data. La sostituzione carica un nuovo file e aggiorna la voce esistente; il file precedente resta nel repository. Nessuna data storica è presunta. Le immagini caricate sono ottimizzate come prima. Controllare GitHub Actions dopo ogni modifica.

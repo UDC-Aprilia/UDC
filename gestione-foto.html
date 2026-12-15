@@ -126,6 +126,14 @@
       Didascalia comune (facoltativa)
       <input id="caption" maxlength="160" placeholder="Es. Incontro del coordinamento ad Aprilia"/>
      </label>
+     <label>Data dell'evento (facoltativa)
+      <input id="photo-date" type="date"/>
+     </label>
+     <div class="photo-options">
+      <label><input id="photo-home" type="checkbox" checked/> Mostra nella Home</label>
+      <label><input id="photo-gallery" type="checkbox" checked/> Mostra nella galleria</label>
+     </div>
+     <p class="help">Lascia vuota la data se non è documentata. Deseleziona entrambe le destinazioni per nascondere le foto.</p>
      <button id="publish" type="submit">
       Pubblica fotografie
      </button>
@@ -138,7 +146,7 @@
        3. Fotografie pubblicate
       </h2>
       <p>
-       Modifica le didascalie o rimuovi foto dalla galleria. Le immagini rimosse restano nella cronologia GitHub.
+       Modifica didascalie, date e destinazioni, sostituisci o rimuovi fotografie. Le immagini rimosse restano nella cronologia GitHub.
       </p>
      </div>
      <button class="secondary" id="refresh" type="button">

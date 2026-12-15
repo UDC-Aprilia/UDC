@@ -848,10 +848,11 @@
     d.eventi.sort((a, b) => String(b.data).localeCompare(String(a.data)));
     d.comunicati.sort((a, b) => String(b.data).localeCompare(String(a.data)));
     // Una sola sorgente per la galleria e la Home: data/foto.json.
-    const fotoArchivio = Array.isArray(d.foto)
+    const fotoCatalogo = Array.isArray(d.foto)
         ? d.foto.filter((f) => f && typeof f.file === 'string' && f.file.trim())
         : [];
-    const fotoCasuali = [...fotoArchivio];
+    const fotoArchivio = fotoCatalogo.filter((f) => f.galleria !== false);
+    const fotoCasuali = fotoCatalogo.filter((f) => f.home !== false);
     // Fisher-Yates: ordine nuovo ad ogni caricamento della pagina.
     for (let i = fotoCasuali.length - 1; i > 0; i--) {
         const j = Math.floor(Math.random() * (i + 1));
@@ -908,23 +909,26 @@
         ]
             .sort()
             .reverse();
-    const archiveSelection = (items) => {
+    const archiveSelection = (items, all = false) => {
         const years = archiveYears(items);
+        if (all) years.unshift('tutte');
         if (archiveParams.get('anno') === 'senza-data' && items.some((x) => !archiveDate(x)))
             return 'senza-data';
         return years.includes(archiveParams.get('anno'))
             ? archiveParams.get('anno')
-            : archiveCurrentYear;
+            : all ? 'tutte' : archiveCurrentYear;
     };
     const archiveMonth = /^(0[1-9]|1[0-2])$/.test(archiveParams.get('mese') || '')
         ? archiveParams.get('mese')
         : '';
-    const archiveItems = (items) => {
-        const y = archiveSelection(items);
+    const archiveItems = (items, all = false) => {
+        const y = archiveSelection(items, all);
         return items
             .filter((x) =>
-                y === 'senza-data'
-                    ? !archiveDate(x)
+                y === 'tutte'
+                    ? !archiveMonth || archiveDate(x).slice(5, 7) === archiveMonth
+                    : y === 'senza-data'
+                      ? !archiveDate(x)
                     : archiveDate(x).startsWith(y + (archiveMonth ? '-' + archiveMonth : ''))
             )
             .sort((a, b) => archiveDate(b).localeCompare(archiveDate(a)));
@@ -936,9 +940,10 @@
         'class="text-link" href="eventi.html">Eventi</a> · <a class="text-link" ' +
         'href="comunicati.html">Stampa</a> · <a class="text-link" href="foto.html">' +
         'Fotografie</a></nav>';
-    const archiveControls = (items) => {
-        const selected = archiveSelection(items);
+    const archiveControls = (items, all = false) => {
+        const selected = archiveSelection(items, all);
         const years = archiveYears(items);
+        if (all) years.unshift('tutte');
         if (items.some((x) => !archiveDate(x))) years.push('senza-data');
         return (
             '<form class="archive-filter" method="get"><label>Anno <select name="anno">' +
@@ -950,7 +955,7 @@
                         '"' +
                         (y === selected ? ' selected' : '') +
                         '>' +
-                        (y === 'senza-data'
+                        (y === 'tutte' ? 'Tutte le fotografie' : y === 'senza-data'
                             ? 'Senza data'
                             : y +
                               (y === archiveCurrentYear
@@ -979,7 +984,7 @@
         );
     };
     const selectedEvents = archiveItems(d.eventi);
-    const selectedPhotos = archiveItems(fotoArchivio);
+    const selectedPhotos = archiveItems(fotoArchivio, true);
     const selectedPress = archiveItems(d.comunicati);
     const civicSection =
         '<section class="section section-white elite-editorial"><div ' +
