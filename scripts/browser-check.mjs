@@ -82,13 +82,17 @@ try {
         await year.waitFor({ state: 'visible' });
         assert.equal(
             await year.inputValue(),
-            await archive.evaluate(() =>
-                new Intl.DateTimeFormat('it-IT', {
-                    timeZone: 'Europe/Rome',
-                    year: 'numeric'
-                }).format(new Date())
-            )
+            path === 'foto.html'
+                ? 'tutte'
+                : await archive.evaluate(() =>
+                      new Intl.DateTimeFormat('it-IT', {
+                          timeZone: 'Europe/Rome',
+                          year: 'numeric'
+                      }).format(new Date())
+                  )
         );
+        if (path === 'foto.html')
+            assert.ok((await archive.locator('.gallery figure').count()) > 0);
         await archive.locator('select[name="mese"]').selectOption('09');
         await archive.locator('form.archive-filter button[type=submit]').click();
         await archive.waitForURL(/mese=09/);
