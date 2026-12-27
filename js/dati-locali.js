@@ -1422,13 +1422,13 @@ window.UDCLocalData = {
         }
     ],
     "webNews": {
-        "updated_at": "2026-12-27T18:35:45+00:00",
+        "updated_at": "2026-12-27T23:15:16+00:00",
         "items": [
             {
-                "title": "Meloni | Page 69",
+                "title": "La Russa lancia l'ipotesi di Meloni al Quirinale, ira del campo largo",
                 "date": "2026-12-27",
-                "source": "Governo.it",
-                "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZElQYTJjekQxUnJyZjJSRU1kTXJxSFFnSmFxQ2RUeUtVdEhWN016ckVxQ0k5VGVNby05cHNINTd1ZjJFU0JuYzFHc19wYzZzMHA0LVJjSWtsWnhBbzhwVkt0MzVmN3dMdm1IXzJmVmgxWHYxXzctX1oteHNvWU5RS1kyMFFlRkY2aVRZcXVFbTY0cjE1OHR1ZjBMRXk4bXhwX01RdXZ4WnIwSUx2ZEUwb1VfakhpcHdlckpIcA?oc=5",
+                "source": "ANSA",
+                "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPVlM0Z3ljWGVnVFZteGxEczBpVUlDMXZZSTNEWmt3bHJmeGRHMTc2VXZpMW1mbFFVM3ZTUEF6Nko0RzgySWlucUV2VG1jSnRhYmthNWV0OU9hMkQybXB1TklfXy1ZR1BUcVlvZ1hLekE5MzE3TVFGLUFHb3NDM093QjdRZEtBd0dwVkxRMnFjajlUajNVenJuU0ZnQi02SjdBRTFLSXNUa0xBNTd2aFhHeWtWek4zMmgzUmhtSFR0a2R2N2RYbXhpbDZjdjdJMXZUOTAxbU9uaXRTZlRyRjdOX3lZX3dtMG9NRFdNUjdYYk1XUXp5LXU3UU9WT3pmSy1kbUHSAYcCQVVfeXFMTkxUcG8xOERNTnVPZERtYXJFbVMyMnJqN0VLdHlpZGJlbzRqUEY5R21UVHR1Yzl4S2szbVEwSFl0eDVfYmNELTY4QUViSFhpMDVCTzRJNUlyMmNBakpZSVNMMmdqb3I0QVlyUG5EdjdzS2JzOU5KZm54TTN5Zjc4LW53eHlfZXQxa1hqblNVcndwSlRocW5zYUxBVkFyYjhTWmo0enRWakZpTUMtVlF1ajJHYUJ6ZnlLeDJ6TUxIRjR4Y1lwU21jY0JEVW9HRTFZeWRpNHY1b0VwSDVhX0JVUmVndzA1dEp3Wi1NNzFYU19BZG5QWklsYUJrSnVnS1VnTjhLYk83RFU?oc=5",
                 "category": "Italia · notizie nazionali",
                 "priority": "italia",
                 "link_kind": "aggregatore"
@@ -1443,10 +1443,10 @@ window.UDCLocalData = {
                 "link_kind": "aggregatore"
             },
             {
-                "title": "La Russa: 'Per l'Italia vedrei bene in futuro Meloni presidente della Repubblica'",
+                "title": "Un anno di politica in Emilia-Romagna",
                 "date": "2026-12-27",
                 "source": "ANSA",
-                "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPVlM0Z3ljWGVnVFZteGxEczBpVUlDMXZZSTNEWmt3bHJmeGRHMTc2VXZpMW1mbFFVM3ZTUEF6Nko0RzgySWlucUV2VG1jSnRhYmthNWV0OU9hMkQybXB1TklfXy1ZR1BUcVlvZ1hLekE5MzE3TVFGLUFHb3NDM093QjdRZEtBd0dwVkxRMnFjajlUajNVenJuU0ZnQi02SjdBRTFLSXNUa0xBNTd2aFhHeWtWek4zMmgzUmhtSFR0a2R2N2RYbXhpbDZjdjdJMXZUOTAxbU9uaXRTZlRyRjdOX3lZX3dtMG9NRFdNUjdYYk1XUXp5LXU3UU9WT3pmSy1kbUHSAYcCQVVfeXFMTkxUcG8xOERNTnVPZERtYXJFbVMyMnJqN0VLdHlpZGJlbzRqUEY5R21UVHR1Yzl4S2szbVEwSFl0eDVfYmNELTY4QUViSFhpMDVCTzRJNUlyMmNBakpZSVNMMmdqb3I0QVlyUG5EdjdzS2JzOU5KZm54TTN5Zjc4LW53eHlfZXQxa1hqblNVcndwSlRocW5zYUxBVkFyYjhTWmo0enRWakZpTUMtVlF1ajJHYUJ6ZnlLeDJ6TUxIRjR4Y1lwU21jY0JEVW9HRTFZeWRpNHY1b0VwSDVhX0JVUmVndzA1dEp3Wi1NNzFYU19BZG5QWklsYUJrSnVnS1VnTjhLYk83RFU?oc=5",
+                "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPaHhuQ2Q0Qnk4RzVlUHZVclUybDBYMUp6MGZTTFZMcHlWTG13SlZfcGhkbEpjdGRHLWkxUnNzbEU2dVdHYUJDWXZWVUp2WmZycFc3c1VqVkY0aTI3T1BvQ0dXUlZhTDlHM1ZUQkgxbXZtRG1kWDNIT2pDZ2hLMGM4Mjd2d0tDeDdFcHFHQm1iQ0YxTDM0THRkd0t1TTJkZmVLQWFsM0szQko0NmdmdmFGV05nUVJoY1lHOWdKQlVDbV83RWJKSExDMmVYMEnSAdIBQVVfeXFMT2FVZlRFOUdFajJId0IxN04wM1pYWHhIa254NUN5NmtOVEdiRjVKU3R3NUQ0NUVkVkg4UGRUbnd0WXhfWWJDR1dDQW02bkJDMURTQlJXdnhERGNQa1lmSXZyVzgwMDBuQk55TlRXV3VfbEZINVhHU1BxdVdBS2dPLWZscWdUMnhUbV84RkZnWmpOS09yVzNSczBGMlY2U0VKd3Bqam9PSnBTdWFFaGFXV1k3NjltTHBHX0JfZFc3bkNnNDF5cXpRN2xEUW45OG9PaG93?oc=5",
                 "category": "Italia · notizie nazionali",
                 "priority": "italia",
                 "link_kind": "aggregatore"
@@ -1461,10 +1461,19 @@ window.UDCLocalData = {
                 "link_kind": "aggregatore"
             },
             {
-                "title": "Un anno di politica in Emilia-Romagna",
+                "title": "La Russa: 'Per l'Italia vedrei bene in futuro Meloni presidente della Repubblica'",
                 "date": "2026-12-27",
                 "source": "ANSA",
-                "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPaHhuQ2Q0Qnk4RzVlUHZVclUybDBYMUp6MGZTTFZMcHlWTG13SlZfcGhkbEpjdGRHLWkxUnNzbEU2dVdHYUJDWXZWVUp2WmZycFc3c1VqVkY0aTI3T1BvQ0dXUlZhTDlHM1ZUQkgxbXZtRG1kWDNIT2pDZ2hLMGM4Mjd2d0tDeDdFcHFHQm1iQ0YxTDM0THRkd0t1TTJkZmVLQWFsM0szQko0NmdmdmFGV05nUVJoY1lHOWdKQlVDbV83RWJKSExDMmVYMEnSAdIBQVVfeXFMT2FVZlRFOUdFajJId0IxN04wM1pYWHhIa254NUN5NmtOVEdiRjVKU3R3NUQ0NUVkVkg4UGRUbnd0WXhfWWJDR1dDQW02bkJDMURTQlJXdnhERGNQa1lmSXZyVzgwMDBuQk55TlRXV3VfbEZINVhHU1BxdVdBS2dPLWZscWdUMnhUbV84RkZnWmpOS09yVzNSczBGMlY2U0VKd3Bqam9PSnBTdWFFaGFXV1k3NjltTHBHX0JfZFc3bkNnNDF5cXpRN2xEUW45OG9PaG93?oc=5",
+                "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNdHhjbEtSWEttTWcwTWRPcUNIZHR5aGZORjByUk1WYzF5QmNDbUtvUUhxREtxX2doVnU5NFk1NGVBajdUMEpoZnpzRVdUTmR1VEhPNzFXYTc4am55RG5RODRieDg1Vnd3LWRlc2ZVUURUZzhIX3FDcnFxWVotMkJ1eHMtTHpSTUI3R2hxajNrLXRFVjJxdFJDakJfVUVOVm9TdEJJQXJLMm5OLWF0c0YwQktRMzJRdy1BUWRCdV9oT2ZLbUpheDFZUmVMWXB5OTM1SzJnOG9KRXRjNHpoN19lTl9TRnZzN0syS2VJbG8zS1Z3ZVpBRkFMR2RVR3FLZVFyY1RmUG96cXp0SXPSAYcCQVVfeXFMTkxUcG8xOERNTnVPZERtYXJFbVMyMnJqN0VLdHlpZGJlbzRqUEY5R21UVHR1Yzl4S2szbVEwSFl0eDVfYmNELTY4QUViSFhpMDVCTzRJNUlyMmNBakpZSVNMMmdqb3I0QVlyUG5EdjdzS2JzOU5KZm54TTN5Zjc4LW53eHlfZXQxa1hqblNVcndwSlRocW5zYUxBVkFyYjhTWmo0enRWakZpTUMtVlF1ajJHYUJ6ZnlLeDJ6TUxIRjR4Y1lwU21jY0JEVW9HRTFZeWRpNHY1b0VwSDVhX0JVUmVndzA1dEp3Wi1NNzFYU19BZG5QWklsYUJrSnVnS1VnTjhLYk83RFU?oc=5",
+                "category": "Italia · notizie nazionali",
+                "priority": "italia",
+                "link_kind": "aggregatore"
+            },
+            {
+                "title": "Election day off limits per i fuorisede, correzione in arrivo",
+                "date": "2026-12-27",
+                "source": "ANSA",
+                "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOaUxOZUZhNXBDSkQwRTJhNDI1YUpIT1hBS0hXZjU5MjI0eURIbGNtcm8yYUw2U2tlYVcxVXlsamtVeXByMnhiTU1qS1Z2UEhNaTdPQmxYdmZwd0RBY1NCVm9mMWZfT0NDaldFb0lmZHFkelVGc25ZODBPTkFPMFB2LTZhNVNwblN3WUk5TFI3bERZSktmZEphbkJJbXJzVlM2NzRkSUFIOUlJMlJKakN3MzRlaXVLYkhYLU5BR3g4QXBYbGNRSmhPTHFzTHkwQThfM1F3MGtBd3Zmb09GUkF4N1BiVGRMVGhZYkppRFhHYTN0d2NDRTFNTFdGONIBgAJBVV95cUxPeWZVQlNzcUYzZlRBZllzTmxGS0tZdjRKX1lmeXdkUTNXS29faXBvOG1wTzBzeFBMX1V4T1N6YWFMbTRBVzdra0FQbHlma0VocXFOc3dUOHRuM1pRUGdOOF9QRVlGWkZSTWF5S1VudmFISmFSUE0tN3dOUVJrd0g3YmdUVkhTNHN3VDRKdFZYczV5MllXUnc4UlQyRXRSZEo2T1JydXdLQ2lBQ0djSThObW9ON3BqWGk0X1FPYkdtZDZySDFOdDEtazZkQU1iT3U4Z2pfLTNzOEU0LVRBMmt0TXZQaXdlZ2llT3U1bl9GZ1ZrWmJwMW9wcjZoOGVnXy1w?oc=5",
                 "category": "Italia · notizie nazionali",
                 "priority": "italia",
                 "link_kind": "aggregatore"
@@ -1479,19 +1488,28 @@ window.UDCLocalData = {
                 "link_kind": "aggregatore"
             },
             {
-                "title": "Voto fuorisede, in arrivo finestra per la revoca se ci sarà l'election day",
+                "title": "A Milano al corteo pro-Pal anche Siher: \"Ogni notte in prigione mostra che siamo sulla strada giusta”",
                 "date": "2026-12-27",
                 "source": "ANSA",
-                "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOaUxOZUZhNXBDSkQwRTJhNDI1YUpIT1hBS0hXZjU5MjI0eURIbGNtcm8yYUw2U2tlYVcxVXlsamtVeXByMnhiTU1qS1Z2UEhNaTdPQmxYdmZwd0RBY1NCVm9mMWZfT0NDaldFb0lmZHFkelVGc25ZODBPTkFPMFB2LTZhNVNwblN3WUk5TFI3bERZSktmZEphbkJJbXJzVlM2NzRkSUFIOUlJMlJKakN3MzRlaXVLYkhYLU5BR3g4QXBYbGNRSmhPTHFzTHkwQThfM1F3MGtBd3Zmb09GUkF4N1BiVGRMVGhZYkppRFhHYTN0d2NDRTFNTFdGONIBgAJBVV95cUxPeWZVQlNzcUYzZlRBZllzTmxGS0tZdjRKX1lmeXdkUTNXS29faXBvOG1wTzBzeFBMX1V4T1N6YWFMbTRBVzdra0FQbHlma0VocXFOc3dUOHRuM1pRUGdOOF9QRVlGWkZSTWF5S1VudmFISmFSUE0tN3dOUVJrd0g3YmdUVkhTNHN3VDRKdFZYczV5MllXUnc4UlQyRXRSZEo2T1JydXdLQ2lBQ0djSThObW9ON3BqWGk0X1FPYkdtZDZySDFOdDEtazZkQU1iT3U4Z2pfLTNzOEU0LVRBMmt0TXZQaXdlZ2llT3U1bl9GZ1ZrWmJwMW9wcjZoOGVnXy1w?oc=5",
+                "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOaEJEYzk0dVdQTjNfMGpMbFJhMFZFZVdsTV9JVVp0THYwazFfcnRaN3JZcWJ2SFZqYVo2eEEtV0JTTTkyc2N4Z2NJRTFoSkh5d0JEY3dzaDlYVExiaVhaUHZCeW9ZeWQzaDlrYzVXZjJuY1RrZ3M2dzFmOWpheFhwRjB6X2F1SDRFQXNtLWIxeFRxZFpMZHRNbDVEd1R6Ymd3NF9lX25uVzAxSGVScU9VTjVzYmVEc2JBRXZKS1pDcXNNM3I2S2VOSXVOMFRLWTY3V00tYm1iS1BKN1lxejhPajJlaF9adTNUNkpBVXJGcnVOeFJ5dTNUMFR3?oc=5",
                 "category": "Italia · notizie nazionali",
                 "priority": "italia",
                 "link_kind": "aggregatore"
             },
             {
-                "title": "Prosatore regista italiano dell'anno a Capri, Hollywood",
+                "title": "Colnago: Abodi, innovatore che ha portato eccellenza italiana nel mondo",
                 "date": "2026-12-27",
                 "source": "ANSA",
-                "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNTHFoRzlWUms1VmVJVTlEX0VEdnc0OXV5LXc2NmZQeElGVlQ1SWcxUEZKOEloc3VzYVJERHdHbUpWbTB5WmZpbGxVSjRWUm9hTTlTdGJFRkhhcDB6Yk5mUEJsSWFmY2hIeVdUMmdjc1FUZHVuZTB4ZjVBcEJUZVBDUS1DVnNFaWVOV3JqTXYtMi1fZWNnUmR1bHhKbVJ2ZUh1NnNGcHA2YmNSMC1yanJjV0JvY2tXeTdtR2llY0N6R3lFdjRLOG5UWG8yaXB4WkRrZlM0a0RNWXptRHfSAeABQVVfeXFMTXJlcGI2WHBPT1pBY01keHI3NW1nb1dYbU9xTnFfdGh5VUp2UWVSQ0x3bTJDQTlON05WMnZmem1aWm9hUndRZEpTNjNXR1BISUZ6amlBQXRjZ21ZTXMtZ2tYamo5M1doMmRJX3pUUnNibFAyMTNQYU4wQXFSY2tiMGhVeTBJdTlaUnNHSC1UUGF6bmxMU1BFWm1WQXhLclFiQVdYLXRhV2NCaDBoSzRPTmRHeW9UUkJBREpxX0NNZkNqeklDSHJvQXNuOXJ3NlQ5NW11ZDJvZkU4OFQwWTcwQkM?oc=5",
+                "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxObWRlMG50TVhoZEoxb2N2cHpJVHNwYkdKdFRTZTUycXJmTWE4TmFMNG5OUW80UzRuU3FoN0JPeVA2QlRRS0duZUdOc2xmVmRfWjBpTjhUMGx1ZWFKcndKdWRzTHdHaks0SzZJSHk3TTV1V0pyMWxYb1E1ZE5DWV9Ia21vamNzTFhkRlNPRG1uN0tBVU5yTGdwS09hY25wR0k2X1llajRtb0h4Y0xFVzJzV3M0OXlGSVNkWHBrWlRBSEY0bUI3WlU0OGRNMFVfS1I4bXFaeklsZ3ZabDg2NXVXRFIyRUpEcm1nZmxWRGhQSTZfR085Vk8tZDRZZGpnZjTSAYQCQVVfeXFMT3dYWmU3WUkwRlI0MXVwa3dNY0pxWlpvd2t1RVFDYkpKS3Q2WHhlVHZMVF8wcjZiWFFxQmpRdk1xLVZCbC1kbzJSYkZhWENGeFU1U1k1b3lvRUZoWEduT1pfLVlHdFdMOWJhc2lVWmdRWTUtUGFsTGxXZFN0ZHd2LTFZOWtWeFJLU0dhU1Y4SU5sbURPTTQ1LVI0dHdmOGVQcVV1UDJJRFExdkNtZ0djbG9sb3JJRXhFS0JBYUg0ZzB5TXlOeFBxanNYb0FNT0dITTFmR1ZoYjc3R244b1ZOcVJZSGh4ZGZDR1lMajZQaThweG5TeUlUZEdrck5sRUZRM29fYU4?oc=5",
+                "category": "Italia · notizie nazionali",
+                "priority": "italia",
+                "link_kind": "aggregatore"
+            },
+            {
+                "title": "Voto fuorisede, in arrivo finestra per la revoca se ci sarà l'election day",
+                "date": "2026-12-27",
+                "source": "ANSA",
+                "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPamdVbGpoZ3MzM01XWmMtRVZkbzF1d0ZaMERtN2JqUHc1ZEJ0cU4zQ2x5eG5yNTBkV2F4c3V6d1l3MG1TdmItbnNWTW5oYzc2ZkNVYVQ2cGJDZXoxSnZQQXBGcmJKSzhxTXJMcHRIZElmWnk2MWJqMXJpblBjdnpQWm13U29YQ1JJMXp6STkyZkRtQU5INVozRjFnWHZ0OXM4RDRBOHdwcVUxc1R5M1hqdW5aNWctRnVNNUJJMUp0ck04Q1dhUURjMDNqZHNSNVgtVXdNcWxTbnZOWHhhdUU5TW5UdURRTWY5OVI5cThBN1BvWXFSR1lwUDVsblpTLUFHMXJIUtIBgAJBVV95cUxPeWZVQlNzcUYzZlRBZllzTmxGS0tZdjRKX1lmeXdkUTNXS29faXBvOG1wTzBzeFBMX1V4T1N6YWFMbTRBVzdra0FQbHlma0VocXFOc3dUOHRuM1pRUGdOOF9QRVlGWkZSTWF5S1VudmFISmFSUE0tN3dOUVJrd0g3YmdUVkhTNHN3VDRKdFZYczV5MllXUnc4UlQyRXRSZEo2T1JydXdLQ2lBQ0djSThObW9ON3BqWGk0X1FPYkdtZDZySDFOdDEtazZkQU1iT3U4Z2pfLTNzOEU0LVRBMmt0TXZQaXdlZ2llT3U1bl9GZ1ZrWmJwMW9wcjZoOGVnXy1w?oc=5",
                 "category": "Italia · notizie nazionali",
                 "priority": "italia",
                 "link_kind": "aggregatore"
@@ -1512,6 +1530,15 @@ window.UDCLocalData = {
                 "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZ2Nqc2t0N1h2NVA1YzdVMVRvalVSbjh4VHk2VTJ5bmQyR0gtNGI1LTkyb1M4VGgxRF9wMHd0RUYzUXo0VHN5X1lQbzB4V2doempvY0tBRFdlaTNmSUI4MXpSdHhVclVtcUFCbDVGTWtDSUUwbXlXMUhOWXRRNG9sREpVMA?oc=5",
                 "category": "Istituzioni italiane",
                 "priority": "istituzioni",
+                "link_kind": "aggregatore"
+            },
+            {
+                "title": "Meloni",
+                "date": "2026-12-26",
+                "source": "Governo.it",
+                "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQTk1zWUhUa3FLTkE4ZXBQYVhfcGtqOWJoclhUX3NTbG9Rb0ozbGZnMGZDOTBMd2w4aU5ybWJTZ3oxQWozWG02UmMzLTZvTFFuRU8xVFpVTkxidV9JVHE4cGxRS21KWkRxODlmZzFoaGgzRVFwSjJlaHRoMS00UVhsREtVQ2EwM1BlUWRnMXVhTzFSOVhYczNpamRPb1VZNG1IRFBkaWtMSmNNekd2TUo0akZWdUZrVk1YczM5Qg?oc=5",
+                "category": "Italia · notizie nazionali",
+                "priority": "italia",
                 "link_kind": "aggregatore"
             },
             {
@@ -1578,10 +1605,10 @@ window.UDCLocalData = {
                 "link_kind": "aggregatore"
             },
             {
-                "title": "In Serbia alle 12 crolla l'affluenza alle presidenziali rispetto alle politiche",
+                "title": "Occasione o bluff, divide la neonata Commissione sul disagio giovanile",
                 "date": "2026-12-26",
                 "source": "ANSA",
-                "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNZEI5SnpZakhtVmhQbDJXTHBNWTVnX191NnEyUWNBaHRsamxWV0wycFVtellaX0JOOHdMdEFVWHVkN3ByOUZJZms0RzNTUWV2RS1nQk9hVVYySDU0OWtJakhGcFpqNWpzR1BjaTRKMmpPRTdTLXZ5TDV3Y3lwOEJBUzFBMmVzcXlrcERma3NFTUhvc2t4NF9Nbmo2TGZodXBpTWlkVEFxYklVTE55QjkxX05RU1VMSGRFdkFzcVVOUVRiQVNMTjZZdnRzQm1odUFMTnhkbHY4YVU4RU8wY2Y4TTdMOTc4R1pLTEk5QkZtNGFnZGVZUVdGNzFhSUzSAYICQVVfeXFMTzV3dWEzTHBhMkxka1RxSWRYQnZscnB5TzJNTTE1aWczcmlHcE90NktmcnVkTDZabzN4dkpqYzZpX1RtZEZFaDlfTTBRVUtUTXlRNDM3S2x2eVNWTWVVVkx1QndHZVRmZE11VFFSNHBZWVJrQkZEU183OGl2bUhLV0FSUVlDNEFrTktONjhOb2syQ1I1TjVVVEtyb01kZ1RKZG1HZENQNkdrT2laekVXVWt0MmY4MnlMa215WnZJUVFCVGx3UmlXb2E5VE04TlVxQV95NS1LOXRaUm44ejNVZndHY25GS3dvb1NKalpDeW5KQlI2UWJNRW1TVVRBVVhCclpR?oc=5",
+                "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNZnJkWVBHNWNURlYzckVUdDJGbmNYWmlua2JGTXo2Vkx4RHFoZ3NXZ1JHc0tzTk1uOGdHMENkdXRPcVZUam1aaEhTc0VKXzQtMGxwQTBiR2hTWGgzcUhScURpMWZDaVdqcWJNRjZDRlViNnBiMWRFWXVGTDZWTExxaHlOcjFGcTI5SV9FUTMzSUJoRk5kNUU5Y1M2SmNGeEFYNHphaENpUEJtTU04eWlxb1RuLU9ta1NoSzJCZTJ2OGo4bWluOVBkajJtQUtEc0RDRDBOOGR0YVdhaDFrOG41RW5pd0JTT3F0TVNxc0xTMEl1THAzMUhz0gH8AUFVX3lxTE5tYzlWLWl3VXR6S042TWwzT1lNUFhwZGZ6YzJkVFRrel9ybUVMOWxPZmFmQno3ejV4Y2x5MW81NVlSdmZ4akZpQTJocXFpc09pc0hzZThINHR1aXJqdGdjNkN1UW9fSFk3eWxaRXp3R0dabXBRQm1RWDNGbnZqY2VVSnRqNG5aY2t0aXhPcHZDbkFVXzFlcUR4YTdqcEZ3b19WdW9pWU9GdnBCSmNEZlk1Q2hTZk10N0NaVU1keFdBaWJ6aGMycml6bUQ4UWZLVlY3MFpBSGFUS3cyUjB2TWcwcXZSOVZtd3pXSm1PTk15VWk2dDVtam0yczJacg?oc=5",
                 "category": "Italia · notizie nazionali",
                 "priority": "italia",
                 "link_kind": "aggregatore"
@@ -1596,10 +1623,10 @@ window.UDCLocalData = {
                 "link_kind": "aggregatore"
             },
             {
-                "title": "Occasione o bluff, divide la neonata Commissione sul disagio giovanile",
+                "title": "In Serbia alle 12 crolla l'affluenza alle presidenziali rispetto alle politiche",
                 "date": "2026-12-26",
                 "source": "ANSA",
-                "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNZnJkWVBHNWNURlYzckVUdDJGbmNYWmlua2JGTXo2Vkx4RHFoZ3NXZ1JHc0tzTk1uOGdHMENkdXRPcVZUam1aaEhTc0VKXzQtMGxwQTBiR2hTWGgzcUhScURpMWZDaVdqcWJNRjZDRlViNnBiMWRFWXVGTDZWTExxaHlOcjFGcTI5SV9FUTMzSUJoRk5kNUU5Y1M2SmNGeEFYNHphaENpUEJtTU04eWlxb1RuLU9ta1NoSzJCZTJ2OGo4bWluOVBkajJtQUtEc0RDRDBOOGR0YVdhaDFrOG41RW5pd0JTT3F0TVNxc0xTMEl1THAzMUhz0gH8AUFVX3lxTE5tYzlWLWl3VXR6S042TWwzT1lNUFhwZGZ6YzJkVFRrel9ybUVMOWxPZmFmQno3ejV4Y2x5MW81NVlSdmZ4akZpQTJocXFpc09pc0hzZThINHR1aXJqdGdjNkN1UW9fSFk3eWxaRXp3R0dabXBRQm1RWDNGbnZqY2VVSnRqNG5aY2t0aXhPcHZDbkFVXzFlcUR4YTdqcEZ3b19WdW9pWU9GdnBCSmNEZlk1Q2hTZk10N0NaVU1keFdBaWJ6aGMycml6bUQ4UWZLVlY3MFpBSGFUS3cyUjB2TWcwcXZSOVZtd3pXSm1PTk15VWk2dDVtam0yczJacg?oc=5",
+                "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNZEI5SnpZakhtVmhQbDJXTHBNWTVnX191NnEyUWNBaHRsamxWV0wycFVtellaX0JOOHdMdEFVWHVkN3ByOUZJZms0RzNTUWV2RS1nQk9hVVYySDU0OWtJakhGcFpqNWpzR1BjaTRKMmpPRTdTLXZ5TDV3Y3lwOEJBUzFBMmVzcXlrcERma3NFTUhvc2t4NF9Nbmo2TGZodXBpTWlkVEFxYklVTE55QjkxX05RU1VMSGRFdkFzcVVOUVRiQVNMTjZZdnRzQm1odUFMTnhkbHY4YVU4RU8wY2Y4TTdMOTc4R1pLTEk5QkZtNGFnZGVZUVdGNzFhSUzSAYICQVVfeXFMTzV3dWEzTHBhMkxka1RxSWRYQnZscnB5TzJNTTE1aWczcmlHcE90NktmcnVkTDZabzN4dkpqYzZpX1RtZEZFaDlfTTBRVUtUTXlRNDM3S2x2eVNWTWVVVkx1QndHZVRmZE11VFFSNHBZWVJrQkZEU183OGl2bUhLV0FSUVlDNEFrTktONjhOb2syQ1I1TjVVVEtyb01kZ1RKZG1HZENQNkdrT2laekVXVWt0MmY4MnlMa215WnZJUVFCVGx3UmlXb2E5VE04TlVxQV95NS1LOXRaUm44ejNVZndHY25GS3dvb1NKalpDeW5KQlI2UWJNRW1TVVRBVVhCclpR?oc=5",
                 "category": "Italia · notizie nazionali",
                 "priority": "italia",
                 "link_kind": "aggregatore"
@@ -1650,28 +1677,10 @@ window.UDCLocalData = {
                 "link_kind": "aggregatore"
             },
             {
-                "title": "Campo largo alla prova delle primarie, il nodo di filtri e regole",
+                "title": "Meloni: 'Natale momento importante per nostra fede, tradizione, identità'",
                 "date": "2026-12-25",
                 "source": "ANSA",
-                "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPdzZCZmtaR2JuVlUtUWJ4T3dYODVxaDBDdlFMeE9DZjhybEVET1AtMlY5dkZVdHlYRjVYYV93YklJM1g0THdmR0w5TVQtXzRqUnU4cG9BNWRwY0ZESmxLaTBqUUttQk9rMlo3MG1oNFBBX3hPTnoya3U4NzhZeS1KU3ZxeUNKdEF5T1NpanotTGVaY0hOQ3QwV3k1Tlp1RGVFajFuZlBPeEw3ZTJPYXhDclRPRVFQU2djRUxtWTVsTGoxLU1WemFaMGs0VFo5R25DVjFtQUNxUWIyLVA1TUpndm1qcFN2WC1zVUMxdFZ6OTnSAfYBQVVfeXFMTUhIYUF3RExiTGtMb2ZNTm5ZRUtaOEoxeDVhVlJ1ZEVXeHRIWWNwRVpBZU02OVdkdmx2RzRrSHNIOWp3T0tnOWMxS3gzUlc5RHZHSjFWanltVVRjRm9lWHVtVnl1TURBdnl3X2ttTUtRRmN3UkwzUW8zcFNWWG5jOVlCSVplTGluY2lKcFlndzVKaFRLZGJJLTE1OTV0UkRKSlBDX0FaN1NoOERVNUZOLXdYS0lGbFRWeTVISExfMjNxeHJSMDRxRWJ1RUpoTW1FLS1LOThKcXBvMjFXUVpGLUhEWGpsU2NESGk4SHphY3VtVm55dFpR?oc=5",
-                "category": "Italia · notizie nazionali",
-                "priority": "italia",
-                "link_kind": "aggregatore"
-            },
-            {
-                "title": "Si rompe il ghiaccio, turisti italiani finiscono nel lago di St. Moritz",
-                "date": "2026-12-25",
-                "source": "ANSA",
-                "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOc0VobWdLU3V0d1JjVzRhYm1NaGRFa3JfelpxVF9EaUhLUC1BXzNGZFkzUU5taHVDbUR6VmZIT2EtTFhrSWxwdXdDSE5NQklvSnRyRk1NRHNSbXgwVnhBSjlkZWRXemtZYmhkZFRWU0pTcW9pUDhPcGhJQ19NQi0xb0dqUjJQQWFiVjNRRjEycGhabUFVbWYwemdKOWMzSG9OanRhWlhlclAtNThxcjQ2WjMtMHBORjhGcE5FeXZ0YkM5bnIzbDJPSXdnckQ1V1B1MjlRdjVZWUdWZWYtcGROSmZvQ1NDX09FVGZ3VFpWUjM3djR3RDJn?oc=5",
-                "category": "Italia · notizie nazionali",
-                "priority": "italia",
-                "link_kind": "aggregatore"
-            },
-            {
-                "title": "Messa di Natale in carcere a Firenze, saluto del Papa ai detenuti",
-                "date": "2026-12-25",
-                "source": "ANSA",
-                "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOYXVOYnVwZ0V1SmZmcDNmWHExc0xkblphWmZabTEwaGlLQ0hSTDZXQkk1ckRmc2xOZjJWcXdKLTBwTTZ3aEd1SDYxM2FmU182dG5nVzRwVUpiZ1I5UHJRYWFmUktvR0ZJTVJvS3FaUzc5cHVmUktOM29pSTk3VGU2R3FQZXJPMXpacjNoSm1hbjFNVDFfV3ZCZ3VZVzUyT0k1dUl5cHFvb0UwUVY0STRlX2VKemxualBwVnJDejlwbDIxOWpJOWxDazE1ejdkaDA1MnQzMGpWR18tSmtEc0l0RWdUcFk4WEJPcy1YLXRkTknSAfYBQVVfeXFMTTVIN2xyT3dTV2ktd0ZydE9yTnhVQlliSTF1TkRxcHk4SWUwQ3NtMmdEb253US1ZLWtsQXVXNVZrZDV2NkdYaDVTNENibGdTUWtsanlJLTllcF9HQ2VlNUs1RGdzb2hfbnRBN00tZXBCTTRDMW9ZX0hTNHYxbWNmZFEyMDBuV0M3ZjFRcmZTUjNIZjA0bU5icW56UFJpVkd6ODFrYmhHcUd4SmtoSnZCbERpNjUtaTVQLTNZMnBYTW9MVGozUGRuSVNmaG54YXRxQjZTV255R2g5UDJFbzhPWG85cVhsbGNyX0ZhbXpJTDBBOXhPMzVR?oc=5",
+                "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPOWFPaHlzOGdOczdrTGlCd0FYclFpaEdDc2dyZG1MbGV1WThaeFhsMHNnSkZLX25PbTA5eVZPUDJxdTdrVGN3RWxTNWY2NUh5VVZaRERhd180Z3lRVXM2N0NWbEZmUHlDMm85VmxWY042ckh6RHJkSjdwelBKcmZpMmxNdDhFblY0UUl6bUNaSzdqYjliQWVDZlp0QW5GS2VXQUZXMlFxVkRXZmtYdjJyOUFJTGpzdGppRUh3WTdFTkN1Sjc3b2dEZDJrTDdRYkhHcXJxNm9aUk1OSG52UFI5V1NmVlk5MEVTSmh2TXAzd0Y2U3RjbkHSAfsBQVVfeXFMTW95YXNHeGs0NFBJTTVtc0dDOWtfcnBSRklPekZMWU42UUFFNG02Q3MxVVFfWm85NDZ1SUZwdTVJaTdhdHN4TzVoTU5GcGt2V3BDWDJRT0gwZUxCeDYzZ2Z1Q1dmVGhiTUVHZmJuUllES19hY1BwczhHUTJ1dFFBUDhPTGJEQm9JaUhBU1laV0JfTHBSZlFnNDlPTUFZSGp2cjVVeEc4MnhsTDVET3VwZXRNengtNFVROUFUc1dxSWFBTTBSV1YwRkhWeUNXOWVoSGh0bDN5bndvRm9zeXctck1hR2VOc2l4bEtnajNwakFscnBpVmtqSk5GQW8?oc=5",
                 "category": "Italia · notizie nazionali",
                 "priority": "italia",
                 "link_kind": "aggregatore"
@@ -1821,15 +1830,6 @@ window.UDCLocalData = {
                 "link_kind": "aggregatore"
             },
             {
-                "title": "Meloni in Bosnia, in visita al contingente italiano",
-                "date": "2026-12-24",
-                "source": "ANSA",
-                "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQT2RGZ2pzRjZXSXltZDJWNEx0dFg5U3JMMUZaczIxQ0VhMlRISGdlU0RfRmJLSXVOb29kQ0Jjemd4SHVKb0RESko1ZlFDUUk3LXpHT21WSjlia3dDZUNBcXY5ZGxVTU5rM0VzZm03V3pvQ0RZM0dGVDdDVm1GeFVaRkxoWDlqUlExenZmZFcwZUR3OVp4dWdHd1NtM2o2N191Tk1ySHBXYjdXWmh2WkFWS3dUU1d1d1BoVEl3ZEVVeUhmaE5IRXllbU9Vaks2Vlh6VUdtczh6Tnh1UDMzb0VqZnBSb2FFSWs4OWdVWjRVcVZnaFJCRm1PNNIB_gFBVV95cUxNTXQ0bVhWZUg0dkxvX1c3NE5TNFVoUUhjenFuNV8xbGVYZmVadTM4Z3pRQWZ2cFZhdzRycGpCdmFJWVZTSVJib05HSVZ0S212UUlTUEpVYWZ4UlJMZUJ4OG52aW9fbER4d2NLQzhRRGs3TGF2UnNpQlNHVW91bDNqdkdybkhQU0Fhd3Z4a1VmTG5Dd1hnenZhYmprVWdUeGl3dy1uVFpSbzlhVEdzNmdDU2tXb1hlNW1yb2t3VU85TUtvbTRiZXpNOGF4WmZLc3VLeU0wWVdPNE9DZmZRLVVGQktzM2RSeXZKdUpEV0VBRGVDN2ltcXQ1ajNBWWhwZw?oc=5",
-                "category": "Italia · notizie nazionali",
-                "priority": "italia",
-                "link_kind": "aggregatore"
-            },
-            {
                 "title": "Caregiver | Antonio De Poli (Udc): bene la legge, le famiglie non sono più sole",
                 "date": "2026-12-23",
                 "source": "UDC Italia",
@@ -1929,19 +1929,19 @@ window.UDCLocalData = {
                 "link_kind": "aggregatore"
             },
             {
-                "title": "Manovra economica 2027: approvati gli articoli 5 e 6 del Bilancio, lavori sospesi per i subemendamenti",
+                "title": "Manovra economica 2027, il Consiglio regionale del Lazio approva stabilità e bilancio",
                 "date": "2026-12-23",
                 "source": "Consiglio Regionale del Lazio",
-                "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFB6NDQ1NVFWSVM4SUlNLVZZOGZuelQ2eTJvLXFYQ3JiVnFST2s1QllQd09XWnJYU2x0V1pmREVtQ2hXSDlkb05YUzVIQ29KSVpBRlNDOXltdUZtdFY1a0dzOVJ0c2RYNTI4WWEzOW5wbHRfdw?oc=5",
+                "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1fUnA2MEZBS20tX1VHR1B6VWZZUHVUWFhsSnJTYmhYbU1qSENEU3BIUno5aTE1RUxGQURmQ1MxUm5QREViemticlQta25BNUdOYURRenVCRXFSNHUxQjY1dGNrTDZVLXJoeFZqWlRvdlB5UQ?oc=5",
                 "category": "Regione Lazio",
                 "priority": "regione_lazio",
                 "link_kind": "aggregatore"
             },
             {
-                "title": "Manovra economica 2027, il Consiglio regionale del Lazio approva stabilità e bilancio",
+                "title": "Manovra economica 2027: approvati gli articoli 5 e 6 del Bilancio, lavori sospesi per i subemendamenti",
                 "date": "2026-12-23",
                 "source": "Consiglio Regionale del Lazio",
-                "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1fUnA2MEZBS20tX1VHR1B6VWZZUHVUWFhsSnJTYmhYbU1qSENEU3BIUno5aTE1RUxGQURmQ1MxUm5QREViemticlQta25BNUdOYURRenVCRXFSNHUxQjY1dGNrTDZVLXJoeFZqWlRvdlB5UQ?oc=5",
+                "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFB6NDQ1NVFWSVM4SUlNLVZZOGZuelQ2eTJvLXFYQ3JiVnFST2s1QllQd09XWnJYU2x0V1pmREVtQ2hXSDlkb05YUzVIQ29KSVpBRlNDOXltdUZtdFY1a0dzOVJ0c2RYNTI4WWEzOW5wbHRfdw?oc=5",
                 "category": "Regione Lazio",
                 "priority": "regione_lazio",
                 "link_kind": "aggregatore"
