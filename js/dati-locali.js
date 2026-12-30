@@ -47,6 +47,17 @@ window.UDCLocalData = {
             "argomento": "UDC Aprilia / Pietro Fazio"
         },
         {
+            "id": "rassegna-auto-8be0c7b07d9cd83d",
+            "data": "2026-12-30",
+            "titolo": "Aprilia, Pietro Fazio lascia l'UDC \"Le idee prima delle appartenenze. Lettera aperta alla città di Aprilia\"",
+            "testo": "Segnalazione automatica da feed pubblico. Verificare il contenuto e la firma sulla testata.",
+            "fonte": "In Libera Uscita - InLiberaUscita",
+            "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNcmpvc1NualFVRF9NZGp0a1RYWkYxN3lzRU1MRXlKSFNSQ25IcGZ5Q25nNmowcUZ6X2JYQWJONzlSVGZVRmRiZWF5WGN6eGFNTFVsRm5SOUtJRVdsSmFfRDNyM2VLSjMxTllYQVFhdWxtNFVhNkVEdE8tdlRoaWNFczJMV1BpMWRzZE5WMGIzRGxZNHhNNnhaNzRhb1RHd0NkV2dOU3RBdnNSZURUNjdaaGdkaHRSYlVxc0ZQVGwzeDFfNXNKRHB6S3pZWWItaTNjR0dJX3dwSDhTcy01WHBR0gGzA0FVX3lxTE82dEdCaVhOTzhaaGQwMGpKZUNLWHhiYXBHQkpLVzdOOS1keVYyYmc0MW9SNm05TGtBUDBzT19PU1RTdUY5M0dXQ3ZKUW50OFpBcmViX0VvYmNXdFlGQWlkdEY5OXY5MG5kclVtM2VHQVA3QTlvUXZrRFRjNFNGRDdWakxSbEV3clJNcDFDcU5NOFd0WFdKVTNDQ1hvT2Rvd3V6NkNSRm9zX3MwXzJjQW42MFF2UXF4RGo4eEdtZW42dERSbWlWektvdjBJSGtwTU5uNHhiS3ZhUkxKbTNta1VJZE1fWk1VS0NNMXp1QnRfbEM0QmtiaDZXdUdscnI3QmU2eldpSGMydlR3R1pqYVV5bjZTT29UN2E4UUNyd2VlNG1EY1Jvc2dRMlQ1MUxwbWY3cGNNLTB0UDV6Z01ZRzk0MFhyb2tBVDFVdXJ0UmRYVjBxMU5wbDNiWWM5V3VhN3BKUWRFbzlpS3U1TjZLNTNGQjJiOTFCOHIyR2gxVlFLT2FNRGQ4UEluejV6RjhZbk5HbUw3Y0NWMzhVcVh4NGVHYUQzN0J5c0stQWpEMmJ5bUtyaw?oc=5",
+            "tipo_link": "aggregatore",
+            "origine": "ricerca_rss",
+            "argomento": "UDC Aprilia / Pietro Fazio"
+        },
+        {
             "id": "rassegna-auto-cf83b9f96e18fd97",
             "data": "2026-12-29",
             "titolo": "Aprilia – Fazio lascia la direzione dell’Udc",
